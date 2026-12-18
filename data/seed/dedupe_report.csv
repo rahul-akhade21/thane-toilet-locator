@@ -1,15 +1,143 @@
 incoming,existing,distance_m,decision
 osm:node/4308851597,osm:node/4308851596,22.4,merged
 osm:node/4585364194,osm:node/4585345193,38.2,"near-miss (kept separate, check manually)"
+osm:node/5078179354,osm:node/5078179353,13.1,merged
+osm:node/5078179355,osm:node/5078179353,22.0,merged
+osm:node/5078179356,osm:node/5078179353,18.4,merged
+osm:node/5078179357,osm:node/5078179353,8.1,merged
+osm:node/5078179358,osm:node/5078179353,20.4,merged
+osm:node/5078179359,osm:node/5078179353,17.8,merged
+osm:node/5078179361,osm:node/5078179360,43.4,"near-miss (kept separate, check manually)"
+osm:node/5078179362,osm:node/5078179361,14.2,merged
+osm:node/5078179363,osm:node/5078179360,29.5,merged
+osm:node/5078179365,osm:node/5078179364,43.4,"near-miss (kept separate, check manually)"
+osm:node/5078179366,osm:node/5078179361,11.9,merged
+osm:node/5078179367,osm:node/5078179361,26.8,merged
+osm:node/5078179371,osm:node/5078179369,12.9,merged
+osm:node/5078179377,osm:node/5078179374,10.3,merged
+osm:node/5078179378,osm:node/5078179374,34.3,"near-miss (kept separate, check manually)"
+osm:node/5078179383,osm:node/5078179381,30.7,"near-miss (kept separate, check manually)"
+osm:node/5078179384,osm:node/5078179372,32.3,"near-miss (kept separate, check manually)"
+osm:node/5078179385,osm:node/5078179381,25.2,merged
+osm:node/5078179389,osm:node/5078179388,40.9,"near-miss (kept separate, check manually)"
+osm:node/5078179390,osm:node/5078179369,55.1,"near-miss (kept separate, check manually)"
+osm:node/5078179391,osm:node/5078179373,30.6,"near-miss (kept separate, check manually)"
+osm:node/5078179393,osm:node/5078179378,31.3,"near-miss (kept separate, check manually)"
+osm:node/5078179395,osm:node/5078179394,6.5,merged
+osm:node/6212726037,osm:node/5078179389,1.8,merged
+osm:node/6212726038,osm:node/5078179390,20.6,merged
+osm:node/6212726039,osm:node/5078179390,21.2,merged
+osm:node/6212731251,osm:node/6212731250,15.0,merged
+osm:node/6805063789,osm:node/5078179393,25.6,merged
+osm:node/7565221202,osm:node/7565221201,24.2,merged
+osm:node/9300003142,osm:node/9300003141,29.3,merged
+osm:node/9300003143,osm:node/9300003141,46.0,"near-miss (kept separate, check manually)"
+osm:node/10767848893,osm:node/4849606521,9.8,merged
+osm:node/12293008899,osm:node/12293008897,9.7,merged
+osm:node/12651956145,osm:node/12651956144,2.9,merged
+osm:node/12760272458,osm:node/12760272403,4.5,merged
 osm:node/12767802327,osm:node/10249204981,24.9,merged
+osm:node/12959069288,osm:node/12959069285,11.7,merged
+osm:node/13050240431,osm:node/12311779297,21.8,merged
+osm:node/13247373357,osm:node/13247373343,19.0,merged
+osm:node/13247373376,osm:node/13247373343,17.0,merged
+osm:node/13252681182,osm:node/13252681181,2.4,merged
+osm:node/13252683697,osm:node/13252683688,3.3,merged
+osm:node/13252700904,osm:node/13252683688,5.3,merged
+osm:node/13252709779,osm:node/13252709766,5.5,merged
+osm:node/13483737165,osm:node/13483737157,2.0,merged
+osm:node/13510287962,osm:node/13510287961,10.7,merged
+osm:node/13752713465,osm:node/13752713461,7.0,merged
+osm:node/13760344121,osm:node/13760340674,3.7,merged
+osm:node/13948463791,osm:node/13948463609,3.2,merged
+osm:node/13950621235,osm:node/13950621186,5.1,merged
+osm:way/314402700,osm:node/3204452467,6.9,merged
 osm:way/844957668,osm:node/12855222422,13.8,merged
 osm:way/921577825,osm:way/921429406,6.9,merged
 osm:way/921614504,osm:way/921429406,43.7,"near-miss (kept separate, check manually)"
 osm:way/921614573,osm:way/921577865,1.4,merged
 osm:way/922022885,osm:way/921577865,0.4,merged
+osm:way/1041994706,osm:node/9592416835,6.1,merged
+osm:way/1071195452,osm:way/1071195451,8.0,merged
+osm:way/1328347041,osm:node/12289844963,0.2,merged
+osm:way/1378348926,osm:node/12811685524,0.4,merged
 osm:way/1387774669,osm:node/12846796670,26.9,merged
+osm:way/1537189700,osm:way/1537189699,33.4,"near-miss (kept separate, check manually)"
 smart_city:TSC-UR-02,osm:node/12959165311,121.7,"placeholder pin: candidate OSM match, verify and fix coordinates"
 smart_city:TSC-UR-02,osm:node/13890965127,220.2,"placeholder pin: candidate OSM match, verify and fix coordinates"
+opencity:BMC-0b3e0798-b3a8-47a7-bee8-be5154943728,osm:node/2319177853,11.4,merged
+opencity:BMC-173a5539-d2ed-46a0-a61a-498b617e0516,osm:way/1480756464,6.0,merged
+opencity:BMC-13a8f352-3419-4e50-bdf3-2b517356b7fd,osm:way/1480756464,25.0,merged
+opencity:BMC-60766547-d568-47c7-beb4-17125115d07f,osm:node/5472015521,44.8,"near-miss (kept separate, check manually)"
+opencity:BMC-d732eab3-209f-488b-887f-5e9234428e4b,osm:node/2947798356,25.1,merged
+opencity:BMC-1e5f2844-e23f-4a8a-9b23-81a169e10c24,osm:node/9141087953,28.8,merged
+opencity:BMC-be10d4e5-3c2d-4e40-8df6-f41dfd8efcee,osm:node/2238542022,37.7,"near-miss (kept separate, check manually)"
+opencity:BMC-794629fc-fb8c-46bc-9341-dfd02fb47159,osm:node/3215563889,28.2,merged
+opencity:BMC-f9c044b2-bcae-4b86-8117-98dff0e5d4bb,osm:node/3204452467,27.8,merged
+opencity:BMC-19a4fc07-2d26-4d42-8c28-050eb58078bf,osm:node/9592416835,11.4,merged
+opencity:BMC-afece070-12f2-426d-afb0-e756a5856845,osm:node/3215563889,31.0,"near-miss (kept separate, check manually)"
+opencity:BMC-1ee335c6-af6a-4376-a7c7-1d0f9c470472,osm:way/1041994705,9.4,merged
+opencity:BMC-273a6589-10a4-4fd2-b981-ba733adbc7c8,osm:node/14446496001,7.0,merged
+opencity:BMC-aa805b02-b12b-4098-b907-22185bde490b,osm:node/4326460090,47.6,"near-miss (kept separate, check manually)"
+opencity:BMC-d90aff13-4e8f-42c5-9911-6d9fef5e17dc,osm:way/1482229735,20.3,merged
+opencity:BMC-20657925-46e8-4860-a00a-b2da6b74e66b,osm:node/14242333791,26.4,merged
+opencity:BMC-eb89c00d-bbdd-470d-a700-9e5e93d7bb8a,osm:node/14242333791,50.2,"near-miss (kept separate, check manually)"
+opencity:BMC-86bf496c-11c3-4039-aa29-ddadab03e575,osm:node/14242333791,47.1,"near-miss (kept separate, check manually)"
+opencity:BMC-26500ea7-f240-498e-872a-23ee4e4d1764,osm:node/858509797,13.6,merged
+opencity:BMC-609284c3-c33a-42a9-9498-2a036c50177c,osm:node/619357320,17.0,merged
+opencity:BMC-f1ce3708-522a-4b43-acbb-bc03cfdcf9ad,osm:node/858714691,30.1,"near-miss (kept separate, check manually)"
+opencity:BMC-0ab2c0e1-2429-442c-a7a5-a9fc7484f4ad,osm:node/858714694,34.9,"near-miss (kept separate, check manually)"
+opencity:BMC-1aaff17d-bde3-4b2e-9850-0b8d768e411c,osm:node/3306535089,18.2,merged
+opencity:BMC-cda2bb1d-848f-46ee-af89-0088a781645d,osm:node/4691693190,19.8,merged
+opencity:BMC-d5353b90-8146-4aeb-8dea-d28a742ff036,osm:way/1226781784,25.5,merged
+opencity:BMC-3e98026f-a647-41d2-a417-96c2b8393ff9,osm:node/619263306,12.5,merged
+opencity:BMC-fa399039-4615-42e0-811c-088a93ff626c,osm:node/619218674,26.6,merged
+opencity:BMC-fcdb0d19-1792-4444-9b8e-1c83d481d061,osm:node/459626234,28.1,merged
+opencity:BMC-e27e583c-dc5e-4a6c-a46d-cae9a5630967,osm:node/469125308,19.7,merged
+opencity:BMC-51203af3-80e1-4a0f-b300-cbddd0665f4c,osm:node/619302834,16.5,merged
+opencity:BMC-9d6853a2-3876-4291-8f6d-242ca44d2ba7,osm:node/619325927,8.7,merged
+opencity:BMC-47ba9467-fa05-40ce-89ba-bc501722d57d,osm:node/10108062038,55.4,"near-miss (kept separate, check manually)"
+opencity:BMC-8ce33bf0-f2fa-40b9-98f9-b72f155db398,osm:node/4690189689,6.6,merged
+opencity:BMC-46dfd66e-023e-4c35-8346-68c5d38dd2ed,osm:node/858938536,10.4,merged
+opencity:BMC-603b11e6-3a0b-45f9-a025-5d829f0c9964,osm:node/14433583143,4.7,merged
+opencity:BMC-5428aee8-3223-4ed5-bcdd-d2cfbd651806,osm:node/4328014989,34.9,"near-miss (kept separate, check manually)"
+opencity:BMC-1d0e2263-7981-4407-a94b-0c3be9ed32ca,osm:node/12299724443,23.2,merged
+opencity:BMC-49da5f41-1751-4add-95c4-118e2b521089,osm:node/12299724443,20.1,merged
+opencity:BMC-2d0fbd82-98ea-40bf-aed4-fb5c430d9314,osm:node/4327969292,12.8,merged
+opencity:BMC-0de415d6-ff70-487f-a6f6-aa3bf847b5b1,osm:way/1468907406,20.3,merged
+opencity:BMC-60da7359-7832-40b6-b428-fe0dd1ae1917,osm:node/14105401068,15.9,merged
+opencity:BMC-6a746535-d2c4-4fa9-8bc3-478f8b2515c8,osm:node/9300003143,32.8,"near-miss (kept separate, check manually)"
+opencity:BMC-69aaa70e-5e02-4a64-ba49-63fbe76adf3f,osm:node/1033641246,14.0,merged
+opencity:BMC-d1dcfbf9-dbf0-4a34-bb93-7e270a40b766,osm:node/14443118137,17.4,merged
+opencity:BMC-58f466a1-31ab-4ead-9290-b92eedbca398,osm:way/1537549686,30.5,"near-miss (kept separate, check manually)"
+opencity:BMC-abeec34f-4c15-465e-a76d-ff570af5054e,osm:node/11449433248,16.4,merged
+opencity:BMC-15c2fed4-5475-4954-b14f-81f5bf12d26a,osm:node/11449433248,12.8,merged
+opencity:BMC-19a46f7b-f793-4b71-9a0d-12c7eaeb8737,osm:node/619306065,12.2,merged
+opencity:BMC-44664932-59c8-475e-8a4f-6acc5ff36cba,osm:node/619313252,39.5,"near-miss (kept separate, check manually)"
+opencity:BMC-9bcd5e48-2331-432b-932a-c64d56d66175,osm:node/3278351837,16.4,merged
+opencity:BMC-08a163d3-196b-4724-96c0-8e8cd4f23391,osm:node/6044054250,13.8,merged
+opencity:BMC-eb8c1bad-87ec-4a17-9699-2af463b4b8bf,osm:node/3276626961,17.5,merged
+opencity:BMC-4ab5ba9e-a2a1-4797-8816-ef83ab9717d8,osm:node/10695162622,27.5,merged
+opencity:BMC-19de90aa-8ccf-44cf-8693-846493d0c913,osm:node/10695162622,7.7,merged
+opencity:BMC-e78ff91b-d952-4a35-9871-5d1464f666a5,osm:node/1033722178,17.9,merged
+opencity:BMC-ebc2f2db-3313-454c-b223-2b40fc11ed69,osm:node/1033584510,11.3,merged
+opencity:BMC-7b43ef56-c18b-49ec-b75f-c4d24e127eb2,osm:node/1033816128,7.4,merged
+opencity:BMC-0a73dab9-1127-4036-b4c7-aaec10cb377a,osm:node/858582359,11.2,merged
+opencity:BMC-679fb6bc-0419-4216-8f47-a7b0f4a00edd,osm:node/477616673,15.6,merged
+opencity:BMC-cfb8dbc4-cb53-4a14-b1f5-7bd111372bbb,osm:node/11452113461,17.4,merged
+opencity:BMC-0d60ecc7-42e8-434a-bd77-150a0b4df639,osm:node/1905387574,13.0,merged
+opencity:BMC-c96aca3d-3709-420a-894f-6604501bedfa,osm:node/9300003144,29.1,merged
+opencity:BMC-ea11c4a5-e5a2-4d5b-92e8-6fdaf3280478,osm:node/9300003144,40.9,"near-miss (kept separate, check manually)"
+opencity:BMC-f992575e-57a5-42c5-bf5f-c29f7e335576,osm:way/1332919327,46.7,"near-miss (kept separate, check manually)"
+opencity:BMC-fe9da73d-b82b-4d07-88d5-5bbb6c40f7ef,osm:node/10297892903,12.1,merged
+opencity:BMC-03d9c7c0-820c-485e-a89e-c2b99133fd41,osm:node/9140907846,27.4,merged
+opencity:BMC-88af84a1-9f0d-4fa3-9714-8f2f99c72b02,osm:node/9139971144,19.8,merged
+opencity:BMC-0e9d78df-7672-4537-a2a0-ee6a33c315d7,osm:way/1387274683,31.1,"near-miss (kept separate, check manually)"
+opencity:BMC-b948cfee-e696-43ae-8c36-31d369da1c40,osm:node/9300003141,24.8,merged
+opencity:BMC-cad7f730-7eba-4d4f-8bd6-1437819143a3,osm:node/3278351288,16.1,merged
+opencity:BMC-c4324c92-44ad-4f2c-88b1-133de69cf39f,osm:way/1537189700,43.9,"near-miss (kept separate, check manually)"
+opencity:BMC-acf33ffb-8c88-4d21-98bc-4debda99d08b,osm:node/4400730193,4.9,merged
+opencity:BMC-0c5d4307-0fb4-483c-be45-28b910d590af,osm:node/4326460090,18.4,merged
 opencity:BMC-1b5ec29e-4fe4-44ca-9823-d1d6b988e1fd,osm:node/10810529517,21.6,merged
 opencity:BMC-a0727646-9fd3-40b3-8165-a350b4d5ed07,osm:node/4308851596,26.3,merged
 opencity:BMC-fa9c8c19-7c9c-4df7-9287-566cec2adfc1,osm:node/4294265880,14.1,merged
@@ -38,3 +166,8 @@ opencity:BMC-639d229a-33c5-4ac5-a1be-18319bb4b092,osm:node/10810529517,35.8,"nea
 opencity:BMC-c7bc3691-f9b0-41b9-88e1-8ae224a7d1d3,osm:way/1390292387,26.0,merged
 opencity:BMC-cab7294d-3f98-47e4-aafd-89765b8bce60,osm:way/1390292387,9.4,merged
 opencity:BMC-c4e7f859-deb5-410a-9e8a-19c670d74768,osm:node/5839245285,15.5,merged
+opencity:BMC-33bb7943-8f46-4414-b2fd-85aaabfd932f,osm:node/13507403013,10.8,merged
+opencity:BMC-8a55a22a-0bff-4dca-8add-82fe184c1cb0,osm:way/353405195,56.0,"near-miss (kept separate, check manually)"
+opencity:BMC-af99dbd7-6117-40e0-8b9c-997fd0424694,osm:node/14098849374,33.2,"near-miss (kept separate, check manually)"
+opencity:BMC-6e85966c-15ba-4827-80ca-7319b76b9e99,osm:node/12311779297,14.6,merged
+opencity:BMC-3b01cc0a-66df-4a7a-8031-7a4be9569173,osm:node/3204452467,31.2,"near-miss (kept separate, check manually)"
