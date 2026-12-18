@@ -108,6 +108,10 @@ Interactive docs: `/docs`.
 * Reports from more than 300 m away still count, at half weight.
 * `is_hidden` columns on reviews and reports allow moderation without deleting.
 
+## Hosting
+
+See [DEPLOY.md](DEPLOY.md): the app (`web/`) on Cloudflare Pages, with `functions/api/[[path]].js` forwarding `/api/*` to the FastAPI service on Render (`render.yaml`), and Postgres + PostGIS on Neon. `netlify.toml` does the same job if you host the app on Netlify instead.
+
 ## HTTPS is required for GPS
 
 Mobile browsers (Chrome, Safari, Firefox) **only expose `navigator.geolocation` on secure origins**: `https://…` or `http://localhost`. If you open `http://192.168.x.x:8000` on a phone, the browser refuses location without even prompting. The app detects this (`window.isSecureContext`) and goes straight to the locality / pin-drop fallback.
