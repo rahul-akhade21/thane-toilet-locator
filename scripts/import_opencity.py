@@ -46,13 +46,32 @@ TAG = re.compile(r"<[^>]+>")
 
 
 def find_resource_url() -> str:
-    meta = requests.get(CKAN, timeout=60, headers={"User-Agent": USER_AGENT}).json()
-    res = meta["result"]["resources"]
-    for fmt in ("KML", "KMZ", "GEOJSON", "CSV"):
-        for r in res:
-            if (r.get("format") or "").upper() == fmt or r.get("url", "").lower().endswith("." + fmt.lower()):
-                return r["url"]
-    raise SystemExit(f"No KML/GeoJSON/CSV resource found: {[r.get('url') for r in res]}")
+    """Ask OpenCity's CKAN API for the file; fall back to reading the dataset page."""
+    h = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    r = requests.get(CKAN, timeout=60, headers=h)
+    try:
+        res = r.json()["result"]["resources"]
+        for fmt in ("KML", "KMZ", "GEOJSON", "CSV"):
+            for x in res:
+                if (x.get("format") or "").upper() == fmt or x.get("url", "").lower().endswith("." + fmt.lower()):
+                    return x["url"]
+    except (ValueError, KeyError):
+        print(f"  CKAN API gave HTTP {r.status_code} {r.headers.get('content-type')}: {r.text[:150]!r}")
+    page = requests.get(DATASET_URL, timeout=60, headers={"User-Agent": USER_AGENT})
+    links = re.findall(r'href="([^"]+)"', page.text)
+    for pat in (r"\.km[lz](\?|$)", r"/download/", r"/resource/[0-9a-f-]{36}$"):
+        for href in links:
+            if re.search(pat, href, re.I):
+                url = requests.compat.urljoin(DATASET_URL, html.unescape(href))
+                if pat.endswith("$") and "/download" not in url:   # resource page: look one level deeper
+                    sub = requests.get(url, timeout=60, headers={"User-Agent": USER_AGENT}).text
+                    dl = re.findall(r'href="([^"]+(?:\.km[lz]|/download/[^"]+))"', sub, re.I)
+                    if dl:
+                        return requests.compat.urljoin(url, html.unescape(dl[0]))
+                    continue
+                return url
+    raise SystemExit(f"Could not find the KML on {DATASET_URL} (HTTP {page.status_code}); "
+                     f"download it by hand and run with --file")
 
 
 def load_bytes(src: str) -> tuple[bytes, str]:
