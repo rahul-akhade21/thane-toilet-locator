@@ -1,1 +1,12 @@
 incoming,existing,distance_m,decision
+osm:node/4308851597,osm:node/4308851596,22.4,merged
+osm:node/4585364194,osm:node/4585345193,38.2,"near-miss (kept separate, check manually)"
+osm:node/12767802327,osm:node/10249204981,24.9,merged
+osm:way/844957668,osm:node/12855222422,13.8,merged
+osm:way/921577825,osm:way/921429406,6.9,merged
+osm:way/921614504,osm:way/921429406,43.7,"near-miss (kept separate, check manually)"
+osm:way/921614573,osm:way/921577865,1.4,merged
+osm:way/922022885,osm:way/921577865,0.4,merged
+osm:way/1387774669,osm:node/12846796670,26.9,merged
+smart_city:TSC-UR-02,osm:node/12959165311,121.7,"placeholder pin: candidate OSM match, verify and fix coordinates"
+smart_city:TSC-UR-02,osm:node/13890965127,220.2,"placeholder pin: candidate OSM match, verify and fix coordinates"

@@ -6,6 +6,2775 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     72.9563282,
+     19.1747998
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4246251912",
+    "source": "osm",
+    "osm_id": "node/4246251912",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4246251912"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9557829,
+     19.1719235
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4294254222",
+    "source": "osm",
+    "osm_id": "node/4294254222",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4294254222"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9593478,
+     19.1722847
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4294263538",
+    "source": "osm",
+    "osm_id": "node/4294263538",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4294263538"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9537431,
+     19.1747444
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4294265880",
+    "source": "osm",
+    "osm_id": "node/4294265880",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4294265880"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9457992,
+     19.1874609
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4308851595",
+    "source": "osm",
+    "osm_id": "node/4308851595",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4308851595"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.946253,
+     19.186588
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4308851596",
+    "source": "osm",
+    "osm_id": "node/4308851596;node/4308851597",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4308851596"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9621878,
+     19.1731817
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4321005547",
+    "source": "osm",
+    "osm_id": "node/4321005547",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4321005547"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.954444,
+     19.2039592
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4585345193",
+    "source": "osm",
+    "osm_id": "node/4585345193",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4585345193"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9539218,
+     19.2032951
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4585359395",
+    "source": "osm",
+    "osm_id": "node/4585359395",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4585359395"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9527832,
+     19.1836322
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4585363490",
+    "source": "osm",
+    "osm_id": "node/4585363490",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4585363490"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9542105,
+     19.2042231
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4585364194",
+    "source": "osm",
+    "osm_id": "node/4585364194",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4585364194"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9552155,
+     19.1831246
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4585364195",
+    "source": "osm",
+    "osm_id": "node/4585364195",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4585364195"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9573694,
+     19.2022524
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4585386791",
+    "source": "osm",
+    "osm_id": "node/4585386791",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4585386791"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9599828,
+     19.2013154
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4776531723",
+    "source": "osm",
+    "osm_id": "node/4776531723",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4776531723"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.959276,
+     19.1748812
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4784894322",
+    "source": "osm",
+    "osm_id": "node/4784894322",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4784894322"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9470179,
+     19.1759212
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/4809609628",
+    "source": "osm",
+    "osm_id": "node/4809609628",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/4809609628"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9522172,
+     19.1708774
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/5590242322",
+    "source": "osm",
+    "osm_id": "node/5590242322",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/5590242322"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9314478,
+     19.16735
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/5839245285",
+    "source": "osm",
+    "osm_id": "node/5839245285",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/5839245285"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9328495,
+     19.1633886
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/5859107296",
+    "source": "osm",
+    "osm_id": "node/5859107296",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/5859107296"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9356723,
+     19.165814
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/6052581658",
+    "source": "osm",
+    "osm_id": "node/6052581658",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/6052581658"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9372642,
+     19.1721769
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/6245422924",
+    "source": "osm",
+    "osm_id": "node/6245422924",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/6245422924"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9385678,
+     19.1713206
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/6245422925",
+    "source": "osm",
+    "osm_id": "node/6245422925",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/6245422925"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9383464,
+     19.1802774
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/6786448145",
+    "source": "osm",
+    "osm_id": "node/6786448145",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/6786448145"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9708013,
+     19.243093
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/8481940507",
+    "source": "osm",
+    "osm_id": "node/8481940507",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/8481940507"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9798362,
+     19.2303649
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/9350865305",
+    "source": "osm",
+    "osm_id": "node/9350865305",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/9350865305"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9420023,
+     19.1695434
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10245266010",
+    "source": "osm",
+    "osm_id": "node/10245266010",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10245266010"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9431489,
+     19.1776212
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10249204981",
+    "source": "osm",
+    "osm_id": "node/10249204981;node/12767802327",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10249204981"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9469616,
+     19.1794509
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10275731801",
+    "source": "osm",
+    "osm_id": "node/10275731801",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10275731801"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9490605,
+     19.1654378
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10301015929",
+    "source": "osm",
+    "osm_id": "node/10301015929",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10301015929"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9322466,
+     19.1696216
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10775838855",
+    "source": "osm",
+    "osm_id": "node/10775838855",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10775838855"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9360457,
+     19.1720897
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10804608600",
+    "source": "osm",
+    "osm_id": "node/10804608600",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10804608600"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9366615,
+     19.1788051
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10810529517",
+    "source": "osm",
+    "osm_id": "node/10810529517",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10810529517"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9350769,
+     19.1752085
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10845482739",
+    "source": "osm",
+    "osm_id": "node/10845482739",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10845482739"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9333889,
+     19.1748855
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10872822526",
+    "source": "osm",
+    "osm_id": "node/10872822526",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10872822526"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.009627,
+     19.1727593
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10951466405",
+    "source": "osm",
+    "osm_id": "node/10951466405",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10951466405"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0087024,
+     19.172292
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/10967504405",
+    "source": "osm",
+    "osm_id": "node/10967504405",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": "NMMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/10967504405"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9532676,
+     19.1696973
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11271586474",
+    "source": "osm",
+    "osm_id": "node/11271586474",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11271586474"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9506304,
+     19.1672955
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11271609127",
+    "source": "osm",
+    "osm_id": "node/11271609127",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11271609127"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9904993,
+     19.2288048
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11611005443",
+    "source": "osm",
+    "osm_id": "node/11611005443",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11611005443"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9895686,
+     19.2276778
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11611013837",
+    "source": "osm",
+    "osm_id": "node/11611013837",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11611013837"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9890428,
+     19.2289821
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11611029150",
+    "source": "osm",
+    "osm_id": "node/11611029150",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11611029150"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9307452,
+     19.1692132
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11955767428",
+    "source": "osm",
+    "osm_id": "node/11955767428",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11955767428"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9315108,
+     19.1722605
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/11955775690",
+    "source": "osm",
+    "osm_id": "node/11955775690",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/11955775690"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9753443,
+     19.2369131
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12593387782",
+    "source": "osm",
+    "osm_id": "node/12593387782",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12593387782"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9410798,
+     19.1779177
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12767802358",
+    "source": "osm",
+    "osm_id": "node/12767802358",
+    "name": "Urinal",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12767802358"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9676015,
+     19.1764809
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12846796670",
+    "source": "osm",
+    "osm_id": "node/12846796670;way/1387774669",
+    "name": "Baba Da Dhaba",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12846796670"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9671771,
+     19.1787735
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12846796671",
+    "source": "osm",
+    "osm_id": "node/12846796671",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12846796671"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.96707,
+     19.180211
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12855222422",
+    "source": "osm",
+    "osm_id": "node/12855222422;way/844957668",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12855222422"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9303675,
+     19.167135
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12863749645",
+    "source": "osm",
+    "osm_id": "node/12863749645",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12863749645"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9612354,
+     19.1758846
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12875122166",
+    "source": "osm",
+    "osm_id": "node/12875122166",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12875122166"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9746416,
+     19.1863106
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/12959165311",
+    "source": "osm",
+    "osm_id": "node/12959165311",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/12959165311"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9315933,
+     19.1635362
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/13420337059",
+    "source": "osm",
+    "osm_id": "node/13420337059",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/13420337059"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9775911,
+     19.1873295
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/13890965127",
+    "source": "osm",
+    "osm_id": "node/13890965127",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/13890965127"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9802883,
+     19.1879394
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/13975033816",
+    "source": "osm",
+    "osm_id": "node/13975033816",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/13975033816"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9944217,
+     19.1816172
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/14065981142",
+    "source": "osm",
+    "osm_id": "node/14065981142",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/14065981142"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9944188,
+     19.1834819
+    ]
+   },
+   "properties": {
+    "source_key": "osm:node/14273551436",
+    "source": "osm",
+    "osm_id": "node/14273551436",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/node/14273551436"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9696752,
+     19.1795886
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/682277260",
+    "source": "osm",
+    "osm_id": "way/682277260",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/682277260"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9740082,
+     19.1755311
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/876590723",
+    "source": "osm",
+    "osm_id": "way/876590723",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/876590723"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9717083,
+     19.241417
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/895612497",
+    "source": "osm",
+    "osm_id": "way/895612497",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "no",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/895612497"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.949717,
+     19.223783
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/909242574",
+    "source": "osm",
+    "osm_id": "way/909242574",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/909242574"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9639116,
+     19.2669018
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/911855366",
+    "source": "osm",
+    "osm_id": "way/911855366",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/911855366"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9707958,
+     19.2083572
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/921429406",
+    "source": "osm",
+    "osm_id": "way/921429406;way/921577825",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/921429406"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9722287,
+     19.2093222
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/921577865",
+    "source": "osm",
+    "osm_id": "way/921577865;way/921614573;way/922022885",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/921577865"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9709601,
+     19.2079959
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/921614504",
+    "source": "osm",
+    "osm_id": "way/921614504",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/921614504"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9713394,
+     19.1817404
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/976685885",
+    "source": "osm",
+    "osm_id": "way/976685885",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/976685885"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9571507,
+     19.2157952
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/1002033159",
+    "source": "osm",
+    "osm_id": "way/1002033159",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/1002033159"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9359606,
+     19.1787005
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/1339382537",
+    "source": "osm",
+    "osm_id": "way/1339382537",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/1339382537"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.931319,
+     19.1717193
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/1390292387",
+    "source": "osm",
+    "osm_id": "way/1390292387",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/1390292387"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9580621,
+     19.1738393
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/1391518698",
+    "source": "osm",
+    "osm_id": "way/1391518698",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/1391518698"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.956577,
+     19.1715391
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/1391542763",
+    "source": "osm",
+    "osm_id": "way/1391542763",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/1391542763"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9565114,
+     19.1722931
+    ]
+   },
+   "properties": {
+    "source_key": "osm:way/1391566586",
+    "source": "osm",
+    "osm_id": "way/1391566586",
+    "name": null,
+    "coord_status": "osm",
+    "ward": null,
+    "locality": null,
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "unknown",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "https://www.openstreetmap.org/way/1391566586"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      72.9734,
      19.1893
     ]
