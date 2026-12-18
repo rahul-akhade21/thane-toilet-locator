@@ -44,6 +44,7 @@ _load_dotenv(ROOT / ".env")
 
 DEFAULT_BBOX = os.environ.get("THANE_BBOX", "19.16,72.93,19.27,73.05")
 OVERPASS_URL = os.environ.get("OVERPASS_URL", "https://overpass-api.de/api/interpreter")
+MIRRORS = ["https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 USER_AGENT = "thane-toilet-locator/0.1 (open-source civic project)"
 
 
@@ -64,6 +65,18 @@ out center tags;
 
 
 def fetch(query: str, url: str = OVERPASS_URL, retries: int = 3) -> dict:
+    """Try the main Overpass server, then public mirrors."""
+    last = None
+    for u in [url] + [m for m in MIRRORS if m != url]:
+        try:
+            return _fetch_one(query, u, retries)
+        except (requests.RequestException, ValueError) as exc:
+            print(f"  {u} failed: {exc}", file=sys.stderr)
+            last = exc
+    raise SystemExit(f"All Overpass servers failed: {last}")
+
+
+def _fetch_one(query: str, url: str, retries: int) -> dict:
     for attempt in range(1, retries + 1):
         try:
             r = requests.post(url, data={"data": query}, timeout=180, headers={"User-Agent": USER_AGENT})

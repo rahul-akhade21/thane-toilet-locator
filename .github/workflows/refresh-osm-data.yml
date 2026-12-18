@@ -17,10 +17,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Fetch OpenStreetMap toilets (Overpass)
-        run: python scripts/fetch_osm.py
       - name: Import BMC toilets near the Thane border (OpenCity, public domain)
         run: python scripts/import_opencity.py || echo "::warning::OpenCity import failed; keeping the previous file"
+      - name: Fetch OpenStreetMap toilets (Overpass)
+        run: python scripts/fetch_osm.py || echo "::warning::Overpass unavailable; keeping the previous OSM file"
       - name: Merge with Smart City + OpenCity + manual files
         run: |
           MANUAL=$(ls data/manual/*.csv 2>/dev/null | grep -v TEMPLATE || true)
