@@ -128,3 +128,6 @@ select, textarea, input[type="number"] { width: 100%; font: inherit; padding: .6
 #radiusSlider::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--brand); }
 #radiusSlider::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 3px solid var(--brand); }
 .cap-note { text-align: center; padding: .4rem 0 0; list-style: none; }
+
+.badge.city { background: #e0f2f1; color: var(--brand-dark); }
+.reported { margin: -.3rem 0 .6rem; font-size: .78rem; color: var(--muted); }

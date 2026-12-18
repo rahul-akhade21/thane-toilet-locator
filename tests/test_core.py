@@ -138,3 +138,26 @@ def test_report_flow_and_spam_guards(client):
     codes = [client.post(f"/api/toilets/{i}/reports", json={"rating": 3, "form_elapsed_ms": 5000}).status_code
              for i in ids]
     assert codes[:2] == [201, 201] and 429 in codes
+
+
+def test_city_labels():
+    from app.coverage import city_of
+    assert city_of(19.0186, 72.8424) == "Mumbai"          # Dadar
+    assert city_of(19.1862, 72.9759) == "Thane"           # Thane station
+    assert city_of(19.1990, 72.9990) == "Thane"           # Kalwa
+    assert city_of(19.1720, 72.9560) == "Mumbai"          # Mulund
+    assert city_of(19.20, 72.99, source="opencity") == "Mumbai"
+
+
+def test_last_reported_and_city_in_api(client):
+    t = client.get("/api/toilets/nearby", params={"lat": 19.1862, "lng": 72.9759, "city": "Thane"}).json()["results"]
+    assert t and all(x["city"] == "Thane" for x in t)
+    assert "last_report_at" in t[0]["fee"] and "last_review_at" in t[0]["cleanliness"]
+
+
+def test_whoami_uses_forwarded_ip(client, monkeypatch):
+    import dataclasses
+    from app import ratelimit
+    monkeypatch.setattr(ratelimit, "settings", dataclasses.replace(ratelimit.settings, trust_proxy_headers=True))
+    r = client.get("/api/whoami", headers={"X-Forwarded-For": "203.0.113.7, 10.0.0.1"}).json()
+    assert r["ip"] == "203.0.113.7"

@@ -35,3 +35,18 @@ def excluded_by(lat: float, lng: float) -> str | None:
 
 def in_coverage(lat: float, lng: float, bbox: str = BBOX) -> bool:
     return in_bbox(lat, lng, bbox) and excluded_by(lat, lng) is None
+
+
+def city_of(lat: float, lng: float, source: str | None = None) -> str:
+    """Best-effort Mumbai vs Thane label (the city boundary is approximated, ~0.5 km).
+
+    BMC rows are Mumbai and Thane Smart City rows are Thane by definition. Otherwise
+    Thane = north of the Mulund/Thane line (~19.18 N) east of Sanjay Gandhi National
+    Park (72.93 E), or east of Thane creek (Kalwa, Mumbra, Diva)."""
+    if source == "opencity":
+        return "Mumbai"
+    if source == "smart_city":
+        return "Thane"
+    if (lat >= 19.18 and lng >= 72.93) or (lat >= 19.165 and lng >= 72.985):
+        return "Thane"
+    return "Mumbai"

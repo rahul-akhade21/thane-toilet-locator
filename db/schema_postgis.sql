@@ -115,11 +115,13 @@ $$;
 
 -- Fee consensus: recency-weighted vote of crowd reports, seeded by the
 -- catalogue value (OSM/manual) as one vote (two if manually verified).
+DROP FUNCTION IF EXISTS toilet_fee_consensus(BIGINT, DOUBLE PRECISION, DOUBLE PRECISION);
 CREATE OR REPLACE FUNCTION toilet_fee_consensus(
     p_toilet_id  BIGINT,
     p_half_life  DOUBLE PRECISION DEFAULT 60,
     p_threshold  DOUBLE PRECISION DEFAULT 0.65
-) RETURNS TABLE (status TEXT, fee_amount_inr NUMERIC, free_share NUMERIC, report_count INT)
+) RETURNS TABLE (status TEXT, fee_amount_inr NUMERIC, free_share NUMERIC, report_count INT,
+                  last_report_at TIMESTAMPTZ)
 LANGUAGE sql STABLE AS $$
     WITH base AS (
         SELECT CASE fee_status WHEN 'free' THEN 1.0 WHEN 'paid' THEN 0.0 END AS free_vote,
@@ -145,7 +147,8 @@ LANGUAGE sql STABLE AS $$
              WHERE toilet_id = p_toilet_id AND NOT is_free AND NOT is_hidden AND fee_amount_inr IS NOT NULL
              ORDER BY created_at DESC LIMIT 1),
            round(agg.share::numeric, 2),
-           (SELECT count(*)::int FROM fee_reports WHERE toilet_id = p_toilet_id AND NOT is_hidden)
+           (SELECT count(*)::int FROM fee_reports WHERE toilet_id = p_toilet_id AND NOT is_hidden),
+           (SELECT max(created_at) FROM fee_reports WHERE toilet_id = p_toilet_id AND NOT is_hidden)
     FROM agg;
 $$;
 

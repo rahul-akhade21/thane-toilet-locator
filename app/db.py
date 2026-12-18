@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Optional
 
 from .config import ROOT, settings
+from .coverage import city_of
 from .geo import bbox_around, haversine_m
 from .rating import cleanliness, fee_consensus
 
@@ -82,7 +83,9 @@ def _shape(row: dict, clean, fee, distance_m: Optional[float] = None) -> dict:
         "cleanliness": {"score": clean.score, "review_count": clean.review_count,
                         "last_review_at": clean.last_review_at},
         "fee": {"status": fee.status, "amount_inr": fee.fee_amount_inr,
-                "free_share": fee.free_share, "report_count": fee.report_count},
+                "free_share": fee.free_share, "report_count": fee.report_count,
+                "last_report_at": fee.last_report_at},
+        "city": city_of(row["lat"], row["lng"], row["source"]),
     }
     if distance_m is not None:
         out["distance_m"] = round(distance_m)
@@ -235,7 +238,8 @@ class PostgresRepo(Repo):
         s = settings
         rows = conn.execute(
             f"""SELECT {TOILET_COLS_T}, r.score, r.review_count, r.last_review_at,
-                       f.status AS fee_cons, f.fee_amount_inr AS fee_amt_cons, f.free_share, f.report_count
+                       f.status AS fee_cons, f.fee_amount_inr AS fee_amt_cons, f.free_share, f.report_count,
+                       f.last_report_at AS fee_last_at
                 FROM toilets t
                 CROSS JOIN LATERAL toilet_cleanliness(t.id, %s, %s, %s) r
                 CROSS JOIN LATERAL toilet_fee_consensus(t.id, %s, %s) f
@@ -249,7 +253,8 @@ class PostgresRepo(Repo):
                             r["last_review_at"].isoformat() if r["last_review_at"] else None)
             amt = r["fee_amt_cons"] if r["fee_amt_cons"] is not None else r["fee_amount_inr"]
             f = FeeConsensus(r["fee_cons"], float(amt) if amt is not None else None,
-                             float(r["free_share"]) if r["free_share"] is not None else None, r["report_count"])
+                             float(r["free_share"]) if r["free_share"] is not None else None, r["report_count"],
+                             r["fee_last_at"].isoformat() if r["fee_last_at"] else None)
             by_id[r["id"]] = _shape(r, c, f, dists.get(r["id"]) if dists else None)
         return [by_id[i] for i in ids if i in by_id]
 

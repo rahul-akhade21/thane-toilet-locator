@@ -16,7 +16,7 @@
     radius: Number.isFinite(savedRadius) && localStorage.getItem("radius") !== null
       ? Math.min(MAX_RADIUS, Math.max(0, savedRadius)) : DEFAULT_RADIUS,  // set by the distance slider
     toilets: [],
-    filters: { openNow: false, fee: null, minRating: null, access: null, gender: null,
+    filters: { city: null, openNow: false, fee: null, minRating: null, access: null, gender: null,
                wheelchair: false, changing_table: false, drinking_water: false, shower: false },
     view: "list",
     watchId: null,
@@ -252,6 +252,7 @@
     const f = state.filters;
     return list.filter((t) => {
       if (t._dist > state.radius) return false;   // distance slider
+      if (f.city && t.city !== f.city) return false;
       if (f.openNow && t._open !== true) return false;
       if (f.fee && t.fee.status !== f.fee) return false;
       if (f.minRating && (t.cleanliness.score || 0) < f.minRating) return false;
@@ -275,6 +276,25 @@
     if (s === "paid") return `<span class="badge paid">Paid${t.fee.amount_inr != null ? " · ₹" + Number(t.fee.amount_inr) : ""}</span>`;
     if (s === "disputed") return `<span class="badge" title="Reports disagree">Free/Paid? (reports differ)</span>`;
     return `<span class="badge">Fee unknown</span>`;
+  }
+
+  function ago(iso) {
+    if (!iso) return null;
+    const days = Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+    if (!Number.isFinite(days)) return null;
+    if (days < 1) return "today";
+    if (days === 1) return "yesterday";
+    if (days < 30) return `${days} days ago`;
+    if (days < 365) return `${Math.round(days / 30)} month${Math.round(days / 30) === 1 ? "" : "s"} ago`;
+    return `${Math.round(days / 365)} year${Math.round(days / 365) === 1 ? "" : "s"} ago`;
+  }
+
+  function reportedHtml(t) {
+    const r = ago(t.cleanliness.last_review_at), f = ago(t.fee.last_report_at);
+    const bits = [];
+    if (r) bits.push(`Last rated ${r}`);
+    if (f) bits.push(`fee reported ${f}`);
+    return bits.length ? `<p class="reported">${bits.join(" · ").replace(/^./, (c) => c.toUpperCase())}</p>` : "";
   }
 
   function ratingHtml(t) {
@@ -309,13 +329,14 @@
 
   function cardHtml(t) {
     const d = directionsLinks(t);
-    const sub = [t.locality, t.operator, t.details].filter(Boolean).map(esc).join(" · ");
+    const sub = [(t.locality || "").replace(/ \((Mumbai|Thane)\)$/, ""), t.operator, t.details].filter(Boolean).map(esc).join(" · ");
     return `<li class="card" data-id="${t.id}">
       <div class="top">
         <div><h3>${esc(t.name)}</h3>${sub ? `<p class="sub">${sub}</p>` : ""}</div>
         <div class="dist">${fmtDistance(t._dist)}</div>
       </div>
-      <div class="meta">${ratingHtml(t)} ${feeBadge(t)} ${statusBadges(t)}</div>
+      <div class="meta"><span class="badge city">${esc(t.city || "")}</span> ${ratingHtml(t)} ${feeBadge(t)} ${statusBadges(t)}</div>
+      ${reportedHtml(t)}
       ${iconsHtml(t)}
       <div class="actions">
         <a class="btn btn-primary" href="${d.primary}" target="_blank" rel="noopener">➜ Directions</a>
@@ -404,7 +425,7 @@
         radius: t.is_pink ? 10 : 9, color: t.is_pink ? "#be185d" : "#fff", weight: 2,
         fillColor: colors[t.fee.status], fillOpacity: 0.95, dashArray: t.coord_status === "placeholder" ? "3" : null,
       }).bindPopup(`<strong>${esc(t.name)}</strong><br>${fmtDistance(t._dist)}<br>
-          <div class="meta">${ratingHtml(t)} ${feeBadge(t)} ${statusBadges(t)}</div>${iconsHtml(t)}
+          <div class="meta"><span class="badge city">${esc(t.city || "")}</span> ${ratingHtml(t)} ${feeBadge(t)} ${statusBadges(t)}</div>${reportedHtml(t)}${iconsHtml(t)}
           <div class="actions"><a class="btn btn-primary" href="${d.primary}" target="_blank" rel="noopener">Directions</a>
           <button class="btn btn-secondary" data-rate="${t.id}">Rate</button></div>`).addTo(markersLayer);
     }
@@ -588,7 +609,11 @@
   async function init() {
     try {
       state.config = await (await fetch(api("/api/config"))).json();
-      el.demo.hidden = !state.config.demo_data;
+      // Text is only inserted when the server really has demo rows, so it never shows on real data.
+      if (state.config.demo_data) {
+        el.demo.textContent = "Demo data: these toilets are made up for testing. Do not rely on them.";
+        el.demo.hidden = false;
+      }
       const groups = {};
       state.config.localities.forEach((l, i) => {
         const city = l.city || "Other";

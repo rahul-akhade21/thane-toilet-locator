@@ -78,6 +78,13 @@ def client_config():
             "min_form_seconds": settings.min_form_seconds}
 
 
+@app.get("/api/whoami")
+def whoami(request: Request):
+    """Shows the IP the spam limits see for you (should be your own, not Cloudflare's)."""
+    from .ratelimit import client_ip
+    return {"ip": client_ip(request), "via_proxy_header": bool(request.headers.get("x-forwarded-for"))}
+
+
 @app.get("/api/localities")
 def localities():
     return LOCALITIES
@@ -94,6 +101,7 @@ def nearby(
     fee: Optional[Literal["free", "paid"]] = None,
     min_rating: Optional[float] = Query(None, ge=1, le=5),
     gender: Optional[Literal["women", "men", "unisex"]] = None,
+    city: Optional[Literal["Mumbai", "Thane"]] = None,
     wheelchair: bool = False,
     changing_table: bool = False,
     drinking_water: bool = False,
@@ -116,6 +124,7 @@ def nearby(
         (gender == "women", lambda t: t["is_pink"] or t["female"] is True or t["unisex"] is True),
         (gender == "men", lambda t: t["male"] is True or t["unisex"] is True),
         (gender == "unisex", lambda t: t["unisex"] is True),
+        (city is not None, lambda t: t["city"] == city),
         (wheelchair, lambda t: t["wheelchair"] in ("yes", "limited")),
         (changing_table, lambda t: t["changing_table"] is True),
         (drinking_water, lambda t: t["drinking_water"] is True),

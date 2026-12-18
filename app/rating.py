@@ -73,6 +73,7 @@ class FeeConsensus:
     fee_amount_inr: Optional[float]
     free_share: Optional[float]
     report_count: int
+    last_report_at: Optional[str] = None
 
 
 def fee_consensus(catalogue_status: str, catalogue_amount: Optional[float], verified: bool,
@@ -97,8 +98,9 @@ def fee_consensus(catalogue_status: str, catalogue_amount: Optional[float], veri
         elif latest_paid_amount is None and r.get("fee_amount_inr") is not None:
             latest_paid_amount = float(r["fee_amount_inr"])
     if sw == 0:
-        return FeeConsensus("unknown", catalogue_amount, None, 0)
+        return FeeConsensus("unknown", catalogue_amount, None, 0, None)
     share = sfree / sw
     status = "free" if share >= th else "paid" if share <= 1 - th else "disputed"
     amount = latest_paid_amount if latest_paid_amount is not None else catalogue_amount
-    return FeeConsensus(status, amount, round(share, 2), len(reports))
+    last = str(reports[0]["created_at"]) if reports else None
+    return FeeConsensus(status, amount, round(share, 2), len(reports), last)

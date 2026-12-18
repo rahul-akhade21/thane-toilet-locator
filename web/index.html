@@ -27,12 +27,12 @@
     </button>
   </header>
 
-  <div id="demoBanner" class="banner banner-warn" hidden>
-    Demo data: these toilets are made up for testing. Do not rely on them.
-  </div>
+  <div id="demoBanner" class="banner banner-warn" hidden></div>
   <div id="statusBanner" class="banner" role="status" aria-live="polite" hidden></div>
 
   <nav class="chips" aria-label="Filters">
+    <button class="chip" data-filter="city" data-value="Mumbai" aria-pressed="false">Mumbai</button>
+    <button class="chip" data-filter="city" data-value="Thane" aria-pressed="false">Thane</button>
     <button class="chip" data-filter="openNow" aria-pressed="false">🕒 Open now</button>
     <button class="chip" data-filter="fee" data-value="free" aria-pressed="false">Free</button>
     <button class="chip" data-filter="fee" data-value="paid" aria-pressed="false">Paid</button>
