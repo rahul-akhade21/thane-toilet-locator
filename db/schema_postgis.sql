@@ -10,13 +10,13 @@ CREATE EXTENSION IF NOT EXISTS postgis;
 CREATE TABLE IF NOT EXISTS toilets (
     id               BIGSERIAL PRIMARY KEY,
     source_key       TEXT UNIQUE NOT NULL,          -- e.g. 'osm:node/123', 'manual:TMC-W12-004', 'demo:7'
-    source           TEXT NOT NULL CHECK (source IN ('osm','manual','smart_city','merged','demo','user')),
+    source           TEXT NOT NULL CHECK (source IN ('osm','manual','smart_city','opencity','merged','demo','user')),
     osm_id          TEXT,                          -- ';'-joined OSM ids folded into this row
     name             TEXT,
     lat              DOUBLE PRECISION NOT NULL CHECK (lat BETWEEN -90 AND 90),
     lng              DOUBLE PRECISION NOT NULL CHECK (lng BETWEEN -180 AND 180),
     coord_status     TEXT NOT NULL DEFAULT 'osm'
-                     CHECK (coord_status IN ('osm','surveyed','placeholder')), -- placeholder = pin NOT yet verified
+                     CHECK (coord_status IN ('osm','official','surveyed','placeholder')), -- placeholder = pin NOT yet verified
     geog             GEOGRAPHY(POINT, 4326)
                      GENERATED ALWAYS AS (ST_SetSRID(ST_MakePoint(lng, lat), 4326)::geography) STORED,
     ward             TEXT,                          -- TMC prabhag samiti / ward, from manual data

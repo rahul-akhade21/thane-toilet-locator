@@ -5,6 +5,7 @@
     python scripts/merge_csv.py \
         --osm data/seed/osm_toilets.csv \
         --smart-city data/smart_city/thane_smart_city_restrooms.csv \
+        --opencity data/opencity/bmc_toilets_in_bbox.csv \
         --manual data/manual/verified_facilities.csv [more.csv ...] \
         --out-stem toilets_merged
 
@@ -45,7 +46,7 @@ from app.geo import haversine_m  # noqa: E402
 from fetch_osm import CSV_FIELDS, DEFAULT_BBOX, write_outputs  # noqa: E402
 
 BOOL_FIELDS = {"female", "male", "unisex", "is_pink", "changing_table", "drinking_water", "shower", "is_24x7"}
-CURATED = ("manual", "smart_city")
+CURATED = ("manual", "smart_city", "opencity")
 PLACEHOLDER_SEARCH_M = 300
 MANUAL_ONLY = {"ward", "verified_by", "verified_on"}
 
@@ -100,11 +101,13 @@ def clean_row(r: dict, source: str, idx: int, bbox, problems: list) -> dict | No
         key = (r.get("manual_id") or "").strip() or f"{Path(r['_file']).stem}-{idx}"
         out["source_key"] = f"{source}:{key}"
         out["access"] = out["access"] or "public"
-        if out["coord_status"] not in ("surveyed", "placeholder"):
+        if source == "opencity":
+            out["coord_status"] = "official"   # municipal (BMC) pin, not surveyed by us
+        elif out["coord_status"] not in ("surveyed", "placeholder"):
             out["coord_status"] = "surveyed" if out["verified_on"] else "placeholder"
         if out["coord_status"] == "placeholder":
             problems.append((source, idx, f"{out['name']}: placeholder pin, verify on site"))
-        elif not out["verified_on"]:
+        elif not out["verified_on"] and source == "manual":
             problems.append((source, idx, "no verified_on date; treated as unverified"))
     else:
         out["coord_status"] = "osm"
@@ -175,6 +178,8 @@ def main() -> None:
     ap.add_argument("--osm", help="osm_toilets.csv from fetch_osm.py (optional)")
     ap.add_argument("--smart-city", nargs="*", default=[],
                     help="Thane Smart City restroom CSVs (default data/smart_city/*.csv if present)")
+    ap.add_argument("--opencity", nargs="*", default=None,
+                    help="OpenCity/BMC CSVs from import_opencity.py (default data/opencity/*.csv if present)")
     ap.add_argument("--manual", nargs="*", default=[], help="manual CSV files (see data/manual/TEMPLATE_*.csv)")
     ap.add_argument("--radius", type=float, default=float(os.environ.get("DEDUPE_RADIUS_M", 30)))
     ap.add_argument("--bbox", default=DEFAULT_BBOX)
@@ -228,7 +233,11 @@ def main() -> None:
             r["source"] = "osm"
             ingest(r)
             n_osm += 1
-    curated_files = [("smart_city", p) for p in args.smart_city] + [("manual", p) for p in args.manual]
+    if args.opencity is None:
+        args.opencity = sorted(str(p) for p in (ROOT / "data" / "opencity").glob("*.csv"))
+    # Order matters: later sources override earlier ones field by field (manual wins).
+    curated_files = ([("smart_city", p) for p in args.smart_city] + [("opencity", p) for p in args.opencity]
+                     + [("manual", p) for p in args.manual])
     for src, path in curated_files:
         for i, r in enumerate(load_csv(path), 2):
             mid = (r.get("manual_id") or "").strip()

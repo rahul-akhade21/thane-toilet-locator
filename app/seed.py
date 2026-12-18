@@ -34,7 +34,7 @@ def parse(row: dict) -> dict:
     out["fee_status"] = out["fee_status"] if out["fee_status"] in ("free", "paid") else "unknown"
     out["wheelchair"] = out["wheelchair"] if out["wheelchair"] in ("yes", "limited", "no") else "unknown"
     out["access"] = out["access"] or "unknown"
-    out["coord_status"] = out["coord_status"] if out["coord_status"] in ("osm", "surveyed", "placeholder") else "osm"
+    out["coord_status"] = out["coord_status"] if out["coord_status"] in ("osm", "official", "surveyed", "placeholder") else "osm"
     return out
 
 
