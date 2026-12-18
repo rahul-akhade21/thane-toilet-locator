@@ -131,3 +131,10 @@ select, textarea, input[type="number"] { width: 100%; font: inherit; padding: .6
 
 .badge.city { background: #e0f2f1; color: var(--brand-dark); }
 .reported { margin: -.3rem 0 .6rem; font-size: .78rem; color: var(--muted); }
+
+/* Leaflet styles every link in the map blue (.leaflet-container a), which hid the
+   text on popup buttons. Re-assert button colours everywhere, incl. visited links. */
+a.btn-primary, a.btn-primary:visited, .leaflet-container a.btn-primary, .leaflet-container a.btn-primary:visited { color: #fff; }
+a.btn-secondary, a.btn-secondary:visited, .leaflet-container a.btn-secondary { color: var(--brand-dark); }
+.leaflet-container .btn { text-decoration: none; }
+.leaflet-container .alt-link { color: var(--muted); }
