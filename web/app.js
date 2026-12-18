@@ -4,7 +4,8 @@
 
   // ------------------------------------------------------------------ state
   const DEFAULT_CENTER = { lat: 19.08, lng: 72.88 };  // between Mumbai and Thane
-  const START_RADIUS = 2000, MAX_RADIUS = 10000, MIN_RESULTS = 5, REFETCH_AFTER_M = 250;
+  const DEFAULT_RADIUS = 1000, MAX_RADIUS = 10000, REFETCH_AFTER_M = 250;
+  const savedRadius = Number(localStorage.getItem("radius"));
   const GPS_OPTS = { enableHighAccuracy: true, timeout: 12000, maximumAge: 15000 };
   const GPS_OPTS_LOW = { enableHighAccuracy: false, timeout: 15000, maximumAge: 120000 };
 
@@ -12,7 +13,8 @@
     config: null,
     origin: null,          // {lat, lng, accuracy, source: 'gps'|'locality'|'pin', label}
     fetchedAt: null,       // origin used for the last API call
-    radius: START_RADIUS,
+    radius: Number.isFinite(savedRadius) && localStorage.getItem("radius") !== null
+      ? Math.min(MAX_RADIUS, Math.max(0, savedRadius)) : DEFAULT_RADIUS,  // set by the distance slider
     toilets: [],
     filters: { openNow: false, fee: null, minRating: null, access: null, gender: null,
                wheelchair: false, changing_table: false, drinking_water: false, shower: false },
@@ -196,7 +198,6 @@
 
   function setOrigin(o) {
     state.origin = o;
-    state.radius = START_RADIUS;
     if (o.source !== "gps") stopWatch();
     const acc = o.accuracy ? ` (±${Math.round(o.accuracy)} m)` : "";
     el.originLabel.textContent = o.source === "gps" ? `Near you${acc}` : `Near ${o.label}`;
@@ -220,25 +221,27 @@
   }
 
   // ------------------------------------------------------------------- data
+  let fetchSeq = 0;
   async function fetchNearby() {
     if (!state.origin) return;
     const o = state.origin;
     state.fetchedAt = { lat: o.lat, lng: o.lng };
     showStatus(state.toilets.length ? "" : "🔎 Searching nearby…");
+    const req = ++fetchSeq;
+    if (state.radius <= 0) { state.toilets = []; showStatus(""); el.skeleton.hidden = true; return render(); }
     try {
-      let data;
-      for (;;) {
-        const u = api("/api/toilets/nearby");
-        u.search = new URLSearchParams({ lat: o.lat, lng: o.lng, radius_meters: state.radius, limit: 100 });
-        const res = await fetch(u);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        data = await res.json();
-        if (data.count >= MIN_RESULTS || state.radius >= MAX_RADIUS) break;
-        state.radius = Math.min(MAX_RADIUS, state.radius * 2.5); // auto-widen when sparse
-      }
+      const u = api("/api/toilets/nearby");
+      // Ask a little wider than the slider so walking a few metres doesn't drop edge results.
+      u.search = new URLSearchParams({ lat: o.lat, lng: o.lng, radius_meters: Math.min(20000, state.radius + 300), limit: 300 });
+      const res = await fetch(u);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (req !== fetchSeq) return; // a newer search (e.g. slider moved) already started
       state.toilets = data.results;
-      showStatus(state.radius > START_RADIUS ? `Few toilets close by: showing up to ${state.radius / 1000} km away.` : "");
+      state.capped = data.total_in_radius > data.count;
+      showStatus("");
     } catch (e) {
+      if (req !== fetchSeq) return;
       showStatus(navigator.onLine ? "Couldn't load toilets. Pull to refresh or try again." : "You're offline. Showing the last results.", "warn");
     }
     el.skeleton.hidden = true;
@@ -248,6 +251,7 @@
   function applyFilters(list) {
     const f = state.filters;
     return list.filter((t) => {
+      if (t._dist > state.radius) return false;   // distance slider
       if (f.openNow && t._open !== true) return false;
       if (f.fee && t.fee.status !== f.fee) return false;
       if (f.minRating && (t.cleanliness.score || 0) < f.minRating) return false;
@@ -329,20 +333,23 @@
     }
     state.toilets.sort((a, b) => a._dist - b._dist);
     const shown = applyFilters(state.toilets);
-    el.list.innerHTML = shown.slice(0, 50).map(cardHtml).join("");
+    el.list.innerHTML = shown.map(cardHtml).join("") +
+      (state.capped && shown.length ? `<li class="muted small cap-note">Showing the nearest ${shown.length}. Reduce the distance or add filters to narrow it down.</li>` : "");
     const active = activeFilterCount();
     el.empty.hidden = shown.length > 0 || !o;
     if (!shown.length && o) {
       el.empty.innerHTML = state.toilets.length
         ? `<p>No toilets match ${active > 1 ? "these filters" : "this filter"} nearby.</p><button class="btn btn-secondary" id="btnClear2">Clear filters</button>`
-        : `<p>No toilets found within ${state.radius / 1000} km.</p><p class="small">Know one? Add it via OpenStreetMap or tell TMC.</p>`;
+        : state.radius <= 0
+          ? `<p>Distance is set to 0 m. Slide it up to see toilets.</p>`
+          : `<p>No toilets found within ${fmtRadius(state.radius)}.</p><p class="small">Slide the distance up to search further.</p>`;
       const b = $("#btnClear2"); if (b) b.onclick = clearFilters;
     }
     renderMarkers(shown);
   }
 
   // -------------------------------------------------------------------- map
-  let map, markersLayer, meMarker, meCircle;
+  let map, markersLayer, meMarker, meCircle, searchCircle;
   function ensureMap() {
     if (map) return;
     const c = state.origin || DEFAULT_CENTER;
@@ -385,6 +392,11 @@
   function renderMarkers(list) {
     if (!map) return;
     markersLayer.clearLayers();
+    if (state.origin) {  // outline of the distance-slider area
+      const ll = [state.origin.lat, state.origin.lng];
+      if (!searchCircle) searchCircle = L.circle(ll, { radius: state.radius, weight: 1.5, color: "#0f766e", dashArray: "6 6", fill: false, interactive: false }).addTo(map);
+      searchCircle.setLatLng(ll).setRadius(state.radius);
+    }
     const colors = { free: "#15803d", paid: "#b45309", disputed: "#6b7280", unknown: "#6b7280" };
     for (const t of list) {
       const d = directionsLinks(t);
@@ -407,6 +419,26 @@
     document.querySelector(".disclaimer").hidden = v === "map";
     if (v === "map") { ensureMap(); setTimeout(() => map.invalidateSize(), 50); }
   }
+
+  // --------------------------------------------------------- distance slider
+  const fmtRadius = (m) => (m < 1000 ? `${m} m` : `${(m / 1000).toFixed(m % 1000 ? 1 : 0)} km`);
+  const slider = $("#radiusSlider"), radiusOut = $("#radiusValue");
+  function syncSlider() {
+    slider.value = state.radius;
+    radiusOut.textContent = fmtRadius(state.radius);
+    slider.style.setProperty("--pct", `${(state.radius / MAX_RADIUS) * 100}%`);
+    slider.setAttribute("aria-valuetext", `within ${fmtRadius(state.radius)}`);
+  }
+  let radiusTimer;
+  slider.addEventListener("input", () => {
+    state.radius = Number(slider.value);
+    localStorage.setItem("radius", state.radius);
+    syncSlider();
+    render();                       // instant: hide toilets beyond the new distance
+    clearTimeout(radiusTimer);      // then fetch once the thumb stops moving
+    radiusTimer = setTimeout(fetchNearby, 350);
+  });
+  syncSlider();
 
   // ---------------------------------------------------------------- filters
   function activeFilterCount() {

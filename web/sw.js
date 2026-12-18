@@ -1,6 +1,6 @@
 /* Service worker: app shell cache-first, API network-first with last-result fallback.
    Map tiles are not cached (OSM tile policy). Bump VERSION on every deploy. */
-const VERSION = "ttf-v3";
+const VERSION = "ttf-v4";
 const SHELL = ["/", "/index.html", "/styles.css", "/app.js", "/config.js", "/manifest.webmanifest", "/icons/icon.svg",
   "/icons/icon-192.png", "/vendor/leaflet/leaflet.js", "/vendor/leaflet/leaflet.css"];
 

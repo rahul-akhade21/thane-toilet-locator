@@ -49,6 +49,12 @@
     <button class="chip chip-clear" id="chipClear" hidden>✕ Clear</button>
   </nav>
 
+  <div class="radius-row">
+    <label for="radiusSlider">Within</label>
+    <input id="radiusSlider" type="range" min="0" max="10000" step="100" value="1000" aria-label="Search distance">
+    <output id="radiusValue" for="radiusSlider">1 km</output>
+  </div>
+
   <main id="main">
     <section id="listView" class="list-view" aria-label="Nearest toilets">
       <div id="skeleton" class="skeleton-list" aria-hidden="true">

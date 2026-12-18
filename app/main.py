@@ -88,7 +88,7 @@ def nearby(
     lat: float = Query(..., ge=-90, le=90),
     lng: float = Query(..., ge=-180, le=180),
     radius_meters: float = Query(2000, gt=0, le=20000),
-    limit: int = Query(30, ge=1, le=100),
+    limit: int = Query(30, ge=1, le=300),
     open_now: bool = False,
     access: Optional[Literal["public", "customers"]] = None,
     fee: Optional[Literal["free", "paid"]] = None,
