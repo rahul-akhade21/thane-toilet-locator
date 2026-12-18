@@ -1,0 +1,7 @@
+{"elements": [
+ {"type": "node", "id": 1001, "lat": 19.18632, "lon": 72.97585, "tags": {"amenity": "toilets", "fee": "yes", "charge": "INR 5", "access": "yes", "wheelchair": "limited", "female": "yes", "male": "yes", "drinking_water": "yes", "opening_hours": "05:00-23:00", "operator": "Central Railway"}},
+ {"type": "way", "id": 2002, "center": {"lat": 19.19255, "lon": 72.97448}, "tags": {"amenity": "toilets", "fee": "no", "name": "Masunda Lake Toilet Block", "unisex": "yes", "changing_table": "yes", "shower": "no", "opening_hours": "24/7"}},
+ {"type": "node", "id": 3003, "lat": 19.20000, "lon": 72.96000, "tags": {"amenity": "toilets", "access": "private"}},
+ {"type": "node", "id": 4004, "lat": 19.21000, "lon": 72.98000, "tags": {"amenity": "toilets", "name": "Pink Toilet Majiwada", "female": "yes", "male": "no", "fee": "no"}},
+ {"type": "relation", "id": 5005, "center": {"lat": 19.18640, "lon": 72.97590}, "tags": {"amenity": "toilets", "access": "public"}}
+]}

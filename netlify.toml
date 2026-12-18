@@ -1,0 +1,29 @@
+# Netlify hosts the app (the web/ folder). No build step is needed.
+[build]
+  publish = "web"
+  command = ""
+
+# Send every /api/... request to the Python API on Render.
+# >>> EDIT THIS ONE LINE: replace the address with your own Render URL <<<
+[[redirects]]
+  from = "/api/*"
+  to = "https://thane-toilets-api.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Permissions-Policy = "geolocation=(self)"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/config.js"
+  [headers.values]
+    Cache-Control = "no-cache"

@@ -1,0 +1,317 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9734,
+     19.1893
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-01",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Gaodevi Maidan / Thane Station",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Naupada / Thane Station (West)",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9758,
+     19.1863
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-02",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Thane Railway Station Platform 2",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Thane Station",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / Central Railway",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9745,
+     19.1925
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-03",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Talavpali",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Talao Pali / Masunda Lake",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9705,
+     19.1915
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-04",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Vandana Cinema Bus Depot",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Thane West",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.977,
+     19.1965
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-05",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Court Naka",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Court Naka",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9885,
+     19.198
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-06",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Kalwa Bridge",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Kalwa",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.97,
+     19.175
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-07",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Anandnagar Jakatnaka",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Anand Nagar (Thane-Mulund border)",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.013,
+     19.183
+    ]
+   },
+   "properties": {
+    "source_key": "smart_city:TSC-UR-08",
+    "source": "smart_city",
+    "osm_id": null,
+    "name": "Urban Restroom - Parsik-Retibander",
+    "coord_status": "placeholder",
+    "ward": null,
+    "locality": "Parsik / Retibunder (Kalwa-Mumbra)",
+    "facility_type": "urban_restroom",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "Thane Smart City Ltd / TMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "Thane Smart City urban restroom list (confirm with TSCL/TMC)"
+   }
+  }
+ ]
+}

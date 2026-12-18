@@ -1,0 +1,16 @@
+manual_id,name,lat,lng,coord_status,ward,locality,facility_type,is_pink,female,male,unisex,fee_status,fee_amount_inr,wheelchair,changing_table,drinking_water,shower,opening_hours,operator,source_ref,verified_by,verified_on,no_merge,notes
+TSC-UR-01,Urban Restroom - Gaodevi Maidan / Thane Station,19.18930,72.97340,placeholder,,Naupada / Thane Station (West),urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin near Gaodevi Maidan; walk to entrance and replace with phone GPS"
+TSC-UR-02,Urban Restroom - Thane Railway Station Platform 2,19.18630,72.97580,placeholder,,Thane Station,urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / Central Railway,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin at station centre; inside paid/ticketed area? confirm access"
+TSC-UR-03,Urban Restroom - Talavpali,19.19250,72.97450,placeholder,,Talao Pali / Masunda Lake,urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin on Masunda lake promenade"
+TSC-UR-04,Urban Restroom - Vandana Cinema Bus Depot,19.19150,72.97050,placeholder,,Thane West,urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin; confirm exact depot gate"
+TSC-UR-05,Urban Restroom - Court Naka,19.19650,72.97700,placeholder,,Court Naka,urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin near Court Naka junction"
+TSC-UR-06,Urban Restroom - Kalwa Bridge,19.19800,72.98850,placeholder,,Kalwa,urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin; confirm which end of the bridge (Thane or Kalwa side)"
+TSC-UR-07,Urban Restroom - Anandnagar Jakatnaka,19.17500,72.97000,placeholder,,Anand Nagar (Thane-Mulund border),urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin near the old octroi naka on the Eastern Express Highway"
+TSC-UR-08,Urban Restroom - Parsik-Retibander,19.18300,73.01300,placeholder,,Parsik / Retibunder (Kalwa-Mumbra),urban_restroom,,1,1,,,,,,,,,Thane Smart City Ltd / TMC,Thane Smart City urban restroom list (confirm with TSCL/TMC),,,,"PLACEHOLDER pin; confirm on site"
+# ----- Append remaining Thane Smart City / SBM-Urban pink & community toilets below -----,,,,,,,,,,,,,,,,,,,,,,,,
+# Copy a row above. Use manual_id TSC-UR-xx / TMC-PINK-xx / TMC-CT-xx. Set is_pink=1 + female=1 + male=0 for pink/she toilets.,,,,,,,,,,,,,,,,,,,,,,,,
+# When you stand at the entrance: paste phone GPS into lat/lng, set coord_status=surveyed, fill verified_by + verified_on (YYYY-MM-DD).,,,,,,,,,,,,,,,,,,,,,,,,
+TMC-PINK-01,,,,placeholder,,,she_toilet,1,1,0,,,,,,,,,,,,,,"empty slot: pink toilet"
+TMC-PINK-02,,,,placeholder,,,she_toilet,1,1,0,,,,,,,,,,,,,,"empty slot: pink toilet"
+TMC-CT-01,,,,placeholder,,,community,,,,,,,,,,,,,,,,,"empty slot: community toilet"
+TMC-CT-02,,,,placeholder,,,community,,,,,,,,,,,,,,,,,"empty slot: community toilet"

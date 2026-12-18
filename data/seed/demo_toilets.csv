@@ -1,0 +1,61 @@
+source_key,source,osm_id,name,lat,lng,coord_status,ward,locality,facility_type,fee,charge,fee_status,fee_amount_inr,access,wheelchair,female,male,unisex,is_pink,changing_table,drinking_water,shower,opening_hours,is_24x7,operator,verified_by,verified_on,source_ref
+demo:1,demo,,DEMO Toilet #1 (Thane Station (West)),19.192697,72.97699,osm,,Thane Station (West),community,yes,,paid,5,public,limited,,True,,False,,,True,,False,,,,synthetic demo data
+demo:2,demo,,DEMO Toilet #2 (Thane Station (West)),19.190705,72.976804,osm,,Thane Station (West),pay_and_use,yes,,paid,2,public,unknown,True,,True,False,,,,24/7,True,,,,synthetic demo data
+demo:3,demo,,DEMO She toilet #3 (Thane Station (West)),19.190324,72.982749,osm,,Thane Station (West),she_toilet,yes,,paid,5,public,limited,True,False,,True,True,False,True,24/7,True,,,,synthetic demo data
+demo:4,demo,,DEMO Toilet #4 (Thane Station (East) / Kopri),19.181344,72.985444,osm,,Thane Station (East) / Kopri,community,yes,,paid,2,public,unknown,,True,,False,True,,,,False,,,,synthetic demo data
+demo:5,demo,,DEMO Toilet #5 (Thane Station (East) / Kopri),19.188123,72.976837,osm,,Thane Station (East) / Kopri,amenity:fuel,yes,,paid,2,customers,yes,,True,,False,True,True,True,06:00-22:00,False,,,,synthetic demo data
+demo:6,demo,,DEMO Toilet #6 (Thane Station (East) / Kopri),19.181851,72.979397,osm,,Thane Station (East) / Kopri,community,yes,,paid,5,public,no,True,,,False,,,True,,False,,,,synthetic demo data
+demo:7,demo,,DEMO Toilet #7 (Naupada),19.186613,72.968527,osm,,Naupada,pay_and_use,yes,,paid,10,public,unknown,True,True,,False,,True,,24/7,True,,,,synthetic demo data
+demo:8,demo,,DEMO Toilet #8 (Naupada),19.186416,72.974987,osm,,Naupada,public,yes,,paid,5,public,limited,,,,False,,False,,06:00-22:00,False,,,,synthetic demo data
+demo:9,demo,,DEMO Toilet #9 (Naupada),19.192937,72.967885,osm,,Naupada,amenity:fuel,yes,,paid,10,customers,unknown,True,,True,False,True,,,24/7,True,,,,synthetic demo data
+demo:10,demo,,DEMO Toilet #10 (Masunda Lake / Talao Pali),19.197413,72.9683,osm,,Masunda Lake / Talao Pali,pay_and_use,yes,,paid,10,public,unknown,True,,,False,,False,,,False,,,,synthetic demo data
+demo:11,demo,,DEMO Toilet #11 (Masunda Lake / Talao Pali),19.201083,72.975157,osm,,Masunda Lake / Talao Pali,railway:station,no,,free,,customers,unknown,True,,True,False,,False,,06:00-22:00,False,,,,synthetic demo data
+demo:12,demo,,DEMO Toilet #12 (Masunda Lake / Talao Pali),19.192369,72.97372,osm,,Masunda Lake / Talao Pali,railway:station,yes,,paid,5,customers,unknown,True,,,False,,,,24/7,True,,,,synthetic demo data
+demo:13,demo,,DEMO Toilet #13 (Wagle Estate),19.202187,72.956728,osm,,Wagle Estate,amenity:fuel,no,,free,,customers,unknown,True,,True,False,True,False,,24/7,True,,,,synthetic demo data
+demo:14,demo,,DEMO Toilet #14 (Wagle Estate),19.2009,72.952082,osm,,Wagle Estate,public,no,,free,,public,unknown,True,True,True,False,,False,,06:00-22:00,False,,,,synthetic demo data
+demo:15,demo,,DEMO Toilet #15 (Wagle Estate),19.195646,72.949349,osm,,Wagle Estate,pay_and_use,yes,,paid,5,public,unknown,,,,False,,False,True,24/7,True,,,,synthetic demo data
+demo:16,demo,,DEMO Toilet #16 (Vartak Nagar),19.20554,72.964502,osm,,Vartak Nagar,amenity:fuel,yes,,paid,5,customers,yes,True,True,True,False,True,True,,24/7,True,,,,synthetic demo data
+demo:17,demo,,DEMO She toilet #17 (Vartak Nagar),19.206034,72.967658,osm,,Vartak Nagar,she_toilet,yes,,paid,5,public,unknown,True,False,,True,,False,,06:00-22:00,False,,,,synthetic demo data
+demo:18,demo,,DEMO Toilet #18 (Vartak Nagar),19.209969,72.970001,osm,,Vartak Nagar,public,unknown,,unknown,,public,no,True,,,False,,True,True,24/7,True,,,,synthetic demo data
+demo:19,demo,,DEMO Toilet #19 (Majiwada),19.213655,72.981952,osm,,Majiwada,public,yes,,paid,5,public,limited,,,True,False,,True,,06:00-22:00,False,,,,synthetic demo data
+demo:20,demo,,DEMO She toilet #20 (Majiwada),19.218665,72.976523,osm,,Majiwada,she_toilet,no,,free,,public,yes,True,False,,True,,,True,24/7,True,,,,synthetic demo data
+demo:21,demo,,DEMO Toilet #21 (Majiwada),19.22135,72.970065,osm,,Majiwada,pay_and_use,unknown,,unknown,,public,unknown,True,True,,False,True,True,,24/7,True,,,,synthetic demo data
+demo:22,demo,,DEMO She toilet #22 (Upvan Lake),19.21907,72.965275,osm,,Upvan Lake,she_toilet,yes,,paid,10,public,unknown,True,False,,True,,,,24/7,True,,,,synthetic demo data
+demo:23,demo,,DEMO Toilet #23 (Upvan Lake),19.220496,72.95755,osm,,Upvan Lake,public,no,,free,,public,no,True,True,,False,,,,24/7,True,,,,synthetic demo data
+demo:24,demo,,DEMO Toilet #24 (Upvan Lake),19.228341,72.959864,osm,,Upvan Lake,pay_and_use,no,,free,,public,unknown,True,True,,False,True,,,,False,,,,synthetic demo data
+demo:25,demo,,DEMO She toilet #25 (Vasant Vihar),19.219489,72.957548,osm,,Vasant Vihar,she_toilet,yes,,paid,5,public,limited,True,False,,True,,,,24/7,True,,,,synthetic demo data
+demo:26,demo,,DEMO Toilet #26 (Vasant Vihar),19.226145,72.964446,osm,,Vasant Vihar,railway:station,yes,,paid,10,customers,no,True,True,,False,,,True,24/7,True,,,,synthetic demo data
+demo:27,demo,,DEMO Toilet #27 (Vasant Vihar),19.218359,72.961779,osm,,Vasant Vihar,pay_and_use,yes,,paid,2,public,limited,True,,True,False,,,,,False,,,,synthetic demo data
+demo:28,demo,,DEMO Toilet #28 (Balkum),19.219418,72.978349,osm,,Balkum,amenity:fuel,no,,free,,customers,unknown,True,True,True,False,,True,True,,False,,,,synthetic demo data
+demo:29,demo,,DEMO Toilet #29 (Balkum),19.21519,72.994069,osm,,Balkum,amenity:fuel,yes,,paid,5,customers,limited,,,,False,,False,True,24/7,True,,,,synthetic demo data
+demo:30,demo,,DEMO Toilet #30 (Balkum),19.219123,72.981926,osm,,Balkum,public,no,,free,,public,no,True,,True,False,,False,,,False,,,,synthetic demo data
+demo:31,demo,,DEMO Toilet #31 (Kapurbawdi),19.223719,72.981389,osm,,Kapurbawdi,railway:station,yes,,paid,2,customers,no,,True,,False,True,True,,06:00-22:00,False,,,,synthetic demo data
+demo:32,demo,,DEMO Toilet #32 (Kapurbawdi),19.225559,72.971911,osm,,Kapurbawdi,public,yes,,paid,5,public,limited,,True,,False,,False,,24/7,True,,,,synthetic demo data
+demo:33,demo,,DEMO Toilet #33 (Kapurbawdi),19.231544,72.979637,osm,,Kapurbawdi,pay_and_use,unknown,,unknown,,public,yes,True,,,False,,,,06:00-22:00,False,,,,synthetic demo data
+demo:34,demo,,DEMO She toilet #34 (Kolshet Road),19.226344,72.987801,osm,,Kolshet Road,she_toilet,no,,free,,public,unknown,True,False,,True,True,True,,06:00-22:00,False,,,,synthetic demo data
+demo:35,demo,,DEMO Toilet #35 (Kolshet Road),19.227988,72.986427,osm,,Kolshet Road,pay_and_use,yes,,paid,2,public,limited,True,,,False,True,False,,,False,,,,synthetic demo data
+demo:36,demo,,DEMO Toilet #36 (Kolshet Road),19.224692,72.984846,osm,,Kolshet Road,amenity:fuel,yes,,paid,2,customers,yes,True,True,,False,,True,True,,False,,,,synthetic demo data
+demo:37,demo,,DEMO Toilet #37 (Manpada),19.232368,72.970067,osm,,Manpada,community,unknown,,unknown,,public,unknown,,True,,False,,True,,24/7,True,,,,synthetic demo data
+demo:38,demo,,DEMO Toilet #38 (Manpada),19.240213,72.975081,osm,,Manpada,amenity:fuel,yes,,paid,5,customers,unknown,True,,,False,,,True,,False,,,,synthetic demo data
+demo:39,demo,,DEMO Toilet #39 (Manpada),19.224043,72.974575,osm,,Manpada,railway:station,unknown,,unknown,,customers,no,True,,,False,True,True,,,False,,,,synthetic demo data
+demo:40,demo,,DEMO Toilet #40 (Hiranandani Estate),19.251884,72.961125,osm,,Hiranandani Estate,pay_and_use,yes,,paid,10,public,unknown,True,,,False,True,False,,06:00-22:00,False,,,,synthetic demo data
+demo:41,demo,,DEMO Toilet #41 (Hiranandani Estate),19.253853,72.965492,osm,,Hiranandani Estate,amenity:fuel,unknown,,unknown,,customers,limited,,True,,False,,,,24/7,True,,,,synthetic demo data
+demo:42,demo,,DEMO Toilet #42 (Hiranandani Estate),19.256059,72.961296,osm,,Hiranandani Estate,railway:station,yes,,paid,5,customers,limited,True,True,True,False,True,False,True,06:00-22:00,False,,,,synthetic demo data
+demo:43,demo,,DEMO Toilet #43 (Ghodbunder Rd (Kasarvadavali side)),19.260904,72.965517,osm,,Ghodbunder Rd (Kasarvadavali side),pay_and_use,unknown,,unknown,,public,unknown,True,True,True,False,,,True,24/7,True,,,,synthetic demo data
+demo:44,demo,,DEMO Toilet #44 (Ghodbunder Rd (Kasarvadavali side)),19.265527,72.977158,osm,,Ghodbunder Rd (Kasarvadavali side),railway:station,unknown,,unknown,,customers,yes,,True,True,False,,True,,,False,,,,synthetic demo data
+demo:45,demo,,DEMO Toilet #45 (Ghodbunder Rd (Kasarvadavali side)),19.258793,72.966859,osm,,Ghodbunder Rd (Kasarvadavali side),community,unknown,,unknown,,public,unknown,,,,False,,True,,06:00-22:00,False,,,,synthetic demo data
+demo:46,demo,,DEMO Toilet #46 (Kalwa),19.199054,73.002275,osm,,Kalwa,railway:station,yes,,paid,10,customers,limited,True,,True,False,,False,,06:00-22:00,False,,,,synthetic demo data
+demo:47,demo,,DEMO Toilet #47 (Kalwa),19.20197,72.996497,osm,,Kalwa,public,yes,,paid,5,public,limited,True,True,,False,True,True,,06:00-22:00,False,,,,synthetic demo data
+demo:48,demo,,DEMO Toilet #48 (Kalwa),19.195335,72.999844,osm,,Kalwa,public,yes,,paid,10,public,unknown,,True,,False,,False,True,06:00-22:00,False,,,,synthetic demo data
+demo:49,demo,,DEMO She toilet #49 (Mumbra),19.173338,73.024332,osm,,Mumbra,she_toilet,yes,,paid,10,public,limited,True,False,,True,,False,,24/7,True,,,,synthetic demo data
+demo:50,demo,,DEMO She toilet #50 (Mumbra),19.173911,73.018043,osm,,Mumbra,she_toilet,yes,,paid,10,public,limited,True,False,,True,,,True,06:00-22:00,False,,,,synthetic demo data
+demo:51,demo,,DEMO Toilet #51 (Mumbra),19.172807,73.016445,osm,,Mumbra,public,unknown,,unknown,,public,limited,True,True,True,False,,False,,24/7,True,,,,synthetic demo data
+demo:52,demo,,DEMO She toilet #52 (Diva),19.182448,73.04741,osm,,Diva,she_toilet,yes,,paid,10,public,no,True,False,,True,True,False,True,,False,,,,synthetic demo data
+demo:53,demo,,DEMO Toilet #53 (Diva),19.190661,73.042997,osm,,Diva,community,yes,,paid,2,public,yes,True,True,True,False,True,,,24/7,True,,,,synthetic demo data
+demo:54,demo,,DEMO Toilet #54 (Diva),19.184091,73.041263,osm,,Diva,amenity:fuel,yes,,paid,10,customers,no,True,True,,False,,,True,24/7,True,,,,synthetic demo data
+demo:55,demo,,DEMO Toilet #55 (Anand Nagar / Jakat Naka),19.182437,72.976357,osm,,Anand Nagar / Jakat Naka,public,yes,,paid,10,public,unknown,,True,True,False,,,,24/7,True,,,,synthetic demo data
+demo:56,demo,,DEMO Toilet #56 (Anand Nagar / Jakat Naka),19.172737,72.977133,osm,,Anand Nagar / Jakat Naka,railway:station,no,,free,,customers,unknown,True,,,False,,,,24/7,True,,,,synthetic demo data
+demo:57,demo,,DEMO She toilet #57 (Anand Nagar / Jakat Naka),19.172096,72.974763,osm,,Anand Nagar / Jakat Naka,she_toilet,unknown,,unknown,,public,yes,True,False,,True,,False,,,False,,,,synthetic demo data
+demo:58,demo,,DEMO Toilet #58 (Court Naka),19.197449,72.979008,osm,,Court Naka,amenity:fuel,yes,,paid,10,customers,unknown,True,,,False,True,True,,06:00-22:00,False,,,,synthetic demo data
+demo:59,demo,,DEMO Toilet #59 (Court Naka),19.193619,72.977688,osm,,Court Naka,amenity:fuel,unknown,,unknown,,customers,no,True,,,False,True,False,,06:00-22:00,False,,,,synthetic demo data
+demo:60,demo,,DEMO Toilet #60 (Court Naka),19.192183,72.984169,osm,,Court Naka,amenity:fuel,yes,,paid,2,customers,unknown,True,True,True,False,,False,,,False,,,,synthetic demo data

@@ -1,0 +1,24 @@
+# Render Blueprint: the Python API. Render → New → Blueprint → pick this repo.
+services:
+  - type: web
+    name: thane-toilets-api
+    runtime: python
+    plan: free
+    region: singapore           # closest Render region to Thane
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips "*"
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DATABASE_URL          # paste your Neon connection string when Render asks
+        sync: false
+      - key: IP_HASH_SALT
+        generateValue: true
+      - key: SEED_CSV              # loaded (upsert) on every start
+        value: data/seed/toilets_merged.csv
+      - key: TRUST_PROXY_HEADERS   # Netlify + Render sit in front of the app
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "*"

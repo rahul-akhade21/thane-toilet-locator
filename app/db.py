@@ -1,0 +1,310 @@
+"""Storage backends: SQLite (R*Tree + Haversine) and PostgreSQL/PostGIS.
+
+Both expose the same small interface used by app/main.py. Pick one with
+DATABASE_URL (sqlite:///path.db or postgresql://...).
+"""
+from __future__ import annotations
+
+import sqlite3
+import threading
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Optional
+
+from .config import ROOT, settings
+from .geo import bbox_around, haversine_m
+from .rating import cleanliness, fee_consensus
+
+CANDIDATE_CAP = 300  # max rows pulled from the radius query before filtering
+
+TOILET_COLS = (
+    "id, source, osm_id, name, lat, lng, coord_status, ward, locality, facility_type, fee_status, "
+    "fee_amount_inr, charge, access, wheelchair, female, male, unisex, is_pink, changing_table, "
+    "drinking_water, shower, opening_hours, is_24x7, operator, verified_on, source_ref"
+)
+
+
+TOILET_COLS_T = ", ".join("t." + c.strip() for c in TOILET_COLS.split(","))
+
+
+def _utcnow() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def _iso(dt: datetime) -> str:
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _bool(v):
+    return None if v is None else bool(v)
+
+
+class Repo:
+    """Interface. All methods return plain dicts."""
+
+    def nearby(self, lat: float, lng: float, radius_m: float) -> list[dict]: ...
+    def get(self, toilet_id: int) -> Optional[dict]: ...
+    def recent_reviews(self, toilet_id: int, limit: int = 5) -> list[dict]: ...
+    def has_recent_review(self, reporter: str, toilet_id: int, since: datetime) -> bool: ...
+    def has_recent_fee_report(self, reporter: str, toilet_id: int, since: datetime) -> bool: ...
+    def add_submission(self, toilet_id: int, reporter: str, near: bool, rating: Optional[int],
+                       comment: Optional[str], is_free: Optional[bool], fee: Optional[float]) -> None: ...
+    def summary(self) -> dict: ...
+
+
+def _shape(row: dict, clean, fee, distance_m: Optional[float] = None) -> dict:
+    out = {
+        "id": row["id"],
+        "name": row["name"] or "Public toilet",
+        "lat": row["lat"],
+        "lng": row["lng"],
+        "coord_status": row["coord_status"],
+        "osm_id": row["osm_id"],
+        "facility_type": row["facility_type"],
+        "locality": row["locality"],
+        "ward": row["ward"],
+        "source": row["source"],
+        "access": row["access"],
+        "wheelchair": row["wheelchair"],
+        "female": _bool(row["female"]),
+        "male": _bool(row["male"]),
+        "unisex": _bool(row["unisex"]),
+        "is_pink": bool(row["is_pink"]),
+        "changing_table": _bool(row["changing_table"]),
+        "drinking_water": _bool(row["drinking_water"]),
+        "shower": _bool(row["shower"]),
+        "opening_hours": row["opening_hours"],
+        "is_24x7": bool(row["is_24x7"]),
+        "operator": row["operator"],
+        "source_ref": row["source_ref"],
+        "verified": row["verified_on"] is not None,
+        "cleanliness": {"score": clean.score, "review_count": clean.review_count,
+                        "last_review_at": clean.last_review_at},
+        "fee": {"status": fee.status, "amount_inr": fee.fee_amount_inr,
+                "free_share": fee.free_share, "report_count": fee.report_count},
+    }
+    if distance_m is not None:
+        out["distance_m"] = round(distance_m)
+    return out
+
+
+# ---------------------------------------------------------------------------
+# SQLite
+# ---------------------------------------------------------------------------
+class SQLiteRepo(Repo):
+    def __init__(self, path: str):
+        self.path = path
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        self._local = threading.local()
+        with self._conn() as c:
+            c.executescript((ROOT / "db" / "schema_sqlite.sql").read_text())
+
+    def _conn(self) -> sqlite3.Connection:
+        conn = getattr(self._local, "conn", None)
+        if conn is None:
+            conn = sqlite3.connect(self.path, check_same_thread=False)
+            conn.row_factory = sqlite3.Row
+            conn.execute("PRAGMA foreign_keys = ON")
+            conn.create_function("haversine_m", 4, haversine_m, deterministic=True)
+            self._local.conn = conn
+        return conn
+
+    def _reviews_for(self, ids: list[int]) -> dict[int, list[dict]]:
+        out: dict[int, list[dict]] = {i: [] for i in ids}
+        if not ids:
+            return out
+        q = ",".join("?" * len(ids))
+        for r in self._conn().execute(
+            f"SELECT toilet_id, rating, near_toilet, created_at FROM toilet_reviews "
+            f"WHERE is_hidden = 0 AND toilet_id IN ({q})", ids):
+            out[r["toilet_id"]].append(dict(r))
+        return out
+
+    def _fees_for(self, ids: list[int]) -> dict[int, list[dict]]:
+        out: dict[int, list[dict]] = {i: [] for i in ids}
+        if not ids:
+            return out
+        q = ",".join("?" * len(ids))
+        for r in self._conn().execute(
+            f"SELECT toilet_id, is_free, fee_amount_inr, near_toilet, created_at FROM fee_reports "
+            f"WHERE is_hidden = 0 AND toilet_id IN ({q})", ids):
+            out[r["toilet_id"]].append(dict(r))
+        return out
+
+    def _enrich(self, rows: list[dict], dists: Optional[dict[int, float]] = None) -> list[dict]:
+        ids = [r["id"] for r in rows]
+        revs, fees = self._reviews_for(ids), self._fees_for(ids)
+        out = []
+        for r in rows:
+            c = cleanliness(revs[r["id"]])
+            f = fee_consensus(r["fee_status"], r["fee_amount_inr"], r["verified_on"] is not None, fees[r["id"]])
+            out.append(_shape(r, c, f, dists.get(r["id"]) if dists else None))
+        return out
+
+    def nearby(self, lat, lng, radius_m):
+        min_lat, max_lat, min_lng, max_lng = bbox_around(lat, lng, radius_m)
+        # R*Tree prunes to the bounding box; haversine_m() gives exact metres.
+        rows = self._conn().execute(
+            f"""
+            SELECT * FROM (
+              SELECT {TOILET_COLS_T},
+                     haversine_m(?, ?, t.lat, t.lng) AS distance_m
+              FROM toilets_rtree r JOIN toilets t ON t.id = r.id
+              WHERE r.min_lat >= ? AND r.max_lat <= ? AND r.min_lng >= ? AND r.max_lng <= ?
+                AND t.is_active = 1 AND coalesce(t.access, '') NOT IN ('private', 'no')
+            ) WHERE distance_m <= ?
+            ORDER BY distance_m LIMIT ?
+            """,
+            (lat, lng, min_lat, max_lat, min_lng, max_lng, radius_m, CANDIDATE_CAP),
+        ).fetchall()
+        rows = [dict(r) for r in rows]
+        return self._enrich(rows, {r["id"]: r["distance_m"] for r in rows})
+
+    def get(self, toilet_id):
+        row = self._conn().execute(f"SELECT {TOILET_COLS} FROM toilets WHERE id = ? AND is_active = 1",
+                                   (toilet_id,)).fetchone()
+        return self._enrich([dict(row)])[0] if row else None
+
+    def recent_reviews(self, toilet_id, limit=5):
+        return [dict(r) for r in self._conn().execute(
+            "SELECT rating, comment, created_at FROM toilet_reviews WHERE toilet_id = ? AND is_hidden = 0 "
+            "ORDER BY created_at DESC LIMIT ?", (toilet_id, limit))]
+
+    def has_recent_review(self, reporter, toilet_id, since):
+        return self._conn().execute(
+            "SELECT 1 FROM toilet_reviews WHERE reporter_hash = ? AND toilet_id = ? AND created_at >= ? LIMIT 1",
+            (reporter, toilet_id, _iso(since))).fetchone() is not None
+
+    def has_recent_fee_report(self, reporter, toilet_id, since):
+        return self._conn().execute(
+            "SELECT 1 FROM fee_reports WHERE reporter_hash = ? AND toilet_id = ? AND created_at >= ? LIMIT 1",
+            (reporter, toilet_id, _iso(since))).fetchone() is not None
+
+    def add_submission(self, toilet_id, reporter, near, rating, comment, is_free, fee):
+        conn = self._conn()
+        with conn:  # one transaction
+            if rating is not None:
+                conn.execute("INSERT INTO toilet_reviews (toilet_id, rating, comment, reporter_hash, near_toilet) "
+                             "VALUES (?, ?, ?, ?, ?)", (toilet_id, rating, comment, reporter, int(near)))
+            if is_free is not None:
+                conn.execute("INSERT INTO fee_reports (toilet_id, is_free, fee_amount_inr, reporter_hash, near_toilet) "
+                             "VALUES (?, ?, ?, ?, ?)", (toilet_id, int(is_free), fee, reporter, int(near)))
+
+    def summary(self):
+        c = self._conn()
+        return {
+            "toilets": c.execute("SELECT count(*) FROM toilets WHERE is_active = 1").fetchone()[0],
+            "demo_rows": c.execute("SELECT count(*) FROM toilets WHERE source = 'demo'").fetchone()[0],
+            "reviews": c.execute("SELECT count(*) FROM toilet_reviews").fetchone()[0],
+        }
+
+
+# ---------------------------------------------------------------------------
+# PostgreSQL / PostGIS
+# ---------------------------------------------------------------------------
+class PostgresRepo(Repo):
+    def __init__(self, dsn: str):
+        import psycopg  # lazy: only needed for Postgres
+        from psycopg.rows import dict_row
+        from psycopg_pool import ConnectionPool
+        self.dsn = dsn
+        with psycopg.connect(dsn, autocommit=True) as conn:
+            conn.execute((ROOT / "db" / "schema_postgis.sql").read_text())
+        # Reuse TLS connections: hosted Postgres (Neon/Supabase) is far from the API server.
+        self.pool = ConnectionPool(dsn, min_size=1, max_size=5, open=True, check=ConnectionPool.check_connection,
+                                   kwargs={"row_factory": dict_row, "autocommit": True})
+
+    def _c(self):
+        return self.pool.connection()
+
+    def _detail(self, conn, ids: list[int], dists: dict[int, float] | None = None) -> list[dict]:
+        if not ids:
+            return []
+        s = settings
+        rows = conn.execute(
+            f"""SELECT {TOILET_COLS_T}, r.score, r.review_count, r.last_review_at,
+                       f.status AS fee_cons, f.fee_amount_inr AS fee_amt_cons, f.free_share, f.report_count
+                FROM toilets t
+                CROSS JOIN LATERAL toilet_cleanliness(t.id, %s, %s, %s) r
+                CROSS JOIN LATERAL toilet_fee_consensus(t.id, %s, %s) f
+                WHERE t.id = ANY(%s)""",
+            (s.rating_prior_mean, s.rating_prior_weight, s.rating_half_life_days,
+             s.fee_half_life_days, s.fee_consensus_threshold, ids)).fetchall()
+        from .rating import Cleanliness, FeeConsensus
+        by_id = {}
+        for r in rows:
+            c = Cleanliness(float(r["score"]) if r["score"] is not None else None, r["review_count"], 0.0,
+                            r["last_review_at"].isoformat() if r["last_review_at"] else None)
+            amt = r["fee_amt_cons"] if r["fee_amt_cons"] is not None else r["fee_amount_inr"]
+            f = FeeConsensus(r["fee_cons"], float(amt) if amt is not None else None,
+                             float(r["free_share"]) if r["free_share"] is not None else None, r["report_count"])
+            by_id[r["id"]] = _shape(r, c, f, dists.get(r["id"]) if dists else None)
+        return [by_id[i] for i in ids if i in by_id]
+
+    def nearby(self, lat, lng, radius_m):
+        with self._c() as conn:
+            # Index-backed radius filter + KNN ordering (see nearby_toilets() in schema_postgis.sql).
+            base = conn.execute(
+                """SELECT t.id, ST_Distance(t.geog, me.g) AS d
+                   FROM toilets t, (SELECT ST_SetSRID(ST_MakePoint(%s, %s), 4326)::geography AS g) me
+                   WHERE t.is_active AND coalesce(t.access, '') NOT IN ('private', 'no')
+                     AND ST_DWithin(t.geog, me.g, %s)
+                   ORDER BY t.geog <-> me.g LIMIT %s""",
+                (lng, lat, radius_m, CANDIDATE_CAP)).fetchall()
+            dists = {r["id"]: float(r["d"]) for r in base}
+            out = self._detail(conn, list(dists), dists)
+        out.sort(key=lambda t: t["distance_m"])
+        return out
+
+    def get(self, toilet_id):
+        with self._c() as conn:
+            res = self._detail(conn, [toilet_id])
+        return res[0] if res else None
+
+    def recent_reviews(self, toilet_id, limit=5):
+        with self._c() as conn:
+            rows = conn.execute("SELECT rating, comment, created_at FROM toilet_reviews WHERE toilet_id = %s "
+                                "AND NOT is_hidden ORDER BY created_at DESC LIMIT %s", (toilet_id, limit)).fetchall()
+        return [{**r, "created_at": r["created_at"].isoformat()} for r in rows]
+
+    def has_recent_review(self, reporter, toilet_id, since):
+        with self._c() as conn:
+            return conn.execute("SELECT 1 FROM toilet_reviews WHERE reporter_hash = %s AND toilet_id = %s "
+                                "AND created_at >= %s LIMIT 1", (reporter, toilet_id, since)).fetchone() is not None
+
+    def has_recent_fee_report(self, reporter, toilet_id, since):
+        with self._c() as conn:
+            return conn.execute("SELECT 1 FROM fee_reports WHERE reporter_hash = %s AND toilet_id = %s "
+                                "AND created_at >= %s LIMIT 1", (reporter, toilet_id, since)).fetchone() is not None
+
+    def add_submission(self, toilet_id, reporter, near, rating, comment, is_free, fee):
+        with self._c() as conn, conn.transaction():
+            if rating is not None:
+                conn.execute("INSERT INTO toilet_reviews (toilet_id, rating, comment, reporter_hash, near_toilet) "
+                             "VALUES (%s, %s, %s, %s, %s)", (toilet_id, rating, comment, reporter, near))
+            if is_free is not None:
+                conn.execute("INSERT INTO fee_reports (toilet_id, is_free, fee_amount_inr, reporter_hash, near_toilet) "
+                             "VALUES (%s, %s, %s, %s, %s)", (toilet_id, is_free, fee, reporter, near))
+
+    def summary(self):
+        with self._c() as conn:
+            r = conn.execute("""SELECT (SELECT count(*) FROM toilets WHERE is_active) AS toilets,
+                                       (SELECT count(*) FROM toilets WHERE source = 'demo') AS demo_rows,
+                                       (SELECT count(*) FROM toilet_reviews) AS reviews""").fetchone()
+        return dict(r)
+
+
+def make_repo(url: str | None = None) -> Repo:
+    url = url or settings.database_url
+    if url.startswith("sqlite:///"):
+        path = url[len("sqlite:///"):]
+        if not Path(path).is_absolute():
+            path = str(ROOT / path)
+        return SQLiteRepo(path)
+    if url.startswith(("postgresql://", "postgres://")):
+        return PostgresRepo(url)
+    raise ValueError(f"Unsupported DATABASE_URL: {url}")
+
+
+def cooldown_since(hours: float) -> datetime:
+    return _utcnow() - timedelta(hours=hours)

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thane Toilet Finder</title>
+  <meta name="description" content="Find the nearest public toilet in Thane: distance, cleanliness rating, free or paid.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/icons/icon.svg" alt="" width="28" height="28">
+      <div>
+        <h1>Thane Toilet Finder</h1>
+        <p id="originLabel" class="origin-label">Locating…</p>
+      </div>
+    </div>
+    <button id="btnLocate" class="icon-btn" aria-label="Use my current location" title="Use my location">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm8.94 3A9 9 0 0 0 13 3.06V1h-2v2.06A9 9 0 0 0 3.06 11H1v2h2.06A9 9 0 0 0 11 20.94V23h2v-2.06A9 9 0 0 0 20.94 13H23v-2h-2.06ZM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg>
+    </button>
+  </header>
+
+  <div id="demoBanner" class="banner banner-warn" hidden>
+    Demo data: these toilets are made up for testing. Do not rely on them.
+  </div>
+  <div id="statusBanner" class="banner" role="status" aria-live="polite" hidden></div>
+
+  <nav class="chips" aria-label="Filters">
+    <button class="chip" data-filter="openNow" aria-pressed="false">🕒 Open now</button>
+    <button class="chip" data-filter="fee" data-value="free" aria-pressed="false">Free</button>
+    <button class="chip" data-filter="fee" data-value="paid" aria-pressed="false">Paid</button>
+    <button class="chip" data-filter="minRating" aria-pressed="false" id="chipRating">★ 3+</button>
+    <button class="chip" data-filter="access" data-value="public" aria-pressed="false">Public</button>
+    <button class="chip" data-filter="access" data-value="customers" aria-pressed="false">Customers only</button>
+    <button class="chip" data-filter="gender" data-value="women" aria-pressed="false">♀ Women / Pink</button>
+    <button class="chip" data-filter="gender" data-value="men" aria-pressed="false">♂ Men</button>
+    <button class="chip" data-filter="gender" data-value="unisex" aria-pressed="false">⚥ Unisex</button>
+    <button class="chip" data-filter="wheelchair" aria-pressed="false">♿ Wheelchair</button>
+    <button class="chip" data-filter="changing_table" aria-pressed="false">🚼 Changing table</button>
+    <button class="chip" data-filter="drinking_water" aria-pressed="false">🚰 Drinking water</button>
+    <button class="chip" data-filter="shower" aria-pressed="false">🚿 Shower</button>
+    <button class="chip chip-clear" id="chipClear" hidden>✕ Clear</button>
+  </nav>
+
+  <main id="main">
+    <section id="listView" class="list-view" aria-label="Nearest toilets">
+      <div id="skeleton" class="skeleton-list" aria-hidden="true">
+        <div class="card sk"></div><div class="card sk"></div><div class="card sk"></div>
+      </div>
+      <ol id="toiletList" class="toilet-list"></ol>
+      <div id="emptyState" class="empty" hidden></div>
+    </section>
+    <section id="mapView" class="map-view" aria-label="Map" hidden>
+      <div id="map"></div>
+      <div id="pinHint" class="pin-hint" hidden>Tap the map to set your location</div>
+    </section>
+  </main>
+
+  <div class="viewtoggle" role="tablist" aria-label="View">
+    <button role="tab" id="tabList" aria-selected="true">☰ List</button>
+    <button role="tab" id="tabMap" aria-selected="false">🗺 Map</button>
+  </div>
+
+  <footer class="disclaimer">
+    Toilet data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL),
+    Thane Smart City / TMC listings and community reports. Ratings, fees and hours are crowd-sourced and can be out of date;
+    pins marked “approx.” are not yet verified. Please check on arrival.
+  </footer>
+
+  <!-- Fallback: no GPS -->
+  <div id="fallbackSheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="fbTitle" hidden>
+    <div class="sheet-body">
+      <h2 id="fbTitle">Where are you?</h2>
+      <p id="fbReason" class="muted"></p>
+      <label for="localitySelect" class="field-label">Choose your area in Thane</label>
+      <select id="localitySelect"><option value="">Select a locality…</option></select>
+      <div class="row gap">
+        <button id="btnPin" class="btn btn-secondary">📍 Drop a pin on map</button>
+        <button id="btnRetryGps" class="btn btn-ghost">Try GPS again</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rating & fee modal -->
+  <div id="rateSheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="rateTitle" hidden>
+    <form id="rateForm" class="sheet-body" novalidate>
+      <div class="row space">
+        <h2 id="rateTitle">Rate this toilet</h2>
+        <button type="button" class="icon-btn" data-close aria-label="Close">✕</button>
+      </div>
+      <p id="rateName" class="muted"></p>
+
+      <fieldset class="stars" aria-label="Cleanliness rating">
+        <legend class="field-label">How clean was it?</legend>
+        <div class="star-row">
+          <button type="button" data-star="1" aria-label="1 star, very dirty">★</button>
+          <button type="button" data-star="2" aria-label="2 stars">★</button>
+          <button type="button" data-star="3" aria-label="3 stars, okay">★</button>
+          <button type="button" data-star="4" aria-label="4 stars">★</button>
+          <button type="button" data-star="5" aria-label="5 stars, spotless">★</button>
+        </div>
+        <p id="starText" class="muted small">Tap a star</p>
+      </fieldset>
+
+      <fieldset>
+        <legend class="field-label">Did you have to pay?</legend>
+        <div class="seg">
+          <button type="button" data-fee="free" aria-pressed="false">Free</button>
+          <button type="button" data-fee="paid" aria-pressed="false">Paid</button>
+        </div>
+        <div id="amountRow" class="amounts" hidden>
+          <button type="button" data-amt="2">₹2</button>
+          <button type="button" data-amt="5">₹5</button>
+          <button type="button" data-amt="10">₹10</button>
+          <input id="amtOther" type="number" inputmode="numeric" min="0" max="100" placeholder="₹ other" aria-label="Other amount in rupees">
+        </div>
+      </fieldset>
+
+      <label for="comment" class="field-label">Comment <span class="muted">(optional)</span></label>
+      <textarea id="comment" maxlength="280" rows="2" placeholder="e.g. water available, attendant present"></textarea>
+
+      <!-- Honeypot: hidden from humans, bots fill it -->
+      <div class="hp" aria-hidden="true">
+        <label>Website <input type="text" name="website" id="hpWebsite" tabindex="-1" autocomplete="off"></label>
+      </div>
+
+      <p id="rateError" class="error" role="alert" hidden></p>
+      <button id="btnSubmit" type="submit" class="btn btn-primary block" disabled>Submit</button>
+    </form>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

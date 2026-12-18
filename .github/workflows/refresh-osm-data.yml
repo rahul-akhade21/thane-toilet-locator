@@ -1,0 +1,32 @@
+# Fetches Thane toilets from OpenStreetMap, merges the Smart City / manual CSVs,
+# and commits the result. Render redeploys on the push and loads the new data.
+# Run it from GitHub: Actions → "Refresh toilet data" → Run workflow. Also runs monthly.
+name: Refresh toilet data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 3 1 * *"   # 1st of every month, 09:00 IST
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Fetch OpenStreetMap toilets (Overpass)
+        run: python scripts/fetch_osm.py
+      - name: Merge with Smart City + manual files
+        run: |
+          MANUAL=$(ls data/manual/*.csv 2>/dev/null | grep -v TEMPLATE || true)
+          python scripts/merge_csv.py --osm data/seed/osm_toilets.csv ${MANUAL:+--manual $MANUAL}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seed/osm_toilets.csv data/seed/osm_toilets.geojson data/seed/toilets_merged.csv data/seed/toilets_merged.geojson data/seed/dedupe_report.csv
+          git diff --cached --quiet || git commit -m "Refresh toilet data from OpenStreetMap"
+          git push
