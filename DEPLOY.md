@@ -67,6 +67,8 @@ Optional: in the project → **Custom domains** → **Set up a custom domain** y
 
 From now on every change pushed to GitHub redeploys the site by itself within a minute or two.
 
+**Cloudflare made a "Worker" instead of a Pages project?** (You'll see *Version ID* and *Edit code* on its page.) That works too. The repo's `wrangler.jsonc` sets everything, including `API_ORIGIN`, so skip the variable in the dashboard. If your Render address isn't `https://thane-toilets-api.onrender.com`, edit that line in `wrangler.jsonc` on GitHub and commit; Cloudflare redeploys by itself. The site address is `https://thane-toilet-locator.<your-subdomain>.workers.dev` (shown on the Worker's **Overview** page).
+
 **Already on Netlify?** The old Netlify site keeps working with its last version. Once the Cloudflare site works, you can leave Netlify as it is or delete the site there (**Site configuration** → **Delete this site**). If you ever go back to Netlify, the only setting is the Render URL in `netlify.toml`.
 
 ## Step 5: Refresh the OpenStreetMap toilets (3 min)

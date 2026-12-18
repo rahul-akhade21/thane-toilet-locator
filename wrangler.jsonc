@@ -1,0 +1,17 @@
+// Cloudflare Workers config (used by Workers Builds when this repo is connected).
+// The "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "thane-toilet-locator",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./web",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    // Your Render API address. Change it here if Render gave you a different one.
+    "API_ORIGIN": "https://thane-toilets-api.onrender.com"
+  }
+}
