@@ -37,6 +37,7 @@ CREATE TABLE IF NOT EXISTS toilets (
     verified_by      TEXT,
     verified_on      TEXT,
     source_ref       TEXT,
+    details          TEXT,
     is_active        INTEGER NOT NULL DEFAULT 1,
     created_at       TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now')),
     updated_at       TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now'))
@@ -81,3 +82,5 @@ CREATE TABLE IF NOT EXISTS fee_reports (
 );
 CREATE INDEX IF NOT EXISTS fee_reports_toilet_idx ON fee_reports (toilet_id, created_at);
 CREATE INDEX IF NOT EXISTS fee_reports_reporter_idx ON fee_reports (reporter_hash, toilet_id, created_at);
+
+CREATE TABLE IF NOT EXISTS seed_meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);

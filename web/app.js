@@ -1,9 +1,9 @@
-/* Thane Toilet Finder: vanilla JS + Leaflet PWA client. */
+/* Mumbai & Thane Toilet Finder: vanilla JS + Leaflet PWA client. */
 (() => {
   "use strict";
 
   // ------------------------------------------------------------------ state
-  const THANE_CENTER = { lat: 19.2183, lng: 72.9781 };
+  const DEFAULT_CENTER = { lat: 19.08, lng: 72.88 };  // between Mumbai and Thane
   const START_RADIUS = 2000, MAX_RADIUS = 10000, MIN_RESULTS = 5, REFETCH_AFTER_M = 250;
   const GPS_OPTS = { enableHighAccuracy: true, timeout: 12000, maximumAge: 15000 };
   const GPS_OPTS_LOW = { enableHighAccuracy: false, timeout: 15000, maximumAge: 120000 };
@@ -305,7 +305,7 @@
 
   function cardHtml(t) {
     const d = directionsLinks(t);
-    const sub = [t.locality, t.operator].filter(Boolean).map(esc).join(" · ");
+    const sub = [t.locality, t.operator, t.details].filter(Boolean).map(esc).join(" · ");
     return `<li class="card" data-id="${t.id}">
       <div class="top">
         <div><h3>${esc(t.name)}</h3>${sub ? `<p class="sub">${sub}</p>` : ""}</div>
@@ -345,7 +345,7 @@
   let map, markersLayer, meMarker, meCircle;
   function ensureMap() {
     if (map) return;
-    const c = state.origin || THANE_CENTER;
+    const c = state.origin || DEFAULT_CENTER;
     map = L.map("map", { zoomControl: true }).setView([c.lat, c.lng], 15);
     L.tileLayer(state.config?.tile_url || "https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, attribution: state.config?.tile_attribution || "&copy; OpenStreetMap contributors",
@@ -547,7 +547,7 @@
     setView("map");
     state.pinMode = true;
     el.pinHint.hidden = false;
-    if (!state.origin) map.setView([THANE_CENTER.lat, THANE_CENTER.lng], 13);
+    if (!state.origin) map.setView([DEFAULT_CENTER.lat, DEFAULT_CENTER.lng], 11);
   };
   el.tabList.onclick = () => setView("list");
   el.tabMap.onclick = () => setView("map");
@@ -557,7 +557,12 @@
     try {
       state.config = await (await fetch(api("/api/config"))).json();
       el.demo.hidden = !state.config.demo_data;
-      state.config.localities.forEach((l, i) => el.locality.add(new Option(l.name, i)));
+      const groups = {};
+      state.config.localities.forEach((l, i) => {
+        const city = l.city || "Other";
+        if (!groups[city]) { groups[city] = document.createElement("optgroup"); groups[city].label = city; el.locality.appendChild(groups[city]); }
+        groups[city].appendChild(new Option(l.name, i));
+      });
     } catch { /* offline: keep defaults */ }
     if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
     syncChips();

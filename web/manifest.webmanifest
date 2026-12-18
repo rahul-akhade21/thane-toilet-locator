@@ -1,7 +1,7 @@
 {
-  "name": "Thane Toilet Finder",
+  "name": "Mumbai & Thane Toilet Finder",
   "short_name": "Toilets",
-  "description": "Nearest public toilets in Thane with cleanliness ratings and free/paid status.",
+  "description": "Nearest public toilets in Mumbai and Thane with cleanliness ratings and free/paid status.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",

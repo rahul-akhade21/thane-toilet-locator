@@ -1,4 +1,4 @@
-"""Thane Public Toilet Locator API + static PWA.
+"""Mumbai & Thane Public Toilet Locator API + static PWA.
 
 Run:  uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 """
@@ -21,7 +21,7 @@ from .hours import is_open
 from .localities import LOCALITIES
 from .ratelimit import limiter, reporter_hash
 
-app = FastAPI(title="Thane Public Toilet Locator", version="0.1.0")
+app = FastAPI(title="Mumbai & Thane Public Toilet Locator", version="0.2.0")
 app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins, allow_methods=["GET", "POST"],
                    allow_headers=["Content-Type"])
 repo = make_repo()
@@ -37,9 +37,16 @@ def seed_on_startup():
     from .seed import read_csv, upsert
     full = path if Path(path).is_absolute() else ROOT / path
     if full.exists():
+        import hashlib
+        digest = hashlib.sha256(full.read_bytes()).hexdigest()
+        if repo.meta_get("seed_sha256") == digest:
+            print(f"Seed {path} unchanged; skipping")
+            return
         rows = read_csv(full)
         if rows:
-            upsert(repo, rows, deactivate_missing=False)
+            # Rows that vanished from the seed are hidden (their reviews are kept).
+            upsert(repo, rows, deactivate_missing=True)
+            repo.meta_set("seed_sha256", digest)
             print(f"Seeded {len(rows)} toilets from {path}")
 
 URL_RE = re.compile(r"(https?://|www\.|\.com\b|\.in\b|t\.me/)", re.I)

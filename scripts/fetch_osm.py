@@ -2,16 +2,16 @@
 """Fetch public toilets in Thane from OpenStreetMap (Overpass API) and write a
 clean seed file as GeoJSON + CSV.
 
-    python scripts/fetch_osm.py                       # bbox from THANE_BBOX
-    python scripts/fetch_osm.py --bbox 19.15,72.93,19.30,73.07 --include-private
+    python scripts/fetch_osm.py                       # Mumbai + Thane (app/coverage.py)
+    python scripts/fetch_osm.py --bbox 19.16,72.93,19.27,73.05 --include-private   # e.g. Thane only
     python scripts/fetch_osm.py --from-file raw.json  # re-normalise a saved response
 
 What it pulls:
   * amenity=toilets as nodes, ways and relations (`out center`, so areas become a point)
   * optional --include-host-toilets: toilets=yes on other features (fuel stations,
     malls, stations...), usually customers-only
-Bounding box defaults to Thane West + East, Kalwa and Mumbra (19.16,72.93,19.27,73.05),
-which keeps out Navi Mumbai and Mira-Bhayander results.
+The area defaults to Mumbai + Thane (app/coverage.py): a bounding box with Navi Mumbai,
+Mira-Bhayander and Uran/JNPT cut out.
 
 Normalised fields: fee (yes/no/unknown) + charge -> fee_status/fee_amount_inr,
 access (public/customers/permissive/private/unknown), wheelchair (yes/no/limited/unknown),
@@ -42,7 +42,7 @@ from app.seed import CSV_FIELDS  # noqa: E402
 
 _load_dotenv(ROOT / ".env")
 
-DEFAULT_BBOX = os.environ.get("THANE_BBOX", "19.16,72.93,19.27,73.05")
+from app.coverage import BBOX as DEFAULT_BBOX, in_coverage  # noqa: E402
 OVERPASS_URL = os.environ.get("OVERPASS_URL", "https://overpass-api.de/api/interpreter")
 MIRRORS = ["https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 USER_AGENT = "thane-toilet-locator/0.1 (open-source civic project)"
@@ -246,7 +246,8 @@ def main() -> None:
     rows, skipped = [], 0
     for el in raw.get("elements", []):
         r = normalise(el)
-        if r is None or (not args.include_private and r["access"] in ("private", "no")):
+        if r is None or (not args.include_private and r["access"] in ("private", "no")) \
+                or not in_coverage(r["lat"], r["lng"], args.bbox):
             skipped += 1
             continue
         rows.append(r)

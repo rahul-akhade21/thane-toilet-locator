@@ -1,4 +1,4 @@
-# Put Thane Toilet Finder online (GitHub → Render → Netlify)
+# Put the Mumbai & Thane Toilet Finder online (GitHub → Render → Netlify)
 
 No terminal needed: everything below happens in your web browser. It takes about 30 minutes the first time.
 
@@ -60,7 +60,7 @@ Optional: under **Domain management** you can add your own domain (e.g. `toilets
 
 ## Step 6: Load the real OpenStreetMap toilets (3 min)
 
-At first the app only has the 8 Smart City restrooms (with approximate pins). To add every toilet mapped in OpenStreetMap:
+The repo already includes the BMC (Mumbai) toilets and the Thane Smart City restrooms. To add or update every toilet mapped in OpenStreetMap:
 
 1. On GitHub, open your repo → **Actions** tab. If asked, click **I understand my workflows, go ahead and enable them**.
 2. Click **Refresh toilet data** on the left → **Run workflow** → **Run workflow**.
@@ -76,7 +76,7 @@ This also runs by itself on the 1st of every month.
 * **Change the app's look or text:** edit files in `web/`. Netlify redeploys within a minute of each commit.
 * **Hide a spam review:** in Neon, open **SQL Editor** and run `UPDATE toilet_reviews SET is_hidden = true WHERE id = 123;`
 
-* **Add the BMC (Mumbai) toilets near the Mulund border:** open https://data.opencity.in/dataset/mumbai-public-toilets-map, click **Download** to get the KML file. On GitHub, go to the `data/opencity/raw` folder (or create it), then **Add file** → **Upload files**, drop the KML and commit. The data refresh then runs by itself and keeps only the points inside the Thane area.
+* **Update the BMC (Mumbai) toilets:** download a newer KML from https://data.opencity.in/dataset/mumbai-public-toilets-map. On GitHub, open `data/opencity/raw`, delete the old `.kml`, then **Add file** → **Upload files** with the new one and commit. The data refresh runs by itself.
 
 ## Good to know
 

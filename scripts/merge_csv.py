@@ -5,7 +5,7 @@
     python scripts/merge_csv.py \
         --osm data/seed/osm_toilets.csv \
         --smart-city data/smart_city/thane_smart_city_restrooms.csv \
-        --opencity data/opencity/bmc_toilets_in_bbox.csv \
+        --opencity data/opencity/bmc_toilets.csv \
         --manual data/manual/verified_facilities.csv [more.csv ...] \
         --out-stem toilets_merged
 
@@ -24,7 +24,7 @@ Rules
     PLACEHOLDER_SEARCH_M of them as a candidate to verify.
   * OSM-vs-OSM duplicates (e.g. a node and a building outline for the same block)
     are also collapsed, preferring the amenity=toilets feature.
-  * Coordinates outside THANE_BBOX are rejected; lat/lng that look swapped are fixed
+  * Coordinates outside the Mumbai + Thane area (app/coverage.py) are rejected; lat/lng that look swapped are fixed
     and reported.
 Outputs <out-stem>.csv/.geojson and dedupe_report.csv (every match/near-miss with
 distance) so a human can audit the decisions.
@@ -43,7 +43,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 from app.geo import haversine_m  # noqa: E402
-from fetch_osm import CSV_FIELDS, DEFAULT_BBOX, write_outputs  # noqa: E402
+from app.coverage import BBOX as DEFAULT_BBOX, in_coverage  # noqa: E402
+from fetch_osm import CSV_FIELDS, write_outputs  # noqa: E402
 
 BOOL_FIELDS = {"female", "male", "unisex", "is_pink", "changing_table", "drinking_water", "shower", "is_24x7"}
 CURATED = ("manual", "smart_city", "opencity")
@@ -70,17 +71,15 @@ def clean_row(r: dict, source: str, idx: int, bbox, problems: list) -> dict | No
     except (KeyError, TypeError, ValueError):
         problems.append((source, idx, "missing/invalid lat,lng"))
         return None
-    s, w, n, e = bbox
-
     def inside(a, b):
-        return s <= a <= n and w <= b <= e
+        return in_coverage(a, b, bbox)
 
     if not inside(lat, lng):
         if inside(lng, lat):
             problems.append((source, idx, f"lat/lng looked swapped ({lat},{lng}); fixed"))
             lat, lng = lng, lat
         else:
-            problems.append((source, idx, f"outside Thane bbox ({lat},{lng}); skipped"))
+            problems.append((source, idx, f"outside the Mumbai + Thane area ({lat},{lng}); skipped"))
             return None
     out["lat"], out["lng"] = round(lat, 7), round(lng, 7)
     for b in BOOL_FIELDS:
@@ -129,16 +128,26 @@ class Grid:
     def add(self, row):
         self.cells.setdefault(self._key(row["lat"], row["lng"]), []).append(row)
 
-    def nearest(self, lat, lng):
+    def nearest(self, lat, lng, accept=None):
         ki, kj = self._key(lat, lng)
         best, best_d = None, float("inf")
         for di in (-1, 0, 1):
             for dj in (-1, 0, 1):
                 for row in self.cells.get((ki + di, kj + dj), []):
+                    if accept and not accept(row):
+                        continue
                     d = haversine_m(lat, lng, row["lat"], row["lng"])
                     if d < best_d:
                         best, best_d = row, d
         return best, best_d
+
+
+OFFICIAL_LISTS = ("smart_city", "opencity")
+
+
+def same_official_list(a: dict, b: dict) -> bool:
+    """Two entries of one official list are distinct facilities, however close."""
+    return a["source"] == b["source"] and a["source"] in OFFICIAL_LISTS
 
 
 def should_merge(a: dict, b: dict) -> tuple[bool, str]:
@@ -186,7 +195,7 @@ def main() -> None:
     ap.add_argument("--out-dir", default=str(ROOT / "data" / "seed"))
     ap.add_argument("--out-stem", default="toilets_merged")
     args = ap.parse_args()
-    bbox = tuple(float(x) for x in args.bbox.split(","))
+    bbox = args.bbox
 
     problems: list = []
     grid = Grid(args.radius)
@@ -194,7 +203,7 @@ def main() -> None:
     report: list[dict] = []
 
     def ingest(row: dict):
-        match, d = grid.nearest(row["lat"], row["lng"])
+        match, d = grid.nearest(row["lat"], row["lng"], accept=lambda other: not same_official_list(other, row))
         if match is not None and d <= args.radius:
             ok, why = should_merge(match, row)
             report.append({"incoming": row["source_key"], "existing": match["source_key"],

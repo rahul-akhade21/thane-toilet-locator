@@ -10,3 +10,31 @@ osm:way/922022885,osm:way/921577865,0.4,merged
 osm:way/1387774669,osm:node/12846796670,26.9,merged
 smart_city:TSC-UR-02,osm:node/12959165311,121.7,"placeholder pin: candidate OSM match, verify and fix coordinates"
 smart_city:TSC-UR-02,osm:node/13890965127,220.2,"placeholder pin: candidate OSM match, verify and fix coordinates"
+opencity:BMC-1b5ec29e-4fe4-44ca-9823-d1d6b988e1fd,osm:node/10810529517,21.6,merged
+opencity:BMC-a0727646-9fd3-40b3-8165-a350b4d5ed07,osm:node/4308851596,26.3,merged
+opencity:BMC-fa9c8c19-7c9c-4df7-9287-566cec2adfc1,osm:node/4294265880,14.1,merged
+opencity:BMC-c7cf7fc3-a7d4-4d64-9cd6-5029260eab4f,osm:node/4246251912,31.9,"near-miss (kept separate, check manually)"
+opencity:BMC-060e744b-d7de-4363-8c65-09545f8026e9,osm:way/1391518698,36.4,"near-miss (kept separate, check manually)"
+opencity:BMC-b138b591-0fbc-4ab1-bfeb-df35aedb4b37,osm:node/4784894322,17.5,merged
+opencity:BMC-8b3a882d-78c8-4c2d-b2af-6531914b861b,osm:node/4585363490,28.7,merged
+opencity:BMC-93c11e26-0810-4947-b4b2-042b59397af3,osm:node/10872822526,14.0,merged
+opencity:BMC-231304f5-967a-4c1e-85fb-80ebd8bd5424,osm:node/10845482739,11.2,merged
+opencity:BMC-6fc8df26-06c9-430f-b7a6-0d8ddf57d5be,osm:node/4321005547,17.2,merged
+opencity:BMC-26641cd3-d23e-4e78-9242-5852cb06959e,osm:node/4294263538,30.6,"near-miss (kept separate, check manually)"
+opencity:BMC-9cc1f3a1-3531-41ae-bbc2-a5af2ceffac8,osm:way/1391542763,19.2,merged
+opencity:BMC-1a186a5d-654b-4976-ac57-d4e9fe336f8f,osm:node/12863749645,29.0,merged
+opencity:BMC-1ff56065-c8c4-46b6-894c-e4b760e2ef21,osm:node/11955767428,38.8,"near-miss (kept separate, check manually)"
+opencity:BMC-9a5674dc-4840-4d89-9c89-1d5013a6a88a,osm:node/10775838855,19.9,merged
+opencity:BMC-8490019a-baa7-49f4-8a0f-63e151a5b9eb,osm:node/10804608600,16.2,merged
+opencity:BMC-124a00ce-34cb-4b4f-8c95-1730c0287633,osm:node/4294254222,5.7,merged
+opencity:BMC-7bb9b059-233b-42a4-9835-79628bd7cbdc,osm:node/11271586474,22.4,merged
+opencity:BMC-b8446a08-6eee-40a9-9d9c-5ff39692d33e,osm:node/11271586474,35.9,"near-miss (kept separate, check manually)"
+opencity:BMC-820aab0e-26f1-4b6b-adfb-f5af49e8f857,osm:node/11271609127,24.0,merged
+opencity:BMC-7de601c3-c987-4e57-b551-9d5e2a2b3967,osm:node/10301015929,25.3,merged
+opencity:BMC-dddd6cb5-597f-4701-b6e3-9795473e4bcb,osm:node/6245422925,33.9,"near-miss (kept separate, check manually)"
+opencity:BMC-37717b17-27ef-4042-9d7e-2bddc3291097,osm:node/6245422925,25.8,merged
+opencity:BMC-92bad3ef-e7e0-48f1-b124-6e22e05bc141,osm:node/6245422924,36.2,"near-miss (kept separate, check manually)"
+opencity:BMC-639d229a-33c5-4ac5-a1be-18319bb4b092,osm:node/10810529517,35.8,"near-miss (kept separate, check manually)"
+opencity:BMC-c7bc3691-f9b0-41b9-88e1-8ae224a7d1d3,osm:way/1390292387,26.0,merged
+opencity:BMC-cab7294d-3f98-47e4-aafd-89765b8bce60,osm:way/1390292387,9.4,merged
+opencity:BMC-c4e7f859-deb5-410a-9e8a-19c670d74768,osm:node/5839245285,15.5,merged

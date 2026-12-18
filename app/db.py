@@ -20,7 +20,7 @@ CANDIDATE_CAP = 300  # max rows pulled from the radius query before filtering
 TOILET_COLS = (
     "id, source, osm_id, name, lat, lng, coord_status, ward, locality, facility_type, fee_status, "
     "fee_amount_inr, charge, access, wheelchair, female, male, unisex, is_pink, changing_table, "
-    "drinking_water, shower, opening_hours, is_24x7, operator, verified_on, source_ref"
+    "drinking_water, shower, opening_hours, is_24x7, operator, verified_on, source_ref, details"
 )
 
 
@@ -77,6 +77,7 @@ def _shape(row: dict, clean, fee, distance_m: Optional[float] = None) -> dict:
         "is_24x7": bool(row["is_24x7"]),
         "operator": row["operator"],
         "source_ref": row["source_ref"],
+        "details": row["details"],
         "verified": row["verified_on"] is not None,
         "cleanliness": {"score": clean.score, "review_count": clean.review_count,
                         "last_review_at": clean.last_review_at},
@@ -98,6 +99,9 @@ class SQLiteRepo(Repo):
         self._local = threading.local()
         with self._conn() as c:
             c.executescript((ROOT / "db" / "schema_sqlite.sql").read_text())
+            cols = {r[1] for r in c.execute("PRAGMA table_info(toilets)")}
+            if "details" not in cols:  # database from an earlier version
+                c.execute("ALTER TABLE toilets ADD COLUMN details TEXT")
 
     def _conn(self) -> sqlite3.Connection:
         conn = getattr(self._local, "conn", None)
@@ -189,6 +193,14 @@ class SQLiteRepo(Repo):
             if is_free is not None:
                 conn.execute("INSERT INTO fee_reports (toilet_id, is_free, fee_amount_inr, reporter_hash, near_toilet) "
                              "VALUES (?, ?, ?, ?, ?)", (toilet_id, int(is_free), fee, reporter, int(near)))
+
+    def meta_get(self, k):
+        r = self._conn().execute("SELECT v FROM seed_meta WHERE k = ?", (k,)).fetchone()
+        return r[0] if r else None
+
+    def meta_set(self, k, v):
+        with self._conn() as c:
+            c.execute("INSERT INTO seed_meta (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v", (k, v))
 
     def summary(self):
         c = self._conn()
@@ -285,6 +297,16 @@ class PostgresRepo(Repo):
             if is_free is not None:
                 conn.execute("INSERT INTO fee_reports (toilet_id, is_free, fee_amount_inr, reporter_hash, near_toilet) "
                              "VALUES (%s, %s, %s, %s, %s)", (toilet_id, is_free, fee, reporter, near))
+
+    def meta_get(self, k):
+        with self._c() as conn:
+            r = conn.execute("SELECT v FROM seed_meta WHERE k = %s", (k,)).fetchone()
+        return r["v"] if r else None
+
+    def meta_set(self, k, v):
+        with self._c() as conn:
+            conn.execute("INSERT INTO seed_meta (k, v) VALUES (%s, %s) ON CONFLICT (k) DO UPDATE SET v = excluded.v",
+                         (k, v))
 
     def summary(self):
         with self._c() as conn:

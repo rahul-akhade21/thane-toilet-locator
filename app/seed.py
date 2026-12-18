@@ -10,7 +10,7 @@ CSV_FIELDS = [
     "source_key", "source", "osm_id", "name", "lat", "lng", "coord_status", "ward", "locality", "facility_type",
     "fee", "charge", "fee_status", "fee_amount_inr", "access", "wheelchair", "female", "male", "unisex", "is_pink",
     "changing_table", "drinking_water", "shower", "opening_hours", "is_24x7", "operator",
-    "verified_by", "verified_on", "source_ref",
+    "verified_by", "verified_on", "source_ref", "details",
 ]
 COLS = [c for c in CSV_FIELDS if c != "fee"]  # 'fee' is the raw OSM tag; DB keeps normalised fee_status
 BOOLS = {"female", "male", "unisex", "is_pink", "changing_table", "drinking_water", "shower", "is_24x7"}

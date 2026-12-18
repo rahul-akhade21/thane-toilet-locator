@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Import BMC's "Map of Public Toilets in Mumbai" (published on OpenCity) and keep
-only the points inside THANE_BBOX, for merging with merge_csv.py.
+"""Import BMC's "Map of Public Toilets in Mumbai" (published on OpenCity) for merging
+with merge_csv.py.
 
     python scripts/import_opencity.py                      # uses data/opencity/raw/*.kml|kmz|geojson if present
     python scripts/import_opencity.py --file toilets.kml   # use a specific file
@@ -10,14 +10,15 @@ usually can't download the file. Download it once in your browser from the datas
 page and commit it to data/opencity/raw/. The workflow re-imports it on every push.
 
 Source:  https://data.opencity.in/dataset/mumbai-public-toilets-map
-         Brihanmumbai Municipal Corporation (portal.mcgm.gov.in), via OpenCity.
+         Brihanmumbai Municipal Corporation (portal.mcgm.gov.in, SWM department), via OpenCity.
 Licence: listed on OpenCity as "Other (Public Domain) [Open Data]". Keep the
-         attribution "Toilet locations: BMC via OpenCity" in the app.
+         attribution "BMC via OpenCity" in the app.
 
-Why only a few rows: BMC covers Mumbai, which ends at the Thane border. Inside the
-Thane box that means Mulund (and the Anand Nagar / Mulund check-naka edge), which is
-handy for people right at the border. Those rows are labelled "Mumbai (BMC)".
-Output: data/opencity/bmc_toilets_in_bbox.csv (same columns as the Smart City CSV).
+The file (Dec 2025 version) has ~8,400 toilet blocks with Address, Ward,
+Count_of_F / Count_of_M (seats for women / men) and a GlobalID. Blocks that share
+exactly the same coordinates are combined into one row (seat counts added up).
+There is no fee or opening-hours data: those come from crowd reports.
+Output: data/opencity/bmc_toilets.csv (same columns as the Smart City CSV).
 """
 from __future__ import annotations
 
@@ -38,14 +39,15 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
-from fetch_osm import DEFAULT_BBOX, USER_AGENT  # noqa: E402
+from app.coverage import BBOX as DEFAULT_BBOX, in_coverage  # noqa: E402
+from fetch_osm import USER_AGENT  # noqa: E402
 
 CKAN = "https://data.opencity.in/api/3/action/package_show?id=mumbai-public-toilets-map"
 DATASET_URL = "https://data.opencity.in/dataset/mumbai-public-toilets-map"
 OUT_FIELDS = ["manual_id", "name", "lat", "lng", "coord_status", "ward", "locality", "facility_type", "is_pink",
               "female", "male", "unisex", "fee_status", "fee_amount_inr", "wheelchair", "changing_table",
               "drinking_water", "shower", "opening_hours", "operator", "source_ref", "verified_by", "verified_on",
-              "no_merge", "notes"]
+              "no_merge", "notes", "details"]
 TAG = re.compile(r"<[^>]+>")
 
 
@@ -131,47 +133,66 @@ def parse_geojson(data: bytes) -> list[dict]:
     return out
 
 
-def count_in(blob: str, *words: str) -> int | None:
-    for w in words:
-        m = re.search(rf"\b{w}\b\D{{0,25}}(\d+)", blob, re.I)
-        if m:
-            return int(m.group(1))
-    return None
+# BMC ward code -> area name (for the locality line in the app)
+WARDS = {
+    "A": "Colaba / Fort", "B": "Sandhurst Road / Dongri", "C": "Marine Lines / Kalbadevi", "D": "Grant Road / Malabar Hill",
+    "E": "Byculla", "FN": "Matunga / Sion", "FS": "Parel", "GN": "Dadar / Mahim / Dharavi", "GS": "Worli / Prabhadevi",
+    "HE": "Bandra (E) / Santacruz (E)", "HW": "Bandra (W) / Khar (W)", "KE": "Andheri (E)", "KW": "Andheri (W)",
+    "L": "Kurla", "ME": "Chembur (E) / Mankhurd", "MW": "Chembur", "N": "Ghatkopar", "PN": "Malad",
+    "PS": "Goregaon", "RC": "Borivali", "RN": "Dahisar", "RS": "Kandivali", "S": "Bhandup / Powai / Vikhroli",
+    "T": "Mulund",
+}
 
 
-def to_row(rec: dict) -> dict:
-    extra = rec.get("extra") or {}
-    blob = " ".join([rec.get("description", "")] + [f"{k} {v}" for k, v in extra.items()])
-    ladies = count_in(blob, "ladies", "female", "women")
-    gents = count_in(blob, "gents", "male", "men")
-    lower = blob.lower()
-    key = hashlib.sha1(f"{rec['lat']:.5f},{rec['lng']:.5f}".encode()).hexdigest()[:10]
-    return {
-        "manual_id": f"BMC-{key}",
-        "name": (rec.get("name") or "BMC public toilet").strip()[:120],
-        "lat": round(rec["lat"], 7), "lng": round(rec["lng"], 7),
-        "coord_status": "official",
-        "ward": extra.get("Ward") or extra.get("ward") or "",
-        "locality": "Mumbai (BMC)",
-        "facility_type": "pay_and_use" if "pay" in lower else "community" if "community" in lower else "public",
-        "is_pink": "",
-        "female": "" if ladies is None else int(ladies > 0),
-        "male": "" if gents is None else int(gents > 0),
-        "unisex": "", "fee_status": "paid" if "pay and use" in lower or "pay & use" in lower else "",
-        "fee_amount_inr": "", "wheelchair": "", "changing_table": "", "drinking_water": "", "shower": "",
-        "opening_hours": "24/7" if "24 hr" in lower or "24x7" in lower or "24 x 7" in lower else "",
-        "operator": "BMC",
-        "source_ref": f"BMC via OpenCity ({DATASET_URL}), public domain",
-        "verified_by": "", "verified_on": "", "no_merge": "",
-        "notes": rec.get("description", "")[:300],
-    }
+def _int(v) -> int | None:
+    try:
+        return int(float(v))
+    except (TypeError, ValueError):
+        return None
+
+
+def to_rows(recs: list[dict]) -> list[dict]:
+    """Combine blocks at identical coordinates, then shape like the Smart City CSV."""
+    groups: dict[tuple, list[dict]] = {}
+    for r in recs:
+        groups.setdefault((round(r["lat"], 6), round(r["lng"], 6)), []).append(r)
+    rows = []
+    for (lat, lng), grp in groups.items():
+        ex = [g.get("extra") or {} for g in grp]
+        f = [_int(e.get("Count_of_F")) for e in ex]
+        m = [_int(e.get("Count_of_M")) for e in ex]
+        fs = sum(x for x in f if x) if any(x is not None for x in f) else None
+        ms = sum(x for x in m if x) if any(x is not None for x in m) else None
+        addr = next((e.get("Address") for e in ex if e.get("Address")), None) or grp[0].get("name") or "BMC public toilet"
+        ward = next((e.get("Ward") for e in ex if e.get("Ward")), "")
+        gid = sorted(e.get("GlobalID") or "" for e in ex)[0]
+        key = gid or hashlib.sha1(f"{lat:.6f},{lng:.6f}".encode()).hexdigest()[:12]
+        seats = " + ".join(x for x in (f"{fs} women's" if fs else "", f"{ms} men's" if ms else "") if x)
+        note = f"{len(grp)} blocks at this point. " if len(grp) > 1 else ""
+        rows.append({
+            "manual_id": f"BMC-{key}",
+            "name": " ".join(addr.split())[:120],
+            "lat": lat, "lng": lng, "coord_status": "official",
+            "ward": ward, "locality": WARDS.get(ward.upper(), "Mumbai") + " (Mumbai)",
+            "facility_type": "community", "is_pink": "",
+            "female": "" if fs is None else int(fs > 0),
+            "male": "" if ms is None else int(ms > 0),
+            "unisex": "", "fee_status": "", "fee_amount_inr": "", "wheelchair": "", "changing_table": "",
+            "drinking_water": "", "shower": "", "opening_hours": "",
+            "operator": "BMC",
+            "source_ref": f"BMC via OpenCity ({DATASET_URL}), public domain",
+            "verified_by": "", "verified_on": "", "no_merge": "",
+            "notes": "",
+            "details": f"{note}{'Seats: ' + seats if seats else ''}".strip(),
+        })
+    return rows
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--file", help="local KML/KMZ/GeoJSON instead of downloading")
     ap.add_argument("--bbox", default=DEFAULT_BBOX)
-    ap.add_argument("--out", default=str(ROOT / "data" / "opencity" / "bmc_toilets_in_bbox.csv"))
+    ap.add_argument("--out", default=str(ROOT / "data" / "opencity" / "bmc_toilets.csv"))
     args = ap.parse_args()
 
     raw = sorted(p for p in (ROOT / "data" / "opencity" / "raw").glob("*")
@@ -179,21 +200,15 @@ def main() -> None:
     src = args.file or (str(raw[-1]) if raw else None) or find_resource_url()
     data, where = load_bytes(src)
     recs = parse_geojson(data) if data.lstrip()[:1] == b"{" else parse_kml(data)
-    s, w, n, e = (float(x) for x in args.bbox.split(","))
-    inside = [r for r in recs if s <= r["lat"] <= n and w <= r["lng"] <= e]
-    rows = {}
-    for r in inside:
-        row = to_row(r)
-        rows[row["manual_id"]] = row  # same coordinates twice -> one row
+    inside = [r for r in recs if in_coverage(r["lat"], r["lng"], args.bbox)]
+    rows = to_rows(inside)
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     with open(args.out, "w", newline="", encoding="utf-8") as f:
         wr = csv.DictWriter(f, fieldnames=OUT_FIELDS)
         wr.writeheader()
-        wr.writerows(rows.values())
-    print(f"OpenCity/BMC: {len(recs)} toilets in file ({where}); {len(inside)} inside the Thane box {args.bbox}; "
-          f"wrote {len(rows)} rows to {args.out}")
-    for r in list(rows.values())[:15]:
-        print(f"  {r['lat']:.5f},{r['lng']:.5f}  {r['name']}")
+        wr.writerows(rows)
+    print(f"OpenCity/BMC: {len(recs)} toilet blocks in {where}; {len(inside)} inside the service area; "
+          f"{len(rows)} distinct locations written to {args.out}")
 
 
 if __name__ == "__main__":

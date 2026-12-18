@@ -4,7 +4,7 @@ services:
     name: thane-toilets-api
     runtime: python
     plan: free
-    region: singapore           # closest Render region to Thane
+    region: singapore           # closest Render region to Mumbai
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips "*"
     healthCheckPath: /api/health

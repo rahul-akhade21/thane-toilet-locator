@@ -40,6 +40,7 @@ CREATE TABLE IF NOT EXISTS toilets (
     verified_by      TEXT,                          -- who manually verified (manual rows)
     verified_on      DATE,
     source_ref       TEXT,                          -- URL / document reference for manual rows
+    details          TEXT,                          -- short public note, e.g. seat counts
     is_active        BOOLEAN NOT NULL DEFAULT TRUE,
     created_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
     updated_at       TIMESTAMPTZ NOT NULL DEFAULT now()
@@ -196,3 +197,17 @@ $$;
 
 -- Example:
 --   SELECT * FROM nearby_toilets(19.1862, 72.9759, 1500, 20);   -- around Thane station (W)
+
+-- ---------------------------------------------------------------------------
+-- Migrations for databases created by an earlier version (safe to re-run)
+-- ---------------------------------------------------------------------------
+ALTER TABLE toilets ADD COLUMN IF NOT EXISTS details TEXT;
+ALTER TABLE toilets DROP CONSTRAINT IF EXISTS toilets_source_check;
+ALTER TABLE toilets ADD CONSTRAINT toilets_source_check
+    CHECK (source IN ('osm','manual','smart_city','opencity','merged','demo','user'));
+ALTER TABLE toilets DROP CONSTRAINT IF EXISTS toilets_coord_status_check;
+ALTER TABLE toilets ADD CONSTRAINT toilets_coord_status_check
+    CHECK (coord_status IN ('osm','official','surveyed','placeholder'));
+
+-- Remembers which seed file was last loaded, so restarts skip an unchanged seed.
+CREATE TABLE IF NOT EXISTS seed_meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);
