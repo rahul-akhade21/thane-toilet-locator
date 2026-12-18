@@ -2,8 +2,12 @@
 """Import BMC's "Map of Public Toilets in Mumbai" (published on OpenCity) and keep
 only the points inside THANE_BBOX, for merging with merge_csv.py.
 
-    python scripts/import_opencity.py                      # finds the file via OpenCity's CKAN API
-    python scripts/import_opencity.py --file toilets.kml   # use a file you downloaded yourself
+    python scripts/import_opencity.py                      # uses data/opencity/raw/*.kml|kmz|geojson if present
+    python scripts/import_opencity.py --file toilets.kml   # use a specific file
+
+OpenCity sits behind Cloudflare's bot check, so scripts (including GitHub Actions)
+usually can't download the file. Download it once in your browser from the dataset
+page and commit it to data/opencity/raw/. The workflow re-imports it on every push.
 
 Source:  https://data.opencity.in/dataset/mumbai-public-toilets-map
          Brihanmumbai Municipal Corporation (portal.mcgm.gov.in), via OpenCity.
@@ -170,7 +174,9 @@ def main() -> None:
     ap.add_argument("--out", default=str(ROOT / "data" / "opencity" / "bmc_toilets_in_bbox.csv"))
     args = ap.parse_args()
 
-    src = args.file or find_resource_url()
+    raw = sorted(p for p in (ROOT / "data" / "opencity" / "raw").glob("*")
+                 if p.suffix.lower() in (".kml", ".kmz", ".geojson", ".json"))
+    src = args.file or (str(raw[-1]) if raw else None) or find_resource_url()
     data, where = load_bytes(src)
     recs = parse_geojson(data) if data.lstrip()[:1] == b"{" else parse_kml(data)
     s, w, n, e = (float(x) for x in args.bbox.split(","))

@@ -76,6 +76,8 @@ This also runs by itself on the 1st of every month.
 * **Change the app's look or text:** edit files in `web/`. Netlify redeploys within a minute of each commit.
 * **Hide a spam review:** in Neon, open **SQL Editor** and run `UPDATE toilet_reviews SET is_hidden = true WHERE id = 123;`
 
+* **Add the BMC (Mumbai) toilets near the Mulund border:** open https://data.opencity.in/dataset/mumbai-public-toilets-map, click **Download** to get the KML file. On GitHub, go to the `data/opencity/raw` folder (or create it), then **Add file** → **Upload files**, drop the KML and commit. The data refresh then runs by itself and keeps only the points inside the Thane area.
+
 ## Good to know
 
 * **Render's free plan sleeps** after 15 minutes without visitors. The first person after that waits about 50 seconds while it wakes up. Render's Starter plan (about $7/month) stays awake. Alternatively, a free uptime monitor (e.g. UptimeRobot) can ping `<your Render URL>/api/health` every 10 minutes.
