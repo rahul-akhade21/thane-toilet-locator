@@ -16,6 +16,8 @@ Rules
   * Two points within --radius metres (default 30, Haversine) are treated as the same
     facility, EXCEPT when one is flagged pink/she toilet and the other is not (women's
     blocks often sit right next to a general block) or a manual row says no_merge=1.
+  * Two entries of one official list (BMC, Smart City) are never merged, not even through
+    an OSM feature that sits between them.
   * Curated (Smart City / manual) values override OSM values field-by-field; empty
     cells keep the OSM value. The merged row keeps the OSM key and records both sources.
   * Coordinates: a curated pin replaces the OSM pin only if coord_status=surveyed.
@@ -42,7 +44,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
-from app.geo import haversine_m  # noqa: E402
+from app.geo import EARTH_RADIUS_M, haversine_m  # noqa: E402
 from app.coverage import BBOX as DEFAULT_BBOX, in_coverage  # noqa: E402
 from fetch_osm import CSV_FIELDS, write_outputs  # noqa: E402
 
@@ -114,26 +116,36 @@ def clean_row(r: dict, source: str, idx: int, bbox, problems: list) -> dict | No
 
 
 class Grid:
-    """Uniform grid spatial hash; cell ~= radius so a 3x3 lookup is exhaustive."""
+    """Uniform grid spatial hash with cells slightly larger than the radius, so looking
+    `reach` cells each way finds everything within reach * radius.
+
+    Longitude cells get wider in degrees away from the equator. Their width is fixed per
+    latitude row, and a lookup works out the column again for every row it visits: a width
+    taken from the point's own latitude would shift the column numbers between neighbours
+    and hide some of them."""
 
     def __init__(self, radius_m: float):
         self.r = radius_m
-        self.dlat = radius_m / 111_320.0
+        self.dlat = math.degrees(radius_m * 1.01 / EARTH_RADIUS_M)
         self.cells: dict[tuple[int, int], list[dict]] = {}
 
-    def _key(self, lat, lng):
-        dlng = self.dlat / max(math.cos(math.radians(lat)), 1e-6)
-        return int(lat // self.dlat), int(lng // dlng)
+    def _row(self, lat):
+        return math.floor(lat / self.dlat)
+
+    def _col(self, row, lng):
+        return math.floor(lng * max(math.cos(math.radians(row * self.dlat)), 1e-6) / self.dlat)
 
     def add(self, row):
-        self.cells.setdefault(self._key(row["lat"], row["lng"]), []).append(row)
+        i = self._row(row["lat"])
+        self.cells.setdefault((i, self._col(i, row["lng"])), []).append(row)
 
-    def nearest(self, lat, lng, accept=None):
-        ki, kj = self._key(lat, lng)
+    def nearest(self, lat, lng, accept=None, reach=1):
+        ki = self._row(lat)
         best, best_d = None, float("inf")
-        for di in (-1, 0, 1):
-            for dj in (-1, 0, 1):
-                for row in self.cells.get((ki + di, kj + dj), []):
+        for i in range(ki - reach, ki + reach + 1):
+            kj = self._col(i, lng)
+            for j in range(kj - reach, kj + reach + 1):
+                for row in self.cells.get((i, j), []):
                     if accept and not accept(row):
                         continue
                     d = haversine_m(lat, lng, row["lat"], row["lng"])
@@ -146,14 +158,17 @@ OFFICIAL_LISTS = ("smart_city", "opencity")
 
 
 def same_official_list(a: dict, b: dict) -> bool:
-    """Two entries of one official list are distinct facilities, however close."""
-    return a["source"] == b["source"] and a["source"] in OFFICIAL_LISTS
+    """Two entries of one official list are distinct facilities, however close. That holds
+    too when one of them has already been folded into an OSM feature."""
+    def lists(r):
+        return {r["source"], *r.get("_lists", ())} & set(OFFICIAL_LISTS)
+    return bool(lists(a) & lists(b))
 
 
 def should_merge(a: dict, b: dict) -> tuple[bool, str]:
     if a.get("no_merge") or b.get("no_merge"):
         return False, "no_merge flag"
-    if bool(a.get("is_pink")) != bool(b.get("is_pink")) and (a["source"] in CURATED or b["source"] in CURATED):
+    if bool(a.get("is_pink")) != bool(b.get("is_pink")):
         return False, "pink vs general block kept separate"
     return True, "merged"
 
@@ -174,6 +189,7 @@ def merge_into(base: dict, new: dict) -> None:
             base["lat"], base["lng"], base["coord_status"] = new["lat"], new["lng"], new["coord_status"]
         else:
             base["coord_status"] = base.get("coord_status") or "osm"
+        base.setdefault("_lists", set()).add(new["source"])
         base["source"] = "merged" if base["source"] in ("osm", "merged") else new["source"]
         base["source_ref"] = "; ".join(x for x in (base.get("source_ref"), new.get("source_ref")) if x) or None
         base.setdefault("_manual_keys", []).append(new["source_key"])
@@ -203,7 +219,15 @@ def main() -> None:
     report: list[dict] = []
 
     def ingest(row: dict):
-        match, d = grid.nearest(row["lat"], row["lng"], accept=lambda other: not same_official_list(other, row))
+        def different_list(other):
+            return not same_official_list(other, row)
+
+        # Prefer the nearest toilet this row may merge with. Without this, a pink block next
+        # to a general one would hide a second listing of the same general block.
+        match, d = grid.nearest(row["lat"], row["lng"],
+                                accept=lambda other: different_list(other) and should_merge(other, row)[0])
+        if match is None or d > args.radius:
+            match, d = grid.nearest(row["lat"], row["lng"], accept=different_list, reach=2)
         if match is not None and d <= args.radius:
             ok, why = should_merge(match, row)
             report.append({"incoming": row["source_key"], "existing": match["source_key"],

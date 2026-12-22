@@ -54,7 +54,7 @@
   }
 
   function fmtDistance(m) {
-    return m < 1000 ? `${Math.round(m / 10) * 10} m away` : `${(m / 1000).toFixed(1)} km away`;
+    return m < 995 ? `${Math.round(m / 10) * 10} m away` : `${(m / 1000).toFixed(1)} km away`;
   }
 
   const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
@@ -121,12 +121,16 @@
         for (const part of rest.split(",")) {
           const m = part.trim().match(TIME_RE);
           if (!m) return null;
-          ranges.push([+m[1] * 60 + +m[2], +m[3] * 60 + +m[4]]);
+          const start = +m[1] * 60 + +m[2];
+          let end = +m[3] * 60 + +m[4];
+          if (+m[2] > 59 || +m[4] > 59 || start >= 1440) return null;
+          if (end > 1440) { end -= 1440; if (end > start) return null; } // 22:00-26:00 = 22:00-02:00
+          ranges.push([start, end]);
         }
       }
       for (const d of days) week[d] = ranges;
     }
-    return week;
+    return Object.keys(week).length ? week : null;
   }
   function isOpenNow(oh) {
     const week = parseHours(oh);
@@ -221,7 +225,26 @@
   }
 
   // ------------------------------------------------------------------- data
+  // The API returns at most API_LIMIT toilets. When there are more than that nearby, filters
+  // are sent to the server too, so a rare feature is looked for in the whole radius.
+  const API_LIMIT = 300;
   let fetchSeq = 0;
+  function serverFilters() {
+    const f = state.filters, q = {};
+    if (f.city) q.city = f.city;
+    if (f.openNow) q.open_now = true;
+    if (f.fee) q.fee = f.fee;
+    if (f.minRating) q.min_rating = f.minRating;
+    if (f.access) q.access = f.access;
+    if (f.gender) q.gender = f.gender;
+    for (const k of ["wheelchair", "changing_table", "drinking_water", "shower"]) if (f[k]) q[k] = true;
+    return q;
+  }
+  function filtersChanged() {
+    syncChips();
+    render();  // instant, from the toilets already loaded
+    if (state.capped || state.serverFiltered) fetchNearby();
+  }
   async function fetchNearby() {
     if (!state.origin) return;
     const o = state.origin;
@@ -232,13 +255,16 @@
     try {
       const u = api("/api/toilets/nearby");
       // Ask a little wider than the slider so walking a few metres doesn't drop edge results.
-      u.search = new URLSearchParams({ lat: o.lat, lng: o.lng, radius_meters: Math.min(20000, state.radius + 300), limit: 300 });
+      u.search = new URLSearchParams({ lat: o.lat, lng: o.lng, radius_meters: Math.min(20000, state.radius + 300),
+                                       limit: API_LIMIT, ...serverFilters() });
+      const filtered = activeFilterCount() > 0;
       const res = await fetch(u);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       if (req !== fetchSeq) return; // a newer search (e.g. slider moved) already started
       state.toilets = data.results;
-      state.capped = data.total_in_radius > data.count;
+      state.capped = data.count >= API_LIMIT && data.total_in_radius > data.count;
+      state.serverFiltered = filtered;
       showStatus("");
     } catch (e) {
       if (req !== fetchSeq) return;
@@ -359,7 +385,7 @@
     const active = activeFilterCount();
     el.empty.hidden = shown.length > 0 || !o;
     if (!shown.length && o) {
-      el.empty.innerHTML = state.toilets.length
+      el.empty.innerHTML = state.toilets.length || (active && state.radius > 0)
         ? `<p>No toilets match ${active > 1 ? "these filters" : "this filter"} nearby.</p><button class="btn btn-secondary" id="btnClear2">Clear filters</button>`
         : state.radius <= 0
           ? `<p>Distance is set to 0 m. Slide it up to see toilets.</p>`
@@ -476,7 +502,7 @@
   }
   function clearFilters() {
     for (const k of Object.keys(state.filters)) state.filters[k] = typeof state.filters[k] === "boolean" ? false : null;
-    syncChips(); render();
+    filtersChanged();
   }
   document.querySelector(".chips").addEventListener("click", (e) => {
     const c = e.target.closest(".chip");
@@ -486,7 +512,7 @@
     if (k === "minRating") state.filters.minRating = state.filters.minRating == null ? 3 : state.filters.minRating === 3 ? 4 : null;
     else if (val) state.filters[k] = state.filters[k] === val ? null : val;
     else state.filters[k] = !state.filters[k];
-    syncChips(); render();
+    filtersChanged();
   });
 
   // ----------------------------------------------------------------- sheets

@@ -6214,7 +6214,7 @@
     "source_key": "osm:node/10695162622",
     "source": "merged",
     "osm_id": "node/10695162622",
-    "name": "Jansuvidha Shauchalay, Dmello Road, Carnak Bander, Mumbai - 1",
+    "name": "p. Dmello Road Shauchalay, Carnak Bander, Mumbai - 1",
     "coord_status": "osm",
     "ward": "A",
     "locality": "Colaba / Fort (Mumbai)",
@@ -6225,8 +6225,8 @@
     "fee_amount_inr": null,
     "access": "public",
     "wheelchair": "unknown",
-    "female": true,
-    "male": true,
+    "female": false,
+    "male": false,
     "unisex": null,
     "is_pink": false,
     "changing_table": null,
@@ -6237,8 +6237,8 @@
     "operator": "BMC",
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "https://www.openstreetmap.org/node/10695162622; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
-    "details": "Seats: 2 women's + 9 men's"
+    "source_ref": "https://www.openstreetmap.org/node/10695162622; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": null
    }
   },
   {
@@ -6677,8 +6677,8 @@
     "operator": "BMC",
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "https://www.openstreetmap.org/node/11449433248; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
-    "details": "Seats: 5 women's + 18 men's"
+    "source_ref": "https://www.openstreetmap.org/node/11449433248; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 6 women's + 12 men's"
    }
   },
   {
@@ -7294,7 +7294,7 @@
     "source_key": "osm:node/12299724443",
     "source": "merged",
     "osm_id": "node/12299724443",
-    "name": "Goodwill Welfare Shauchalay, Badhwar Park Road, Colaba Mumbai-21",
+    "name": "Suvidha Shauchalay,Badhawar Park, Captain Prakash Pethe Marg,Colaba, Mumbai-05",
     "coord_status": "osm",
     "ward": "A",
     "locality": "Colaba / Fort (Mumbai)",
@@ -7317,8 +7317,8 @@
     "operator": "BMC",
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "https://www.openstreetmap.org/node/12299724443; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
-    "details": "Seats: 6 women's + 8 men's"
+    "source_ref": "https://www.openstreetmap.org/node/12299724443; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 4 women's + 2 men's"
    }
   },
   {
@@ -11214,7 +11214,7 @@
     "source_key": "osm:way/1390292387",
     "source": "merged",
     "osm_id": "way/1390292387",
-    "name": "Shankar Tekadi New Ram Nagar Mulund (W)",
+    "name": "Shankar Tekadi Jivdani Mitra Mandal Mulund (W)",
     "coord_status": "osm",
     "ward": "T",
     "locality": "Mulund (Mumbai)",
@@ -11237,8 +11237,8 @@
     "operator": "BMC",
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "https://www.openstreetmap.org/way/1390292387; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
-    "details": "2 blocks at this point. Seats: 12 women's + 8 men's"
+    "source_ref": "https://www.openstreetmap.org/way/1390292387; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 4 women's + 4 men's"
    }
   },
   {
@@ -11494,7 +11494,7 @@
     "source_key": "osm:way/1480756464",
     "source": "merged",
     "osm_id": "way/1480756464",
-    "name": "Bhagat Singh Nagar No.1,Link Road,Goregaon (W) Mumbai-104",
+    "name": "Sarvajanik Shuachalay,Link Rd,Bhagat Singh Nagar,Goregaon (W),Mumbai-64",
     "coord_status": "osm",
     "ward": "PS",
     "locality": "Goregaon (Mumbai)",
@@ -11517,8 +11517,8 @@
     "operator": "BMC",
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "https://www.openstreetmap.org/way/1480756464; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
-    "details": "Seats: 2 women's + 2 men's"
+    "source_ref": "https://www.openstreetmap.org/way/1480756464; BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 4 women's + 6 men's"
    }
   },
   {
@@ -76279,6 +76279,46 @@
     "verified_on": null,
     "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
     "details": "Seats: 4 women's + 4 men's"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.835,
+     19.156667
+    ]
+   },
+   "properties": {
+    "source_key": "opencity:BMC-13a8f352-3419-4e50-bdf3-2b517356b7fd",
+    "source": "opencity",
+    "osm_id": null,
+    "name": "Bhagat Singh Nagar No.1,Link Road,Goregaon (W) Mumbai-104",
+    "coord_status": "official",
+    "ward": "PS",
+    "locality": "Goregaon (Mumbai)",
+    "facility_type": "community",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 2 women's + 2 men's"
    }
   },
   {
@@ -190646,6 +190686,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     72.826111,
+     18.920556
+    ]
+   },
+   "properties": {
+    "source_key": "opencity:BMC-49da5f41-1751-4add-95c4-118e2b521089",
+    "source": "opencity",
+    "osm_id": null,
+    "name": "Goodwill Welfare Shauchalay, Badhwar Park Road, Colaba Mumbai-21",
+    "coord_status": "official",
+    "ward": "A",
+    "locality": "Colaba / Fort (Mumbai)",
+    "facility_type": "community",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 6 women's + 8 men's"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      72.825556,
      18.921667
     ]
@@ -198686,6 +198766,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     72.856944,
+     19.042222
+    ]
+   },
+   "properties": {
+    "source_key": "opencity:BMC-15c2fed4-5475-4954-b14f-81f5bf12d26a",
+    "source": "opencity",
+    "osm_id": null,
+    "name": "Road No-11, Near Dharavi Police Chowki,M G Road , Dharavi Sion (W), Mumbai- 17",
+    "coord_status": "official",
+    "ward": "GN",
+    "locality": "Dadar / Mahim / Dharavi (Mumbai)",
+    "facility_type": "community",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 5 women's + 18 men's"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      72.858889,
      19.044444
     ]
@@ -202759,6 +202879,46 @@
     "verified_on": null,
     "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
     "details": "2 blocks at this point. Seats: 8 women's + 8 men's"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.840278,
+     18.948056
+    ]
+   },
+   "properties": {
+    "source_key": "opencity:BMC-19de90aa-8ccf-44cf-8693-846493d0c913",
+    "source": "opencity",
+    "osm_id": null,
+    "name": "Jansuvidha Shauchalay, Dmello Road, Carnak Bander, Mumbai - 1",
+    "coord_status": "official",
+    "ward": "A",
+    "locality": "Colaba / Fort (Mumbai)",
+    "facility_type": "community",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "Seats: 2 women's + 9 men's"
    }
   },
   {
@@ -256759,6 +256919,46 @@
     "verified_on": null,
     "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
     "details": "Seats: 7 women's + 8 men's"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.931389,
+     19.171667
+    ]
+   },
+   "properties": {
+    "source_key": "opencity:BMC-cab7294d-3f98-47e4-aafd-89765b8bce60",
+    "source": "opencity",
+    "osm_id": null,
+    "name": "Shankar Tekadi New Ram Nagar Mulund (W)",
+    "coord_status": "official",
+    "ward": "T",
+    "locality": "Mulund (Mumbai)",
+    "facility_type": "community",
+    "fee": null,
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": null,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": null,
+    "operator": "BMC",
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "BMC via OpenCity (https://data.opencity.in/dataset/mumbai-public-toilets-map), public domain",
+    "details": "2 blocks at this point. Seats: 12 women's + 8 men's"
    }
   },
   {

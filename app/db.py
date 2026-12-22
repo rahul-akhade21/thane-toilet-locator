@@ -9,14 +9,41 @@ import sqlite3
 import threading
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Optional
+from typing import Optional, Sequence
 
 from .config import ROOT, settings
-from .coverage import city_of
+from .coverage import IS_THANE_SQL, city_of
 from .geo import bbox_around, haversine_m
 from .rating import cleanliness, fee_consensus
 
-CANDIDATE_CAP = 300  # max rows pulled from the radius query before filtering
+CANDIDATE_CAP = 300  # max rows pulled from the radius query (after the SQL filters below)
+NO_CAP = 1_000_000   # for filters that are finished in Python, so no match is cut off
+
+# Filters applied inside the radius query, before the cap. Otherwise a rare feature
+# (wheelchair access, say) would only be looked for among the nearest 300 toilets.
+# The fragments are constants (never user input) and valid in SQLite and PostgreSQL.
+SQL_FILTERS = {
+    "access_public": "t.access IN ('public', 'permissive')",
+    "access_customers": "t.access = 'customers'",
+    "gender_women": "(t.is_pink IS TRUE OR t.female IS TRUE OR t.unisex IS TRUE)",
+    "gender_men": "(t.male IS TRUE OR t.unisex IS TRUE)",
+    "gender_unisex": "t.unisex IS TRUE",
+    "city_Thane": IS_THANE_SQL,
+    "city_Mumbai": f"NOT {IS_THANE_SQL}",
+    "wheelchair": "t.wheelchair IN ('yes', 'limited')",
+    "changing_table": "t.changing_table IS TRUE",
+    "drinking_water": "t.drinking_water IS TRUE",
+    "shower": "t.shower IS TRUE",
+    # Pre-filters: these drop rows that can't match; app/main.py makes the final decision.
+    "has_hours": "t.opening_hours IS NOT NULL",
+    "has_fee_info": "(t.fee_status <> 'unknown' OR EXISTS (SELECT 1 FROM fee_reports f WHERE f.toilet_id = t.id))",
+    "has_reviews": "EXISTS (SELECT 1 FROM toilet_reviews v WHERE v.toilet_id = t.id)",
+}
+VISIBLE = "t.is_active {active} AND coalesce(t.access, '') NOT IN ('private', 'no')"
+
+
+def _where(filters: Sequence[str]) -> str:
+    return "".join(f" AND {SQL_FILTERS[f]}" for f in filters)
 
 TOILET_COLS = (
     "id, source, osm_id, name, lat, lng, coord_status, ward, locality, facility_type, fee_status, "
@@ -43,7 +70,9 @@ def _bool(v):
 class Repo:
     """Interface. All methods return plain dicts."""
 
-    def nearby(self, lat: float, lng: float, radius_m: float) -> list[dict]: ...
+    def nearby(self, lat: float, lng: float, radius_m: float, filters: Sequence[str] = (),
+               cap: int = CANDIDATE_CAP) -> list[dict]: ...
+    def count_nearby(self, lat: float, lng: float, radius_m: float) -> int: ...
     def get(self, toilet_id: int) -> Optional[dict]: ...
     def recent_reviews(self, toilet_id: int, limit: int = 5) -> list[dict]: ...
     def has_recent_review(self, reporter: str, toilet_id: int, since: datetime) -> bool: ...
@@ -148,21 +177,30 @@ class SQLiteRepo(Repo):
             out.append(_shape(r, c, f, dists.get(r["id"]) if dists else None))
         return out
 
-    def nearby(self, lat, lng, radius_m):
-        min_lat, max_lat, min_lng, max_lng = bbox_around(lat, lng, radius_m)
-        # R*Tree prunes to the bounding box; haversine_m() gives exact metres.
+    # R*Tree prunes to the bounding box; haversine_m() gives exact metres. The index stores
+    # 32-bit floats rounded outwards, so test for overlap rather than containment: otherwise
+    # a toilet right at the edge of a small box is missed.
+    _IN_BOX = ("r.max_lat >= ? AND r.min_lat <= ? AND r.max_lng >= ? AND r.min_lng <= ? AND "
+               + VISIBLE.format(active="= 1"))
+
+    def count_nearby(self, lat, lng, radius_m):
+        return self._conn().execute(
+            f"SELECT count(*) FROM toilets_rtree r JOIN toilets t ON t.id = r.id "
+            f"WHERE {self._IN_BOX} AND haversine_m(?, ?, t.lat, t.lng) <= ?",
+            (*bbox_around(lat, lng, radius_m), lat, lng, radius_m)).fetchone()[0]
+
+    def nearby(self, lat, lng, radius_m, filters=(), cap=CANDIDATE_CAP):
         rows = self._conn().execute(
             f"""
             SELECT * FROM (
               SELECT {TOILET_COLS_T},
                      haversine_m(?, ?, t.lat, t.lng) AS distance_m
               FROM toilets_rtree r JOIN toilets t ON t.id = r.id
-              WHERE r.min_lat >= ? AND r.max_lat <= ? AND r.min_lng >= ? AND r.max_lng <= ?
-                AND t.is_active = 1 AND coalesce(t.access, '') NOT IN ('private', 'no')
+              WHERE {self._IN_BOX}{_where(filters)}
             ) WHERE distance_m <= ?
             ORDER BY distance_m LIMIT ?
             """,
-            (lat, lng, min_lat, max_lat, min_lng, max_lng, radius_m, CANDIDATE_CAP),
+            (lat, lng, *bbox_around(lat, lng, radius_m), radius_m, cap),
         ).fetchall()
         rows = [dict(r) for r in rows]
         return self._enrich(rows, {r["id"]: r["distance_m"] for r in rows})
@@ -258,16 +296,24 @@ class PostgresRepo(Repo):
             by_id[r["id"]] = _shape(r, c, f, dists.get(r["id"]) if dists else None)
         return [by_id[i] for i in ids if i in by_id]
 
-    def nearby(self, lat, lng, radius_m):
+    def count_nearby(self, lat, lng, radius_m):
+        with self._c() as conn:
+            return conn.execute(
+                f"""SELECT count(*) AS n FROM toilets t
+                    WHERE {VISIBLE.format(active="")}
+                      AND ST_DWithin(t.geog, ST_SetSRID(ST_MakePoint(%s, %s), 4326)::geography, %s)""",
+                (lng, lat, radius_m)).fetchone()["n"]
+
+    def nearby(self, lat, lng, radius_m, filters=(), cap=CANDIDATE_CAP):
         with self._c() as conn:
             # Index-backed radius filter + KNN ordering (see nearby_toilets() in schema_postgis.sql).
             base = conn.execute(
-                """SELECT t.id, ST_Distance(t.geog, me.g) AS d
+                f"""SELECT t.id, ST_Distance(t.geog, me.g) AS d
                    FROM toilets t, (SELECT ST_SetSRID(ST_MakePoint(%s, %s), 4326)::geography AS g) me
-                   WHERE t.is_active AND coalesce(t.access, '') NOT IN ('private', 'no')
+                   WHERE {VISIBLE.format(active="")}{_where(filters)}
                      AND ST_DWithin(t.geog, me.g, %s)
                    ORDER BY t.geog <-> me.g LIMIT %s""",
-                (lng, lat, radius_m, CANDIDATE_CAP)).fetchall()
+                (lng, lat, radius_m, cap)).fetchall()
             dists = {r["id"]: float(r["d"]) for r in base}
             out = self._detail(conn, list(dists), dists)
         out.sort(key=lambda t: t["distance_m"])

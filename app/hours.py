@@ -3,6 +3,8 @@
 Supports the forms seen on toilets in practice:
   24/7 | 06:00-22:00 | Mo-Sa 06:00-22:00; Su off | Mo-Fr 08:00-12:00,14:00-20:00
   22:00-02:00 (past midnight) | Mo,We,Fr 09:00-17:00 | "sunrise-sunset" -> unknown
+  22:00-26:00 (OSM's extended hours) is the same as 22:00-02:00
+Impossible times such as 25:00-26:00 or 09:75-10:00 are treated as unknown.
 Later rules override earlier ones for the days they name (OSM semantics).
 Returns True / False, or None when the string can't be understood (shown as
 "hours unknown"). web/app.js contains the same logic for live client filtering.
@@ -42,7 +44,14 @@ def _ranges(spec: str) -> list[tuple[int, int]] | None:
         if not m:
             return None
         h1, m1, h2, m2 = map(int, m.groups())
-        out.append((h1 * 60 + m1, h2 * 60 + m2))
+        start, end = h1 * 60 + m1, h2 * 60 + m2
+        if m1 > 59 or m2 > 59 or start >= 1440:
+            return None
+        if end > 1440:  # extended hours: 22:00-26:00 means 22:00-02:00
+            end -= 1440
+            if end > start:
+                return None
+        out.append((start, end))
     return out
 
 
@@ -71,7 +80,7 @@ def parse(oh: str) -> dict[int, list[tuple[int, int]]] | None:
             return None
         for d in days:
             week[d] = rng
-    return week
+    return week or None
 
 
 def is_open(oh: str | None, now: datetime | None = None) -> bool | None:

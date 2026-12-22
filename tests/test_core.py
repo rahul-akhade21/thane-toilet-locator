@@ -12,14 +12,6 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 
-@pytest.fixture(scope="session", autouse=True)
-def _env(tmp_path_factory):
-    db = tmp_path_factory.mktemp("db") / "test.db"
-    os.environ["DATABASE_URL"] = f"sqlite:///{db}"
-    os.environ["MIN_FORM_SECONDS"] = "1"
-    os.environ["RATE_LIMIT_MAX"] = "3"
-
-
 def run(*args, env=None):
     r = subprocess.run([sys.executable, *args], cwd=ROOT, capture_output=True, text=True, env=env or os.environ.copy())
     assert r.returncode == 0, r.stderr + r.stdout

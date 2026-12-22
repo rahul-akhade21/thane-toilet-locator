@@ -1,7 +1,7 @@
 /* Service worker: network-first for everything on this site, cache as offline fallback.
    So a new deploy shows up on the next page load, and the last version still works offline.
    Map tiles are not cached (OSM tile policy). */
-const VERSION = "ttf-v7";
+const VERSION = "ttf-v8";
 const SHELL = ["/", "/index.html", "/styles.css", "/app.js", "/config.js", "/manifest.webmanifest", "/icons/icon.svg",
   "/icons/icon-192.png", "/vendor/leaflet/leaflet.js", "/vendor/leaflet/leaflet.css"];
 

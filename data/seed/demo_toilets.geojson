@@ -6,18 +6,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.97699,
-     19.192697
+     72.815788,
+     18.913197
     ]
    },
    "properties": {
     "source_key": "demo:1",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #1 (Thane Station (West))",
+    "name": "DEMO Toilet #1 (Colaba)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Thane Station (West)",
+    "locality": "Colaba",
     "facility_type": "community",
     "fee": "yes",
     "charge": null,
@@ -37,7 +37,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -45,18 +46,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.976804,
-     19.190705
+     72.815602,
+     18.911205
     ]
    },
    "properties": {
     "source_key": "demo:2",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #2 (Thane Station (West))",
+    "name": "DEMO Toilet #2 (Colaba)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Thane Station (West)",
+    "locality": "Colaba",
     "facility_type": "pay_and_use",
     "fee": "yes",
     "charge": null,
@@ -76,7 +77,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -84,18 +86,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.982749,
-     19.190324
+     72.821537,
+     18.910824
     ]
    },
    "properties": {
     "source_key": "demo:3",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO She toilet #3 (Thane Station (West))",
+    "name": "DEMO She toilet #3 (Colaba)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Thane Station (West)",
+    "locality": "Colaba",
     "facility_type": "she_toilet",
     "fee": "yes",
     "charge": null,
@@ -115,7 +117,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -123,18 +126,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.985444,
-     19.181344
+     72.838739,
+     18.937344
     ]
    },
    "properties": {
     "source_key": "demo:4",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #4 (Thane Station (East) / Kopri)",
+    "name": "DEMO Toilet #4 (CSMT / Fort)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Thane Station (East) / Kopri",
+    "locality": "CSMT / Fort",
     "facility_type": "community",
     "fee": "yes",
     "charge": null,
@@ -154,7 +157,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -162,18 +166,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.976837,
-     19.188123
+     72.830144,
+     18.944123
     ]
    },
    "properties": {
     "source_key": "demo:5",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #5 (Thane Station (East) / Kopri)",
+    "name": "DEMO Toilet #5 (CSMT / Fort)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Thane Station (East) / Kopri",
+    "locality": "CSMT / Fort",
     "facility_type": "amenity:fuel",
     "fee": "yes",
     "charge": null,
@@ -193,7 +197,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -201,18 +206,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.979397,
-     19.181851
+     72.8327,
+     18.937851
     ]
    },
    "properties": {
     "source_key": "demo:6",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #6 (Thane Station (East) / Kopri)",
+    "name": "DEMO Toilet #6 (CSMT / Fort)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Thane Station (East) / Kopri",
+    "locality": "CSMT / Fort",
     "facility_type": "community",
     "fee": "yes",
     "charge": null,
@@ -232,7 +237,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -240,18 +246,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.968527,
-     19.186613
+     72.824929,
+     18.925813
     ]
    },
    "properties": {
     "source_key": "demo:7",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #7 (Naupada)",
+    "name": "DEMO Toilet #7 (Churchgate)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Naupada",
+    "locality": "Churchgate",
     "facility_type": "pay_and_use",
     "fee": "yes",
     "charge": null,
@@ -271,7 +277,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -279,18 +286,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.974987,
-     19.186416
+     72.831379,
+     18.925616
     ]
    },
    "properties": {
     "source_key": "demo:8",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #8 (Naupada)",
+    "name": "DEMO Toilet #8 (Churchgate)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Naupada",
+    "locality": "Churchgate",
     "facility_type": "public",
     "fee": "yes",
     "charge": null,
@@ -310,7 +317,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -318,18 +326,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.967885,
-     19.192937
+     72.824289,
+     18.932137
     ]
    },
    "properties": {
     "source_key": "demo:9",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #9 (Naupada)",
+    "name": "DEMO Toilet #9 (Churchgate)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Naupada",
+    "locality": "Churchgate",
     "facility_type": "amenity:fuel",
     "fee": "yes",
     "charge": null,
@@ -349,7 +357,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -357,18 +366,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.9683,
-     19.197413
+     72.816809,
+     18.948913
     ]
    },
    "properties": {
     "source_key": "demo:10",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #10 (Masunda Lake / Talao Pali)",
+    "name": "DEMO Toilet #10 (Marine Drive)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Masunda Lake / Talao Pali",
+    "locality": "Marine Drive",
     "facility_type": "pay_and_use",
     "fee": "yes",
     "charge": null,
@@ -388,7 +397,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -396,18 +406,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.975157,
-     19.201083
+     72.823656,
+     18.952583
     ]
    },
    "properties": {
     "source_key": "demo:11",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #11 (Masunda Lake / Talao Pali)",
+    "name": "DEMO Toilet #11 (Marine Drive)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Masunda Lake / Talao Pali",
+    "locality": "Marine Drive",
     "facility_type": "railway:station",
     "fee": "no",
     "charge": null,
@@ -427,7 +437,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -435,18 +446,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.97372,
-     19.192369
+     72.822221,
+     18.943869
     ]
    },
    "properties": {
     "source_key": "demo:12",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #12 (Masunda Lake / Talao Pali)",
+    "name": "DEMO Toilet #12 (Marine Drive)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Masunda Lake / Talao Pali",
+    "locality": "Marine Drive",
     "facility_type": "railway:station",
     "fee": "yes",
     "charge": null,
@@ -466,7 +477,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -474,18 +486,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.956728,
-     19.202187
+     72.819723,
+     18.965187
     ]
    },
    "properties": {
     "source_key": "demo:13",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #13 (Wagle Estate)",
+    "name": "DEMO Toilet #13 (Grant Road)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Wagle Estate",
+    "locality": "Grant Road",
     "facility_type": "amenity:fuel",
     "fee": "no",
     "charge": null,
@@ -505,7 +517,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -513,18 +526,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.952082,
-     19.2009
+     72.815084,
+     18.9639
     ]
    },
    "properties": {
     "source_key": "demo:14",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #14 (Wagle Estate)",
+    "name": "DEMO Toilet #14 (Grant Road)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Wagle Estate",
+    "locality": "Grant Road",
     "facility_type": "public",
     "fee": "no",
     "charge": null,
@@ -544,7 +557,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -552,15 +566,4135 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.949349,
-     19.195646
+     72.812355,
+     18.958646
     ]
    },
    "properties": {
     "source_key": "demo:15",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #15 (Wagle Estate)",
+    "name": "DEMO Toilet #15 (Grant Road)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Grant Road",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.821999,
+     18.96754
+    ]
+   },
+   "properties": {
+    "source_key": "demo:16",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #16 (Mumbai Central)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mumbai Central",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82515,
+     18.968034
+    ]
+   },
+   "properties": {
+    "source_key": "demo:17",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #17 (Mumbai Central)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mumbai Central",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.827489,
+     18.971969
+    ]
+   },
+   "properties": {
+    "source_key": "demo:18",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #18 (Mumbai Central)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mumbai Central",
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.836946,
+     18.976655
+    ]
+   },
+   "properties": {
+    "source_key": "demo:19",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #19 (Byculla)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Byculla",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.831525,
+     18.981665
+    ]
+   },
+   "properties": {
+    "source_key": "demo:20",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #20 (Byculla)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Byculla",
+    "facility_type": "she_toilet",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.825077,
+     18.98435
+    ]
+   },
+   "properties": {
+    "source_key": "demo:21",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #21 (Byculla)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Byculla",
+    "facility_type": "pay_and_use",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.851261,
+     18.99907
+    ]
+   },
+   "properties": {
+    "source_key": "demo:22",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #22 (Parel)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Parel",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.843547,
+     19.000496
+    ]
+   },
+   "properties": {
+    "source_key": "demo:23",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #23 (Parel)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Parel",
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.845858,
+     19.008341
+    ]
+   },
+   "properties": {
+    "source_key": "demo:24",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #24 (Parel)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Parel",
+    "facility_type": "pay_and_use",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.813554,
+     19.006489
+    ]
+   },
+   "properties": {
+    "source_key": "demo:25",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #25 (Worli)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Worli",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.820443,
+     19.013145
+    ]
+   },
+   "properties": {
+    "source_key": "demo:26",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #26 (Worli)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Worli",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.817779,
+     19.005359
+    ]
+   },
+   "properties": {
+    "source_key": "demo:27",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #27 (Worli)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Worli",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83276,
+     19.022018
+    ]
+   },
+   "properties": {
+    "source_key": "demo:28",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #28 (Dadar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dadar",
+    "facility_type": "amenity:fuel",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848462,
+     19.01779
+    ]
+   },
+   "properties": {
+    "source_key": "demo:29",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #29 (Dadar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dadar",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.836333,
+     19.021723
+    ]
+   },
+   "properties": {
+    "source_key": "demo:30",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #30 (Dadar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dadar",
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.858389,
+     19.017719
+    ]
+   },
+   "properties": {
+    "source_key": "demo:31",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #31 (Wadala)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Wadala",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848922,
+     19.019559
+    ]
+   },
+   "properties": {
+    "source_key": "demo:32",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #32 (Wadala)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Wadala",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.856639,
+     19.025544
+    ]
+   },
+   "properties": {
+    "source_key": "demo:33",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #33 (Wadala)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Wadala",
+    "facility_type": "pay_and_use",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.837804,
+     19.040344
+    ]
+   },
+   "properties": {
+    "source_key": "demo:34",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #34 (Mahim)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mahim",
+    "facility_type": "she_toilet",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.836431,
+     19.041988
+    ]
+   },
+   "properties": {
+    "source_key": "demo:35",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #35 (Mahim)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mahim",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.834852,
+     19.038692
+    ]
+   },
+   "properties": {
+    "source_key": "demo:36",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #36 (Mahim)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mahim",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.857073,
+     19.038368
+    ]
+   },
+   "properties": {
+    "source_key": "demo:37",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #37 (Sion)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Sion",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.862081,
+     19.046213
+    ]
+   },
+   "properties": {
+    "source_key": "demo:38",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #38 (Sion)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Sion",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.861576,
+     19.030043
+    ]
+   },
+   "properties": {
+    "source_key": "demo:39",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #39 (Sion)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Sion",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.844137,
+     19.035884
+    ]
+   },
+   "properties": {
+    "source_key": "demo:40",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #40 (Dharavi)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dharavi",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848498,
+     19.037853
+    ]
+   },
+   "properties": {
+    "source_key": "demo:41",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #41 (Dharavi)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dharavi",
+    "facility_type": "amenity:fuel",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.844307,
+     19.040059
+    ]
+   },
+   "properties": {
+    "source_key": "demo:42",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #42 (Dharavi)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dharavi",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.826022,
+     19.056504
+    ]
+   },
+   "properties": {
+    "source_key": "demo:43",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #43 (Bandra (W))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bandra (W)",
+    "facility_type": "pay_and_use",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.837648,
+     19.061127
+    ]
+   },
+   "properties": {
+    "source_key": "demo:44",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #44 (Bandra (W))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bandra (W)",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": null,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.827362,
+     19.054393
+    ]
+   },
+   "properties": {
+    "source_key": "demo:45",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #45 (Bandra (W))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bandra (W)",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.868273,
+     19.065054
+    ]
+   },
+   "properties": {
+    "source_key": "demo:46",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #46 (Bandra Kurla Complex)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bandra Kurla Complex",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.862499,
+     19.06797
+    ]
+   },
+   "properties": {
+    "source_key": "demo:47",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #47 (Bandra Kurla Complex)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bandra Kurla Complex",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.865843,
+     19.061335
+    ]
+   },
+   "properties": {
+    "source_key": "demo:48",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #48 (Bandra Kurla Complex)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bandra Kurla Complex",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83933,
+     19.067338
+    ]
+   },
+   "properties": {
+    "source_key": "demo:49",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #49 (Khar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Khar",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.833046,
+     19.067911
+    ]
+   },
+   "properties": {
+    "source_key": "demo:50",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #50 (Khar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Khar",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.831448,
+     19.066807
+    ]
+   },
+   "properties": {
+    "source_key": "demo:51",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #51 (Khar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Khar",
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.845407,
+     19.078448
+    ]
+   },
+   "properties": {
+    "source_key": "demo:52",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #52 (Santacruz)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Santacruz",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.840997,
+     19.086661
+    ]
+   },
+   "properties": {
+    "source_key": "demo:53",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #53 (Santacruz)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Santacruz",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.839264,
+     19.080091
+    ]
+   },
+   "properties": {
+    "source_key": "demo:54",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #54 (Santacruz)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Santacruz",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.850354,
+     19.106437
+    ]
+   },
+   "properties": {
+    "source_key": "demo:55",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #55 (Vile Parle)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vile Parle",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.851129,
+     19.096737
+    ]
+   },
+   "properties": {
+    "source_key": "demo:56",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #56 (Vile Parle)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vile Parle",
+    "facility_type": "railway:station",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848761,
+     19.096096
+    ]
+   },
+   "properties": {
+    "source_key": "demo:57",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #57 (Vile Parle)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vile Parle",
+    "facility_type": "she_toilet",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848407,
+     19.120649
+    ]
+   },
+   "properties": {
+    "source_key": "demo:58",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #58 (Andheri (W))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Andheri (W)",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.847087,
+     19.116819
+    ]
+   },
+   "properties": {
+    "source_key": "demo:59",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #59 (Andheri (W))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Andheri (W)",
+    "facility_type": "amenity:fuel",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.853565,
+     19.115383
+    ]
+   },
+   "properties": {
+    "source_key": "demo:60",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #60 (Andheri (W))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Andheri (W)",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.862445,
+     19.112205
+    ]
+   },
+   "properties": {
+    "source_key": "demo:61",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #61 (Andheri (E))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Andheri (E)",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.875278,
+     19.110374
+    ]
+   },
+   "properties": {
+    "source_key": "demo:62",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #62 (Andheri (E))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Andheri (E)",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.867052,
+     19.114492
+    ]
+   },
+   "properties": {
+    "source_key": "demo:63",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #63 (Andheri (E))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Andheri (E)",
+    "facility_type": "community",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.847859,
+     19.143279
+    ]
+   },
+   "properties": {
+    "source_key": "demo:64",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #64 (Jogeshwari)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Jogeshwari",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.854872,
+     19.135146
+    ]
+   },
+   "properties": {
+    "source_key": "demo:65",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #65 (Jogeshwari)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Jogeshwari",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848126,
+     19.139751
+    ]
+   },
+   "properties": {
+    "source_key": "demo:66",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #66 (Jogeshwari)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Jogeshwari",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.848151,
+     19.162075
+    ]
+   },
+   "properties": {
+    "source_key": "demo:67",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #67 (Goregaon)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Goregaon",
+    "facility_type": "community",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.84658,
+     19.167528
+    ]
+   },
+   "properties": {
+    "source_key": "demo:68",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #68 (Goregaon)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Goregaon",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.846625,
+     19.162585
+    ]
+   },
+   "properties": {
+    "source_key": "demo:69",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #69 (Goregaon)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Goregaon",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.849047,
+     19.186759
+    ]
+   },
+   "properties": {
+    "source_key": "demo:70",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #70 (Malad)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Malad",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.849851,
+     19.187279
+    ]
+   },
+   "properties": {
+    "source_key": "demo:71",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #71 (Malad)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Malad",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.846177,
+     19.186302
+    ]
+   },
+   "properties": {
+    "source_key": "demo:72",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #72 (Malad)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Malad",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.847216,
+     19.198077
+    ]
+   },
+   "properties": {
+    "source_key": "demo:73",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #73 (Kandivali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kandivali",
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.847662,
+     19.201082
+    ]
+   },
+   "properties": {
+    "source_key": "demo:74",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #74 (Kandivali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kandivali",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.853504,
+     19.204891
+    ]
+   },
+   "properties": {
+    "source_key": "demo:75",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #75 (Kandivali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kandivali",
+    "facility_type": "she_toilet",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.858615,
+     19.228977
+    ]
+   },
+   "properties": {
+    "source_key": "demo:76",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #76 (Borivali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Borivali",
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.851256,
+     19.223605
+    ]
+   },
+   "properties": {
+    "source_key": "demo:77",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #77 (Borivali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Borivali",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.850551,
+     19.221532
+    ]
+   },
+   "properties": {
+    "source_key": "demo:78",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #78 (Borivali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Borivali",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.864803,
+     19.253775
+    ]
+   },
+   "properties": {
+    "source_key": "demo:79",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #79 (Dahisar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dahisar",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.857473,
+     19.248
+    ]
+   },
+   "properties": {
+    "source_key": "demo:80",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #80 (Dahisar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dahisar",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.857099,
+     19.247048
+    ]
+   },
+   "properties": {
+    "source_key": "demo:81",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #81 (Dahisar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Dahisar",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.871836,
+     19.071326
+    ]
+   },
+   "properties": {
+    "source_key": "demo:82",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #82 (Kurla)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kurla",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.869022,
+     19.067573
+    ]
+   },
+   "properties": {
+    "source_key": "demo:83",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #83 (Kurla)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kurla",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.883161,
+     19.058805
+    ]
+   },
+   "properties": {
+    "source_key": "demo:84",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #84 (Kurla)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kurla",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.893024,
+     19.067409
+    ]
+   },
+   "properties": {
+    "source_key": "demo:85",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #85 (Chembur)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Chembur",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.896721,
+     19.067716
+    ]
+   },
+   "properties": {
+    "source_key": "demo:86",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #86 (Chembur)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Chembur",
+    "facility_type": "pay_and_use",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.898844,
+     19.062326
+    ]
+   },
+   "properties": {
+    "source_key": "demo:87",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #87 (Chembur)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Chembur",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.93044,
+     19.046206
+    ]
+   },
+   "properties": {
+    "source_key": "demo:88",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #88 (Mankhurd)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mankhurd",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.93522,
+     19.047898
+    ]
+   },
+   "properties": {
+    "source_key": "demo:89",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #89 (Mankhurd)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mankhurd",
+    "facility_type": "public",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": null,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.922615,
+     19.044508
+    ]
+   },
+   "properties": {
+    "source_key": "demo:90",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #90 (Mankhurd)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mankhurd",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.905144,
+     19.080687
+    ]
+   },
+   "properties": {
+    "source_key": "demo:91",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #91 (Ghatkopar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Ghatkopar",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.901072,
+     19.089753
+    ]
+   },
+   "properties": {
+    "source_key": "demo:92",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #92 (Ghatkopar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Ghatkopar",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.906778,
+     19.08488
+    ]
+   },
+   "properties": {
+    "source_key": "demo:93",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #93 (Ghatkopar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Ghatkopar",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.913151,
+     19.121008
+    ]
+   },
+   "properties": {
+    "source_key": "demo:94",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #94 (Powai)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Powai",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.913811,
+     19.123647
+    ]
+   },
+   "properties": {
+    "source_key": "demo:95",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #95 (Powai)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Powai",
+    "facility_type": "pay_and_use",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.901665,
+     19.117575
+    ]
+   },
+   "properties": {
+    "source_key": "demo:96",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #96 (Powai)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Powai",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.929125,
+     19.113533
+    ]
+   },
+   "properties": {
+    "source_key": "demo:97",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #97 (Vikhroli)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vikhroli",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.934945,
+     19.118338
+    ]
+   },
+   "properties": {
+    "source_key": "demo:98",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #98 (Vikhroli)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vikhroli",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.921849,
+     19.114373
+    ]
+   },
+   "properties": {
+    "source_key": "demo:99",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #99 (Vikhroli)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vikhroli",
+    "facility_type": "amenity:fuel",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.935415,
+     19.143359
+    ]
+   },
+   "properties": {
+    "source_key": "demo:100",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #100 (Bhandup)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bhandup",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.935742,
+     19.15047
+    ]
+   },
+   "properties": {
+    "source_key": "demo:101",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #101 (Bhandup)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bhandup",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.940158,
+     19.146238
+    ]
+   },
+   "properties": {
+    "source_key": "demo:102",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #102 (Bhandup)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Bhandup",
+    "facility_type": "amenity:fuel",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.962752,
+     19.177855
+    ]
+   },
+   "properties": {
+    "source_key": "demo:103",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #103 (Mulund)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mulund",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.956724,
+     19.173622
+    ]
+   },
+   "properties": {
+    "source_key": "demo:104",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #104 (Mulund)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mulund",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.949799,
+     19.177294
+    ]
+   },
+   "properties": {
+    "source_key": "demo:105",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #105 (Mulund)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mulund",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.978564,
+     19.179405
+    ]
+   },
+   "properties": {
+    "source_key": "demo:106",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #106 (Thane Station (West))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Thane Station (West)",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.973914,
+     19.176548
+    ]
+   },
+   "properties": {
+    "source_key": "demo:107",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #107 (Thane Station (West))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Thane Station (West)",
+    "facility_type": "she_toilet",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.980995,
+     19.186854
+    ]
+   },
+   "properties": {
+    "source_key": "demo:108",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #108 (Thane Station (West))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Thane Station (West)",
+    "facility_type": "community",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.972766,
+     19.180344
+    ]
+   },
+   "properties": {
+    "source_key": "demo:109",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #109 (Thane Station (East) / Kopri)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Thane Station (East) / Kopri",
+    "facility_type": "she_toilet",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.987729,
+     19.178747
+    ]
+   },
+   "properties": {
+    "source_key": "demo:110",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #110 (Thane Station (East) / Kopri)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Thane Station (East) / Kopri",
+    "facility_type": "pay_and_use",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.986604,
+     19.175732
+    ]
+   },
+   "properties": {
+    "source_key": "demo:111",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #111 (Thane Station (East) / Kopri)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Thane Station (East) / Kopri",
+    "facility_type": "railway:station",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.977039,
+     19.194085
+    ]
+   },
+   "properties": {
+    "source_key": "demo:112",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #112 (Naupada)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Naupada",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.961418,
+     19.19742
+    ]
+   },
+   "properties": {
+    "source_key": "demo:113",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #113 (Naupada)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Naupada",
+    "facility_type": "community",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.973652,
+     19.188203
+    ]
+   },
+   "properties": {
+    "source_key": "demo:114",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #114 (Naupada)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Naupada",
+    "facility_type": "pay_and_use",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.970218,
+     19.19177
+    ]
+   },
+   "properties": {
+    "source_key": "demo:115",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #115 (Masunda Lake / Talao Pali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Masunda Lake / Talao Pali",
+    "facility_type": "amenity:fuel",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.976825,
+     19.188256
+    ]
+   },
+   "properties": {
+    "source_key": "demo:116",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #116 (Masunda Lake / Talao Pali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Masunda Lake / Talao Pali",
+    "facility_type": "amenity:fuel",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.971339,
+     19.191061
+    ]
+   },
+   "properties": {
+    "source_key": "demo:117",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #117 (Masunda Lake / Talao Pali)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Masunda Lake / Talao Pali",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.952076,
+     19.20244
+    ]
+   },
+   "properties": {
+    "source_key": "demo:118",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #118 (Wagle Estate)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Wagle Estate",
@@ -570,59 +4704,21 @@
     "fee_status": "paid",
     "fee_amount_inr": 5,
     "access": "public",
-    "wheelchair": "unknown",
-    "female": null,
-    "male": null,
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
     "unisex": null,
     "is_pink": false,
     "changing_table": null,
     "drinking_water": false,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.964502,
-     19.20554
-    ]
-   },
-   "properties": {
-    "source_key": "demo:16",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #16 (Vartak Nagar)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Vartak Nagar",
-    "facility_type": "amenity:fuel",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 5,
-    "access": "customers",
-    "wheelchair": "yes",
-    "female": true,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": true,
     "shower": null,
     "opening_hours": "24/7",
     "is_24x7": true,
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -630,38 +4726,239 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.967658,
-     19.206034
+     72.948737,
+     19.198794
     ]
    },
    "properties": {
-    "source_key": "demo:17",
+    "source_key": "demo:119",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO She toilet #17 (Vartak Nagar)",
+    "name": "DEMO Toilet #119 (Wagle Estate)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Wagle Estate",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.950175,
+     19.194632
+    ]
+   },
+   "properties": {
+    "source_key": "demo:120",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #120 (Wagle Estate)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Wagle Estate",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.967093,
+     19.21478
+    ]
+   },
+   "properties": {
+    "source_key": "demo:121",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #121 (Vartak Nagar)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Vartak Nagar",
-    "facility_type": "she_toilet",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.965476,
+     19.208855
+    ]
+   },
+   "properties": {
+    "source_key": "demo:122",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #122 (Vartak Nagar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vartak Nagar",
+    "facility_type": "amenity:fuel",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.963757,
+     19.206938
+    ]
+   },
+   "properties": {
+    "source_key": "demo:123",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #123 (Vartak Nagar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vartak Nagar",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.974165,
+     19.207557
+    ]
+   },
+   "properties": {
+    "source_key": "demo:124",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #124 (Majiwada)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Majiwada",
+    "facility_type": "railway:station",
     "fee": "yes",
     "charge": null,
     "fee_status": "paid",
     "fee_amount_inr": 5,
-    "access": "public",
-    "wheelchair": "unknown",
+    "access": "customers",
+    "wheelchair": "limited",
     "female": true,
-    "male": false,
+    "male": true,
     "unisex": null,
-    "is_pink": true,
+    "is_pink": false,
     "changing_table": null,
-    "drinking_water": false,
+    "drinking_water": null,
     "shower": null,
     "opening_hours": "06:00-22:00",
     "is_24x7": false,
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -669,54 +4966,15 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.970001,
-     19.209969
+     72.983211,
+     19.212332
     ]
    },
    "properties": {
-    "source_key": "demo:18",
+    "source_key": "demo:125",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #18 (Vartak Nagar)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Vartak Nagar",
-    "facility_type": "public",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "no",
-    "female": true,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": true,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.981952,
-     19.213655
-    ]
-   },
-   "properties": {
-    "source_key": "demo:19",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #19 (Majiwada)",
+    "name": "DEMO Toilet #125 (Majiwada)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Majiwada",
@@ -724,22 +4982,23 @@
     "fee": "yes",
     "charge": null,
     "fee_status": "paid",
-    "fee_amount_inr": 5,
+    "fee_amount_inr": 10,
     "access": "public",
-    "wheelchair": "limited",
-    "female": null,
-    "male": null,
-    "unisex": true,
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
     "is_pink": false,
     "changing_table": null,
     "drinking_water": true,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
+    "shower": true,
+    "opening_hours": null,
     "is_24x7": false,
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -747,330 +5006,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.976523,
-     19.218665
+     72.982331,
+     19.211391
     ]
    },
    "properties": {
-    "source_key": "demo:20",
+    "source_key": "demo:126",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO She toilet #20 (Majiwada)",
+    "name": "DEMO Toilet #126 (Majiwada)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Majiwada",
-    "facility_type": "she_toilet",
-    "fee": "no",
-    "charge": null,
-    "fee_status": "free",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "yes",
-    "female": true,
-    "male": false,
-    "unisex": null,
-    "is_pink": true,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.970065,
-     19.22135
-    ]
-   },
-   "properties": {
-    "source_key": "demo:21",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #21 (Majiwada)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Majiwada",
-    "facility_type": "pay_and_use",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.965275,
-     19.21907
-    ]
-   },
-   "properties": {
-    "source_key": "demo:22",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO She toilet #22 (Upvan Lake)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Upvan Lake",
-    "facility_type": "she_toilet",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": true,
-    "male": false,
-    "unisex": null,
-    "is_pink": true,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.95755,
-     19.220496
-    ]
-   },
-   "properties": {
-    "source_key": "demo:23",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #23 (Upvan Lake)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Upvan Lake",
-    "facility_type": "public",
-    "fee": "no",
-    "charge": null,
-    "fee_status": "free",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "no",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.959864,
-     19.228341
-    ]
-   },
-   "properties": {
-    "source_key": "demo:24",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #24 (Upvan Lake)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Upvan Lake",
-    "facility_type": "pay_and_use",
-    "fee": "no",
-    "charge": null,
-    "fee_status": "free",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.957548,
-     19.219489
-    ]
-   },
-   "properties": {
-    "source_key": "demo:25",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO She toilet #25 (Vasant Vihar)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Vasant Vihar",
-    "facility_type": "she_toilet",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 5,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": false,
-    "unisex": null,
-    "is_pink": true,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.964446,
-     19.226145
-    ]
-   },
-   "properties": {
-    "source_key": "demo:26",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #26 (Vasant Vihar)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Vasant Vihar",
-    "facility_type": "railway:station",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "customers",
-    "wheelchair": "no",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.961779,
-     19.218359
-    ]
-   },
-   "properties": {
-    "source_key": "demo:27",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #27 (Vasant Vihar)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Vasant Vihar",
-    "facility_type": "pay_and_use",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 2,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": null,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.978349,
-     19.219418
-    ]
-   },
-   "properties": {
-    "source_key": "demo:28",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #28 (Balkum)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Balkum",
     "facility_type": "amenity:fuel",
     "fee": "no",
     "charge": null,
@@ -1078,162 +5025,6 @@
     "fee_amount_inr": null,
     "access": "customers",
     "wheelchair": "unknown",
-    "female": true,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": true,
-    "shower": true,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.994069,
-     19.21519
-    ]
-   },
-   "properties": {
-    "source_key": "demo:29",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #29 (Balkum)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Balkum",
-    "facility_type": "amenity:fuel",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 5,
-    "access": "customers",
-    "wheelchair": "limited",
-    "female": null,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": false,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.981926,
-     19.219123
-    ]
-   },
-   "properties": {
-    "source_key": "demo:30",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #30 (Balkum)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Balkum",
-    "facility_type": "public",
-    "fee": "no",
-    "charge": null,
-    "fee_status": "free",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "no",
-    "female": true,
-    "male": null,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": false,
-    "shower": null,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.981389,
-     19.223719
-    ]
-   },
-   "properties": {
-    "source_key": "demo:31",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #31 (Kapurbawdi)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kapurbawdi",
-    "facility_type": "railway:station",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 2,
-    "access": "customers",
-    "wheelchair": "no",
-    "female": null,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.971911,
-     19.225559
-    ]
-   },
-   "properties": {
-    "source_key": "demo:32",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #32 (Kapurbawdi)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kapurbawdi",
-    "facility_type": "public",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 5,
-    "access": "public",
-    "wheelchair": "limited",
     "female": null,
     "male": true,
     "unisex": null,
@@ -1246,7 +5037,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -1254,30 +5046,30 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.979637,
-     19.231544
+     72.950239,
+     19.221812
     ]
    },
    "properties": {
-    "source_key": "demo:33",
+    "source_key": "demo:127",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #33 (Kapurbawdi)",
+    "name": "DEMO Toilet #127 (Upvan Lake)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Kapurbawdi",
-    "facility_type": "pay_and_use",
-    "fee": "unknown",
+    "locality": "Upvan Lake",
+    "facility_type": "community",
+    "fee": "no",
     "charge": null,
-    "fee_status": "unknown",
+    "fee_status": "free",
     "fee_amount_inr": null,
     "access": "public",
-    "wheelchair": "yes",
-    "female": true,
-    "male": null,
-    "unisex": null,
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": true,
     "is_pink": false,
-    "changing_table": null,
+    "changing_table": true,
     "drinking_water": null,
     "shower": null,
     "opening_hours": "06:00-22:00",
@@ -1285,7 +5077,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -1293,23 +5086,63 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.987801,
-     19.226344
+     72.951279,
+     19.215742
     ]
    },
    "properties": {
-    "source_key": "demo:34",
+    "source_key": "demo:128",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO She toilet #34 (Kolshet Road)",
+    "name": "DEMO Toilet #128 (Upvan Lake)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Kolshet Road",
-    "facility_type": "she_toilet",
-    "fee": "no",
+    "locality": "Upvan Lake",
+    "facility_type": "community",
+    "fee": "yes",
     "charge": null,
-    "fee_status": "free",
-    "fee_amount_inr": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.953589,
+     19.216506
+    ]
+   },
+   "properties": {
+    "source_key": "demo:129",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #129 (Upvan Lake)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Upvan Lake",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
     "access": "public",
     "wheelchair": "unknown",
     "female": true,
@@ -1317,92 +5150,15 @@
     "unisex": null,
     "is_pink": true,
     "changing_table": true,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.986427,
-     19.227988
-    ]
-   },
-   "properties": {
-    "source_key": "demo:35",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #35 (Kolshet Road)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kolshet Road",
-    "facility_type": "pay_and_use",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 2,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
     "drinking_water": false,
-    "shower": null,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.984846,
-     19.224692
-    ]
-   },
-   "properties": {
-    "source_key": "demo:36",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #36 (Kolshet Road)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kolshet Road",
-    "facility_type": "amenity:fuel",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 2,
-    "access": "customers",
-    "wheelchair": "yes",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": true,
     "shower": true,
     "opening_hours": null,
     "is_24x7": false,
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -1410,26 +5166,146 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.970067,
-     19.232368
+     72.958403,
+     19.22989
     ]
    },
    "properties": {
-    "source_key": "demo:37",
+    "source_key": "demo:130",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #37 (Manpada)",
+    "name": "DEMO Toilet #130 (Vasant Vihar)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Manpada",
+    "locality": "Vasant Vihar",
     "facility_type": "community",
     "fee": "unknown",
     "charge": null,
     "fee_status": "unknown",
     "fee_amount_inr": null,
     "access": "public",
+    "wheelchair": "limited",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.955612,
+     19.227265
+    ]
+   },
+   "properties": {
+    "source_key": "demo:131",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #131 (Vasant Vihar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vasant Vihar",
+    "facility_type": "railway:station",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
     "wheelchair": "unknown",
     "female": null,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.957944,
+     19.22439
+    ]
+   },
+   "properties": {
+    "source_key": "demo:132",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #132 (Vasant Vihar)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Vasant Vihar",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.983992,
+     19.216389
+    ]
+   },
+   "properties": {
+    "source_key": "demo:133",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #133 (Balkum)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Balkum",
+    "facility_type": "pay_and_use",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
     "male": true,
     "unisex": null,
     "is_pink": false,
@@ -1441,7 +5317,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -1449,15 +5326,335 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.975081,
-     19.240213
+     72.983751,
+     19.213999
     ]
    },
    "properties": {
-    "source_key": "demo:38",
+    "source_key": "demo:134",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #38 (Manpada)",
+    "name": "DEMO Toilet #134 (Balkum)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Balkum",
+    "facility_type": "pay_and_use",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.996949,
+     19.219101
+    ]
+   },
+   "properties": {
+    "source_key": "demo:135",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #135 (Balkum)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Balkum",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.987522,
+     19.2282
+    ]
+   },
+   "properties": {
+    "source_key": "demo:136",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #136 (Kapurbawdi)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kapurbawdi",
+    "facility_type": "community",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.989083,
+     19.2219
+    ]
+   },
+   "properties": {
+    "source_key": "demo:137",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #137 (Kapurbawdi)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kapurbawdi",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.98661,
+     19.223475
+    ]
+   },
+   "properties": {
+    "source_key": "demo:138",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #138 (Kapurbawdi)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kapurbawdi",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.989438,
+     19.227929
+    ]
+   },
+   "properties": {
+    "source_key": "demo:139",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #139 (Kolshet Road)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kolshet Road",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.987207,
+     19.228559
+    ]
+   },
+   "properties": {
+    "source_key": "demo:140",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #140 (Kolshet Road)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kolshet Road",
+    "facility_type": "amenity:fuel",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.985146,
+     19.222289
+    ]
+   },
+   "properties": {
+    "source_key": "demo:141",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #141 (Kolshet Road)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kolshet Road",
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.975927,
+     19.231164
+    ]
+   },
+   "properties": {
+    "source_key": "demo:142",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #142 (Manpada)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Manpada",
@@ -1469,18 +5666,19 @@
     "access": "customers",
     "wheelchair": "unknown",
     "female": true,
-    "male": null,
+    "male": true,
     "unisex": null,
     "is_pink": false,
     "changing_table": null,
-    "drinking_water": null,
-    "shower": true,
-    "opening_hours": null,
-    "is_24x7": false,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -1488,682 +5686,19 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.974575,
-     19.224043
+     72.972262,
+     19.223906
     ]
    },
    "properties": {
-    "source_key": "demo:39",
+    "source_key": "demo:143",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #39 (Manpada)",
+    "name": "DEMO Toilet #143 (Manpada)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Manpada",
-    "facility_type": "railway:station",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "customers",
-    "wheelchair": "no",
-    "female": true,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.961125,
-     19.251884
-    ]
-   },
-   "properties": {
-    "source_key": "demo:40",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #40 (Hiranandani Estate)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Hiranandani Estate",
-    "facility_type": "pay_and_use",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": true,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": false,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.965492,
-     19.253853
-    ]
-   },
-   "properties": {
-    "source_key": "demo:41",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #41 (Hiranandani Estate)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Hiranandani Estate",
     "facility_type": "amenity:fuel",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "customers",
-    "wheelchair": "limited",
-    "female": null,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.961296,
-     19.256059
-    ]
-   },
-   "properties": {
-    "source_key": "demo:42",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #42 (Hiranandani Estate)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Hiranandani Estate",
-    "facility_type": "railway:station",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 5,
-    "access": "customers",
-    "wheelchair": "limited",
-    "female": true,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": false,
-    "shower": true,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.965517,
-     19.260904
-    ]
-   },
-   "properties": {
-    "source_key": "demo:43",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #43 (Ghodbunder Rd (Kasarvadavali side))",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Ghodbunder Rd (Kasarvadavali side)",
-    "facility_type": "pay_and_use",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": true,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.977158,
-     19.265527
-    ]
-   },
-   "properties": {
-    "source_key": "demo:44",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #44 (Ghodbunder Rd (Kasarvadavali side))",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Ghodbunder Rd (Kasarvadavali side)",
-    "facility_type": "railway:station",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "customers",
-    "wheelchair": "yes",
-    "female": null,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.966859,
-     19.258793
-    ]
-   },
-   "properties": {
-    "source_key": "demo:45",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #45 (Ghodbunder Rd (Kasarvadavali side))",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Ghodbunder Rd (Kasarvadavali side)",
-    "facility_type": "community",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": null,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.002275,
-     19.199054
-    ]
-   },
-   "properties": {
-    "source_key": "demo:46",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #46 (Kalwa)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kalwa",
-    "facility_type": "railway:station",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "customers",
-    "wheelchair": "limited",
-    "female": true,
-    "male": null,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": false,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.996497,
-     19.20197
-    ]
-   },
-   "properties": {
-    "source_key": "demo:47",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #47 (Kalwa)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kalwa",
-    "facility_type": "public",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 5,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": true,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.999844,
-     19.195335
-    ]
-   },
-   "properties": {
-    "source_key": "demo:48",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #48 (Kalwa)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Kalwa",
-    "facility_type": "public",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": null,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": false,
-    "shower": true,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.024332,
-     19.173338
-    ]
-   },
-   "properties": {
-    "source_key": "demo:49",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO She toilet #49 (Mumbra)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Mumbra",
-    "facility_type": "she_toilet",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": false,
-    "unisex": null,
-    "is_pink": true,
-    "changing_table": null,
-    "drinking_water": false,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.018043,
-     19.173911
-    ]
-   },
-   "properties": {
-    "source_key": "demo:50",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO She toilet #50 (Mumbra)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Mumbra",
-    "facility_type": "she_toilet",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": false,
-    "unisex": null,
-    "is_pink": true,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": true,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.016445,
-     19.172807
-    ]
-   },
-   "properties": {
-    "source_key": "demo:51",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #51 (Mumbra)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Mumbra",
-    "facility_type": "public",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "public",
-    "wheelchair": "limited",
-    "female": true,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": false,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.04741,
-     19.182448
-    ]
-   },
-   "properties": {
-    "source_key": "demo:52",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO She toilet #52 (Diva)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Diva",
-    "facility_type": "she_toilet",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "no",
-    "female": true,
-    "male": false,
-    "unisex": null,
-    "is_pink": true,
-    "changing_table": true,
-    "drinking_water": false,
-    "shower": true,
-    "opening_hours": null,
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.042997,
-     19.190661
-    ]
-   },
-   "properties": {
-    "source_key": "demo:53",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #53 (Diva)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Diva",
-    "facility_type": "community",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 2,
-    "access": "public",
-    "wheelchair": "yes",
-    "female": true,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     73.041263,
-     19.184091
-    ]
-   },
-   "properties": {
-    "source_key": "demo:54",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #54 (Diva)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Diva",
-    "facility_type": "amenity:fuel",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "customers",
-    "wheelchair": "no",
-    "female": true,
-    "male": true,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": true,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.976357,
-     19.182437
-    ]
-   },
-   "properties": {
-    "source_key": "demo:55",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #55 (Anand Nagar / Jakat Naka)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Anand Nagar / Jakat Naka",
-    "facility_type": "public",
-    "fee": "yes",
-    "charge": null,
-    "fee_status": "paid",
-    "fee_amount_inr": 10,
-    "access": "public",
-    "wheelchair": "unknown",
-    "female": null,
-    "male": true,
-    "unisex": true,
-    "is_pink": false,
-    "changing_table": null,
-    "drinking_water": null,
-    "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.977133,
-     19.172737
-    ]
-   },
-   "properties": {
-    "source_key": "demo:56",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #56 (Anand Nagar / Jakat Naka)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Anand Nagar / Jakat Naka",
-    "facility_type": "railway:station",
     "fee": "no",
     "charge": null,
     "fee_status": "free",
@@ -2171,18 +5706,19 @@
     "access": "customers",
     "wheelchair": "unknown",
     "female": true,
-    "male": null,
+    "male": true,
     "unisex": null,
     "is_pink": false,
     "changing_table": null,
-    "drinking_water": null,
+    "drinking_water": false,
     "shower": null,
-    "opening_hours": "24/7",
-    "is_24x7": true,
+    "opening_hours": null,
+    "is_24x7": false,
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -2190,23 +5726,543 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.974763,
-     19.172096
+     72.974108,
+     19.233208
     ]
    },
    "properties": {
-    "source_key": "demo:57",
+    "source_key": "demo:144",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO She toilet #57 (Anand Nagar / Jakat Naka)",
+    "name": "DEMO Toilet #144 (Manpada)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Anand Nagar / Jakat Naka",
+    "locality": "Manpada",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.967581,
+     19.256423
+    ]
+   },
+   "properties": {
+    "source_key": "demo:145",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #145 (Hiranandani Estate)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Hiranandani Estate",
     "facility_type": "she_toilet",
     "fee": "unknown",
     "charge": null,
     "fee_status": "unknown",
     "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "limited",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.970981,
+     19.259279
+    ]
+   },
+   "properties": {
+    "source_key": "demo:146",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #146 (Hiranandani Estate)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Hiranandani Estate",
+    "facility_type": "pay_and_use",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "no",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.972047,
+     19.254462
+    ]
+   },
+   "properties": {
+    "source_key": "demo:147",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #147 (Hiranandani Estate)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Hiranandani Estate",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.969244,
+     19.254362
+    ]
+   },
+   "properties": {
+    "source_key": "demo:148",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #148 (Ghodbunder Rd (Kasarvadavali side))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Ghodbunder Rd (Kasarvadavali side)",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.963062,
+     19.266739
+    ]
+   },
+   "properties": {
+    "source_key": "demo:149",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #149 (Ghodbunder Rd (Kasarvadavali side))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Ghodbunder Rd (Kasarvadavali side)",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.975691,
+     19.267648
+    ]
+   },
+   "properties": {
+    "source_key": "demo:150",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #150 (Ghodbunder Rd (Kasarvadavali side))",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Ghodbunder Rd (Kasarvadavali side)",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.99227,
+     19.200695
+    ]
+   },
+   "properties": {
+    "source_key": "demo:151",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #151 (Kalwa)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kalwa",
+    "facility_type": "public",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.000978,
+     19.199165
+    ]
+   },
+   "properties": {
+    "source_key": "demo:152",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #152 (Kalwa)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kalwa",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.994644,
+     19.199339
+    ]
+   },
+   "properties": {
+    "source_key": "demo:153",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #153 (Kalwa)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Kalwa",
+    "facility_type": "amenity:fuel",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.01901,
+     19.180676
+    ]
+   },
+   "properties": {
+    "source_key": "demo:154",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #154 (Mumbra)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mumbra",
+    "facility_type": "public",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.024681,
+     19.167852
+    ]
+   },
+   "properties": {
+    "source_key": "demo:155",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #155 (Mumbra)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mumbra",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "yes",
+    "female": null,
+    "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": true,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.018201,
+     19.180412
+    ]
+   },
+   "properties": {
+    "source_key": "demo:156",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #156 (Mumbra)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Mumbra",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": true,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.04113,
+     19.181383
+    ]
+   },
+   "properties": {
+    "source_key": "demo:157",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #157 (Diva)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Diva",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 2,
     "access": "public",
     "wheelchair": "yes",
     "female": true,
@@ -2221,7 +6277,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -2229,27 +6286,227 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.979008,
-     19.197449
+     73.045557,
+     19.181224
     ]
    },
    "properties": {
-    "source_key": "demo:58",
+    "source_key": "demo:158",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #58 (Court Naka)",
+    "name": "DEMO Toilet #158 (Diva)",
     "coord_status": "osm",
     "ward": null,
-    "locality": "Court Naka",
+    "locality": "Diva",
+    "facility_type": "amenity:fuel",
+    "fee": "no",
+    "charge": null,
+    "fee_status": "free",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "limited",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.033889,
+     19.186656
+    ]
+   },
+   "properties": {
+    "source_key": "demo:159",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #159 (Diva)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Diva",
+    "facility_type": "railway:station",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "customers",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": true,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": true,
+    "shower": null,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.96907,
+     19.17702
+    ]
+   },
+   "properties": {
+    "source_key": "demo:160",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #160 (Anand Nagar / Jakat Naka)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Anand Nagar / Jakat Naka",
+    "facility_type": "pay_and_use",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": false,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.969228,
+     19.171584
+    ]
+   },
+   "properties": {
+    "source_key": "demo:161",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #161 (Anand Nagar / Jakat Naka)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Anand Nagar / Jakat Naka",
     "facility_type": "amenity:fuel",
     "fee": "yes",
     "charge": null,
     "fee_status": "paid",
-    "fee_amount_inr": 10,
+    "fee_amount_inr": 5,
     "access": "customers",
-    "wheelchair": "unknown",
-    "female": true,
+    "wheelchair": "limited",
+    "female": null,
     "male": null,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": true,
+    "drinking_water": true,
+    "shower": true,
+    "opening_hours": "24/7",
+    "is_24x7": true,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.960124,
+     19.176239
+    ]
+   },
+   "properties": {
+    "source_key": "demo:162",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #162 (Anand Nagar / Jakat Naka)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Anand Nagar / Jakat Naka",
+    "facility_type": "community",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 10,
+    "access": "public",
+    "wheelchair": "unknown",
+    "female": null,
+    "male": true,
+    "unisex": null,
+    "is_pink": false,
+    "changing_table": null,
+    "drinking_water": null,
+    "shower": null,
+    "opening_hours": null,
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.978074,
+     19.18707
+    ]
+   },
+   "properties": {
+    "source_key": "demo:163",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO Toilet #163 (Court Naka)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Court Naka",
+    "facility_type": "railway:station",
+    "fee": "unknown",
+    "charge": null,
+    "fee_status": "unknown",
+    "fee_amount_inr": null,
+    "access": "customers",
+    "wheelchair": "no",
+    "female": true,
+    "male": true,
     "unisex": null,
     "is_pink": false,
     "changing_table": true,
@@ -2260,7 +6517,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   },
   {
@@ -2268,54 +6526,15 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.977688,
-     19.193619
+     72.982233,
+     19.197969
     ]
    },
    "properties": {
-    "source_key": "demo:59",
+    "source_key": "demo:164",
     "source": "demo",
     "osm_id": null,
-    "name": "DEMO Toilet #59 (Court Naka)",
-    "coord_status": "osm",
-    "ward": null,
-    "locality": "Court Naka",
-    "facility_type": "amenity:fuel",
-    "fee": "unknown",
-    "charge": null,
-    "fee_status": "unknown",
-    "fee_amount_inr": null,
-    "access": "customers",
-    "wheelchair": "no",
-    "female": true,
-    "male": null,
-    "unisex": null,
-    "is_pink": false,
-    "changing_table": true,
-    "drinking_water": false,
-    "shower": null,
-    "opening_hours": "06:00-22:00",
-    "is_24x7": false,
-    "operator": null,
-    "verified_by": null,
-    "verified_on": null,
-    "source_ref": "synthetic demo data"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     72.984169,
-     19.192183
-    ]
-   },
-   "properties": {
-    "source_key": "demo:60",
-    "source": "demo",
-    "osm_id": null,
-    "name": "DEMO Toilet #60 (Court Naka)",
+    "name": "DEMO Toilet #164 (Court Naka)",
     "coord_status": "osm",
     "ward": null,
     "locality": "Court Naka",
@@ -2323,14 +6542,54 @@
     "fee": "yes",
     "charge": null,
     "fee_status": "paid",
-    "fee_amount_inr": 2,
+    "fee_amount_inr": 5,
     "access": "customers",
-    "wheelchair": "unknown",
-    "female": true,
-    "male": true,
-    "unisex": true,
+    "wheelchair": "no",
+    "female": null,
+    "male": null,
+    "unisex": null,
     "is_pink": false,
-    "changing_table": null,
+    "changing_table": true,
+    "drinking_water": false,
+    "shower": true,
+    "opening_hours": "06:00-22:00",
+    "is_24x7": false,
+    "operator": null,
+    "verified_by": null,
+    "verified_on": null,
+    "source_ref": "synthetic demo data",
+    "details": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.979162,
+     19.198606
+    ]
+   },
+   "properties": {
+    "source_key": "demo:165",
+    "source": "demo",
+    "osm_id": null,
+    "name": "DEMO She toilet #165 (Court Naka)",
+    "coord_status": "osm",
+    "ward": null,
+    "locality": "Court Naka",
+    "facility_type": "she_toilet",
+    "fee": "yes",
+    "charge": null,
+    "fee_status": "paid",
+    "fee_amount_inr": 5,
+    "access": "public",
+    "wheelchair": "yes",
+    "female": true,
+    "male": false,
+    "unisex": null,
+    "is_pink": true,
+    "changing_table": true,
     "drinking_water": false,
     "shower": null,
     "opening_hours": null,
@@ -2338,7 +6597,8 @@
     "operator": null,
     "verified_by": null,
     "verified_on": null,
-    "source_ref": "synthetic demo data"
+    "source_ref": "synthetic demo data",
+    "details": null
    }
   }
  ]
