@@ -63,7 +63,7 @@ You don't need to create any tables. The API creates them, including PostGIS, th
 
 If you forgot the variable in step 7: go to the project → **Settings** → **Variables and Secrets** → **Add** → `API_ORIGIN`, then **Deployments** → the latest one → **⋯** → **Retry deployment**. Variables only apply to new deployments.
 
-Optional: in the project → **Custom domains** → **Set up a custom domain** you can use your own domain, e.g. `toilets.technogeekz.com`.
+Optional: in the project → **Custom domains** → **Set up a custom domain** you can use your own domain, e.g. `toilets.rahulakhade.com`.
 
 From now on every change pushed to GitHub redeploys the site by itself within a minute or two.
 
