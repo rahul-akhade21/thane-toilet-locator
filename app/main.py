@@ -4,30 +4,46 @@ Run:  uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 """
 from __future__ import annotations
 
+import logging
 import re
+import threading
+from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Literal, Optional
+from typing import Annotated, Literal, Optional
 
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import FastAPI, HTTPException, Path as PathParam, Query, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
 from .config import ROOT, settings
-from .db import cooldown_since, make_repo
+from .db import CANDIDATE_CAP, NO_CAP, cooldown_since, make_repo
 from .geo import format_distance, haversine_m
 from .hours import is_open
 from .localities import LOCALITIES
 from .ratelimit import limiter, reporter_hash
 
-app = FastAPI(title="Mumbai & Thane Public Toilet Locator", version="0.2.0")
+log = logging.getLogger("uvicorn.error")
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    if settings.trust_proxy_headers and settings.ip_hash_salt in PLACEHOLDER_SALTS:
+        log.warning("IP_HASH_SALT is still the public default: set a long random value, "
+                    "or stored reporter hashes can be reversed")
+    seed_on_startup()
+    yield
+
+
+PLACEHOLDER_SALTS = {"dev-salt-change-me", "change-me-to-a-long-random-string", ""}
+app = FastAPI(title="Mumbai & Thane Public Toilet Locator", version="0.3.0", lifespan=lifespan)
 app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins, allow_methods=["GET", "POST"],
                    allow_headers=["Content-Type"])
 repo = make_repo()
 
 
-@app.on_event("startup")
 def seed_on_startup():
     """SEED_CSV=data/seed/toilets_merged.csv upserts the committed seed on every boot
     (idempotent by source_key), so a git push of fresh data is all a deploy needs."""
@@ -35,7 +51,7 @@ def seed_on_startup():
     if not path:
         return
     from .seed import read_csv, upsert
-    full = path if Path(path).is_absolute() else ROOT / path
+    full = ROOT / path  # an absolute path stays as it is
     if full.exists():
         import hashlib
         digest = hashlib.sha256(full.read_bytes()).hexdigest()
@@ -49,7 +65,19 @@ def seed_on_startup():
             repo.meta_set("seed_sha256", digest)
             print(f"Seeded {len(rows)} toilets from {path}")
 
-URL_RE = re.compile(r"(https?://|www\.|\.com\b|\.in\b|t\.me/)", re.I)
+
+URL_RE = re.compile(r"(https?://|www\.|\.(com|in|net|org|co|io|info|biz|xyz)\b"
+                    r"|\b[a-z0-9-]+\.[a-z]{2,}/\S)", re.I)   # last part: bit.ly/x, t.me/x
+# Control characters: PostgreSQL refuses to store NUL. Tabs and newlines become spaces below.
+UNSTORABLE_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(_: Request, exc: RequestValidationError):
+    """FastAPI's usual 422 body without the echoed input. Echoing it crashes with a 500 when
+    the input can't be written back as JSON (NaN, Infinity, broken Unicode)."""
+    return JSONResponse({"detail": [{k: e[k] for k in ("type", "loc", "msg")} for e in exc.errors()]},
+                        status_code=422)
 
 
 @app.middleware("http")
@@ -110,25 +138,25 @@ def nearby(
     """Nearest toilets within radius_meters, sorted by distance (ascending).
 
     Every filter is optional; unknown values never pass a filter (a toilet with
-    unknown opening hours is not "open now")."""
-    rows = repo.nearby(lat, lng, radius_meters)
-    total_in_radius = len(rows)
+    unknown opening hours is not "open now"). `total_in_radius` counts every toilet
+    in the radius, before filters and `limit`."""
+    flags = {"wheelchair": wheelchair, "changing_table": changing_table, "drinking_water": drinking_water,
+             "shower": shower, "has_hours": open_now, "has_fee_info": fee, "has_reviews": min_rating,
+             f"access_{access}": access, f"gender_{gender}": gender, f"city_{city}": city}
+    filters = [name for name, on in flags.items() if on]
+    # These three depend on the clock or on crowd reports, so Python makes the final decision.
+    decided_here = open_now or fee or min_rating
+    rows = repo.nearby(lat, lng, radius_meters, filters, NO_CAP if decided_here else CANDIDATE_CAP)
+    if filters or len(rows) >= CANDIDATE_CAP:
+        total_in_radius = repo.count_nearby(lat, lng, radius_meters)
+    else:
+        total_in_radius = len(rows)
     for t in rows:
         t["open_now"] = is_open(t["opening_hours"])
     checks = [
         (open_now, lambda t: t["open_now"] is True),
-        (access == "public", lambda t: t["access"] in ("public", "permissive")),
-        (access == "customers", lambda t: t["access"] == "customers"),
         (fee is not None, lambda t: t["fee"]["status"] == fee),
         (min_rating is not None, lambda t: (t["cleanliness"]["score"] or 0) >= (min_rating or 0)),
-        (gender == "women", lambda t: t["is_pink"] or t["female"] is True or t["unisex"] is True),
-        (gender == "men", lambda t: t["male"] is True or t["unisex"] is True),
-        (gender == "unisex", lambda t: t["unisex"] is True),
-        (city is not None, lambda t: t["city"] == city),
-        (wheelchair, lambda t: t["wheelchair"] in ("yes", "limited")),
-        (changing_table, lambda t: t["changing_table"] is True),
-        (drinking_water, lambda t: t["drinking_water"] is True),
-        (shower, lambda t: t["shower"] is True),
     ]
     for active, ok in checks:
         if active:
@@ -141,8 +169,11 @@ def nearby(
             "total_in_radius": total_in_radius, "count": len(rows), "results": rows}
 
 
+ToiletId = Annotated[int, PathParam(ge=-2**63, le=2**63 - 1)]  # what a database id column can hold
+
+
 @app.get("/api/toilets/{toilet_id}")
-def toilet_detail(toilet_id: int):
+def toilet_detail(toilet_id: ToiletId):
     t = repo.get(toilet_id)
     if not t:
         raise HTTPException(404, "Toilet not found")
@@ -169,14 +200,19 @@ class Report(BaseModel):
     def clean_comment(cls, v):
         if v is None:
             return None
-        v = " ".join(v.split())
+        v = " ".join(UNSTORABLE_RE.sub("", v).split())
         if URL_RE.search(v):
             raise ValueError("Links are not allowed in comments")
         return v or None
 
 
+# Held from the "already rated?" check to the insert, so that a double tap (two requests at
+# the same moment) can't store two ratings. Per process, like the rate limiter.
+submit_lock = threading.Lock()
+
+
 @app.post("/api/toilets/{toilet_id}/reports", status_code=201)
-def submit_report(toilet_id: int, body: Report, request: Request):
+def submit_report(toilet_id: ToiletId, body: Report, request: Request):
     if body.website:  # bot filled the honeypot: pretend success, store nothing
         return {"ok": True}
     if body.rating is None and body.fee_status is None:
@@ -189,21 +225,21 @@ def submit_report(toilet_id: int, body: Report, request: Request):
 
     who = reporter_hash(request)
     since = cooldown_since(settings.review_cooldown_hours)
-    if body.rating is not None and repo.has_recent_review(who, toilet_id, since):
-        raise HTTPException(409, "You already rated this toilet today. Thanks!")
-    if body.fee_status is not None and repo.has_recent_fee_report(who, toilet_id, since):
-        raise HTTPException(409, "You already updated the fee for this toilet today.")
-
-    allowed, retry = limiter.hit(who)
-    if not allowed:
-        return JSONResponse({"detail": "Too many submissions. Please try again later."},
-                            status_code=429, headers={"Retry-After": str(retry)})
-
     near = (body.reporter_lat is not None and body.reporter_lng is not None and
             haversine_m(body.reporter_lat, body.reporter_lng, t["lat"], t["lng"]) <= settings.near_toilet_m)
     is_free = None if body.fee_status is None else body.fee_status == "free"
-    repo.add_submission(toilet_id, who, near, body.rating, body.comment if body.rating else None,
-                        is_free, None if is_free else body.fee_amount_inr)
+    with submit_lock:
+        if body.rating is not None and repo.has_recent_review(who, toilet_id, since):
+            raise HTTPException(409, "You already rated this toilet today. Thanks!")
+        if body.fee_status is not None and repo.has_recent_fee_report(who, toilet_id, since):
+            raise HTTPException(409, "You already updated the fee for this toilet today.")
+
+        allowed, retry = limiter.hit(who)
+        if not allowed:
+            return JSONResponse({"detail": "Too many submissions. Please try again later."},
+                                status_code=429, headers={"Retry-After": str(retry)})
+        repo.add_submission(toilet_id, who, near, body.rating, body.comment if body.rating else None,
+                            is_free, None if is_free else body.fee_amount_inr)
     return {"ok": True, "counted_as_nearby": near, "toilet": repo.get(toilet_id)}
 
 

@@ -3,3 +3,5 @@
 __pycache__/
 data/*.db*
 data/seed/osm_raw.json
+.wrangler/
+.pytest_cache/

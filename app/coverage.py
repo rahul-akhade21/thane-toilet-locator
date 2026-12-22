@@ -37,6 +37,12 @@ def in_coverage(lat: float, lng: float, bbox: str = BBOX) -> bool:
     return in_bbox(lat, lng, bbox) and excluded_by(lat, lng) is None
 
 
+# The same rule as city_of() below, as SQL that runs on both SQLite and PostgreSQL
+# ("t" is the toilets table). tests/test_api.py checks that the two agree.
+IS_THANE_SQL = ("(t.source = 'smart_city' OR (t.source <> 'opencity' AND "
+                "((t.lat >= 19.18 AND t.lng >= 72.93) OR (t.lat >= 19.165 AND t.lng >= 72.985))))")
+
+
 def city_of(lat: float, lng: float, source: str | None = None) -> str:
     """Best-effort Mumbai vs Thane label (the city boundary is approximated, ~0.5 km).
 

@@ -30,6 +30,8 @@ def reporter_hash(request: Request) -> str:
 
 
 class SlidingWindowLimiter:
+    MAX_KEYS = 10_000  # above this, forget reporters whose window has passed
+
     def __init__(self, max_hits: int, window_s: int):
         self.max_hits, self.window_s = max_hits, window_s
         self._hits: dict[str, deque] = defaultdict(deque)
@@ -37,8 +39,11 @@ class SlidingWindowLimiter:
 
     def hit(self, key: str, now: float | None = None) -> tuple[bool, int]:
         """Returns (allowed, retry_after_seconds)."""
-        now = now or time.monotonic()
+        now = time.monotonic() if now is None else now
         with self._lock:
+            if len(self._hits) > self.MAX_KEYS:
+                self._hits = defaultdict(deque, {k: v for k, v in self._hits.items()
+                                                 if v and now - v[-1] <= self.window_s})
             q = self._hits[key]
             while q and now - q[0] > self.window_s:
                 q.popleft()

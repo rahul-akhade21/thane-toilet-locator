@@ -22,6 +22,7 @@ def bbox_around(lat: float, lng: float, radius_m: float) -> tuple[float, float, 
 
 
 def format_distance(meters: float) -> str:
-    if meters < 1000:
-        return f"{int(round(meters / 10.0) * 10)} m"
+    tens = int(round(meters / 10.0) * 10)
+    if tens < 1000:  # 996 m rounds up to "1.0 km", not "1000 m"
+        return f"{tens} m"
     return f"{meters / 1000:.1f} km"

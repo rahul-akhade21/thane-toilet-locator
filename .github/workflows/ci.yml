@@ -1,0 +1,59 @@
+# Runs on every push and pull request: all tests (SQLite and PostGIS), a clean start of the
+# app, then the secret scan and hostile-input checks.
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    name: Tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]     # 3.12 is what Render runs (render.yaml)
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust     # throwaway database, reachable only by this job
+          POSTGRES_DB: test
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U postgres -d test" --health-interval 5s --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run the tests
+        run: pytest -v
+        env:
+          TEST_POSTGRES_URL: postgresql://postgres@localhost:5432/test
+      - name: Start the app the way Render does and check that it answers
+        env:
+          DATABASE_URL: sqlite:///${{ runner.temp }}/boot.db
+          SEED_CSV: data/seed/toilets_merged.csv
+        run: |
+          uvicorn app.main:app --port 8000 > "$RUNNER_TEMP/server.log" 2>&1 &
+          server=$!
+          if ! curl -fsS --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:8000/api/health; then
+            cat "$RUNNER_TEMP/server.log"; exit 1
+          fi
+          expected=$(python -c "import csv; print(len(list(csv.DictReader(open('$SEED_CSV', encoding='utf-8')))))")
+          curl -fsS http://127.0.0.1:8000/api/health | python -c "import json, sys; n = json.load(sys.stdin)['toilets']; sys.exit(n != $expected)"
+          curl -fsS "http://127.0.0.1:8000/api/toilets/nearby?lat=19.0186&lng=72.8424" | grep -q '"distance_m"'
+          curl -fsS http://127.0.0.1:8000/ | grep -q "<title>"
+          kill $server && wait $server || true
+          cat "$RUNNER_TEMP/server.log"
+          ! grep -E "Traceback|ERROR" "$RUNNER_TEMP/server.log"
+      - name: Secret scan, hostile input and a short benchmark
+        run: python scripts/robustness_check.py --skip-tests --runs 20
