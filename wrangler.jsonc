@@ -13,5 +13,12 @@
   "vars": {
     // Your Render API address. Change it here if Render gave you a different one.
     "API_ORIGIN": "https://thane-toilets-api.onrender.com"
+  },
+  // Pull request previews (`wrangler preview`) need this block and don't inherit "vars".
+  // Previews use the live API, so a rating sent from a preview is a real rating.
+  "previews": {
+    "vars": {
+      "API_ORIGIN": "https://thane-toilets-api.onrender.com"
+    }
   }
 }
