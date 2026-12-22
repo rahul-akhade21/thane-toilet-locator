@@ -5,8 +5,11 @@ DATABASE_URL (sqlite:///path.db or postgresql://...).
 """
 from __future__ import annotations
 
+import hashlib
+import logging
 import sqlite3
 import threading
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional, Sequence
@@ -15,6 +18,8 @@ from .config import ROOT, settings
 from .coverage import IS_THANE_SQL, city_of
 from .geo import bbox_around, haversine_m
 from .rating import cleanliness, fee_consensus
+
+log = logging.getLogger("uvicorn.error")  # shows up in the server log
 
 CANDIDATE_CAP = 300  # max rows pulled from the radius query (after the SQL filters below)
 NO_CAP = 1_000_000   # for filters that are finished in Python, so no match is cut off
@@ -256,16 +261,53 @@ class SQLiteRepo(Repo):
 # PostgreSQL / PostGIS
 # ---------------------------------------------------------------------------
 class PostgresRepo(Repo):
+    LOCK_TIMEOUT_S = 5
+    SCHEMA_ATTEMPTS = 3
+
     def __init__(self, dsn: str):
         import psycopg  # lazy: only needed for Postgres
         from psycopg.rows import dict_row
         from psycopg_pool import ConnectionPool
         self.dsn = dsn
-        with psycopg.connect(dsn, autocommit=True) as conn:
-            conn.execute((ROOT / "db" / "schema_postgis.sql").read_text())
+        log.info("Connecting to the database")
+        with psycopg.connect(dsn, autocommit=True, connect_timeout=30) as conn:
+            self._apply_schema(conn)
+        log.info("Database ready")
         # Reuse TLS connections: hosted Postgres (Neon/Supabase) is far from the API server.
         self.pool = ConnectionPool(dsn, min_size=1, max_size=5, open=True, check=ConnectionPool.check_connection,
                                    kwargs={"row_factory": dict_row, "autocommit": True})
+
+    def _apply_schema(self, conn) -> None:
+        """Runs schema_postgis.sql, but only when it differs from what this database has.
+
+        The script takes exclusive locks. If any other session holds the table, it would wait
+        for ever, before the server has logged a line, and block every reader behind it. So
+        it gives up after a few seconds, and an existing database is then used as it is."""
+        import psycopg
+        sql = (ROOT / "db" / "schema_postgis.sql").read_text()
+        digest = hashlib.sha256(sql.encode()).hexdigest()
+        exists = conn.execute("SELECT to_regclass('toilets') IS NOT NULL AND to_regclass('seed_meta') IS NOT NULL"
+                              ).fetchone()[0]
+        if exists:
+            row = conn.execute("SELECT v FROM seed_meta WHERE k = 'schema_sha256'").fetchone()
+            if row and row[0] == digest:
+                return
+        for attempt in range(1, self.SCHEMA_ATTEMPTS + 1):
+            try:
+                with conn.transaction():
+                    conn.execute(f"SET LOCAL lock_timeout = '{self.LOCK_TIMEOUT_S}s'")
+                    conn.execute(sql)
+                    conn.execute("INSERT INTO seed_meta (k, v) VALUES ('schema_sha256', %s) "
+                                 "ON CONFLICT (k) DO UPDATE SET v = excluded.v", (digest,))
+                return
+            except psycopg.errors.LockNotAvailable:
+                log.warning("Schema update is waiting for another database session (attempt %d of %d)",
+                            attempt, self.SCHEMA_ATTEMPTS)
+                time.sleep(1)
+        if not exists:
+            raise RuntimeError("Could not create the tables: another session is locking the database")
+        log.error("Schema update skipped, because another database session holds the tables. "
+                  "Starting with the existing tables; the next start tries again.")
 
     def _c(self):
         return self.pool.connection()

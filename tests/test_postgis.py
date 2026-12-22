@@ -5,6 +5,7 @@ empty, disposable database (CI starts one; the toilet tables in it are dropped):
 """
 import os
 import random
+import time
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -87,6 +88,40 @@ def test_cap_and_total(both):
     for r in both:
         assert len(r.nearby(LAT, LNG, 50_000, cap=10)) == 10
     assert both[0].count_nearby(LAT, LNG, 50_000) == both[1].count_nearby(LAT, LNG, 50_000) > 300
+
+
+@pytest.fixture
+def blocker(pg):
+    """Another session that has read the toilets table and left its transaction open."""
+    import psycopg
+    conn = psycopg.connect(URL)
+    conn.execute("SELECT count(*) FROM toilets")
+    yield conn
+    conn.close()
+
+
+def test_start_does_not_need_locks_when_the_schema_is_current(pg, blocker):
+    from app.db import PostgresRepo
+    started = time.monotonic()
+    PostgresRepo(URL).pool.close()
+    assert time.monotonic() - started < 3
+
+
+def test_start_survives_a_locked_table(pg, blocker, monkeypatch):
+    """Without the lock timeout this waited for ever, before logging anything."""
+    from app.db import PostgresRepo
+    from app.seed import upsert
+    monkeypatch.setattr(PostgresRepo, "LOCK_TIMEOUT_S", 1)
+    monkeypatch.setattr(PostgresRepo, "SCHEMA_ATTEMPTS", 2)
+    pg.meta_set("schema_sha256", "an older version")
+    repo = PostgresRepo(URL)
+    assert upsert(repo, [make_row("a")], deactivate_missing=True)      # it works on the existing tables
+    assert repo.meta_get("schema_sha256") == "an older version"
+    repo.pool.close()
+    blocker.rollback()
+    repo = PostgresRepo(URL)                                           # the next start applies it
+    assert repo.meta_get("schema_sha256") != "an older version"
+    repo.pool.close()
 
 
 def test_report_flow(pg, api, monkeypatch):

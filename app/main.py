@@ -33,7 +33,13 @@ async def lifespan(_: FastAPI):
     if settings.trust_proxy_headers and settings.ip_hash_salt in PLACEHOLDER_SALTS:
         log.warning("IP_HASH_SALT is still the public default: set a long random value, "
                     "or stored reporter hashes can be reversed")
-    seed_on_startup()
+    try:
+        seed_on_startup()
+    except Exception:
+        if repo.summary()["toilets"] == 0:
+            raise
+        # Better to serve the data we have than not to start. The next start tries again.
+        log.exception("Could not load the new data; serving what is already in the database")
     yield
 
 
@@ -56,14 +62,15 @@ def seed_on_startup():
         import hashlib
         digest = hashlib.sha256(full.read_bytes()).hexdigest()
         if repo.meta_get("seed_sha256") == digest:
-            print(f"Seed {path} unchanged; skipping")
+            log.info("Seed %s unchanged; skipping", path)
             return
+        log.info("Loading %s", path)
         rows = read_csv(full)
         if rows:
             # Rows that vanished from the seed are hidden (their reviews are kept).
             upsert(repo, rows, deactivate_missing=True)
             repo.meta_set("seed_sha256", digest)
-            print(f"Seeded {len(rows)} toilets from {path}")
+            log.info("Seeded %d toilets from %s", len(rows), path)
 
 
 URL_RE = re.compile(r"(https?://|www\.|\.(com|in|net|org|co|io|info|biz|xyz)\b"

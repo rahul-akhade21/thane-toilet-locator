@@ -51,6 +51,23 @@ def test_startup_loads_the_seed_and_hides_rows_that_vanish(repo, monkeypatch, tm
             assert c.get("/api/health").json()["toilets"] == visible
 
 
+def test_a_failed_data_load_does_not_stop_a_server_that_has_data(repo, add, monkeypatch, tmp_path):
+    import dataclasses
+
+    from fastapi.testclient import TestClient
+
+    import app.main as main
+    seed = tmp_path / "seed.csv"
+    seed.write_text("source_key,source,lat,lng\nx,osm,not-a-number,72.8\n")
+    monkeypatch.setattr(main, "repo", repo)
+    monkeypatch.setattr(main, "settings", dataclasses.replace(main.settings, seed_csv=str(seed)))
+    with pytest.raises(ValueError), TestClient(main.app):      # an empty database: nothing to serve
+        pass
+    add(make_row("a"))
+    with TestClient(main.app) as c:
+        assert c.get("/api/health").json()["toilets"] == 1
+
+
 # ------------------------------------------------------------------ filters
 FILTERS = [({"wheelchair": True}, {"wheelchair": "yes"}), ({"shower": True}, {"shower": 1}),
            ({"changing_table": True}, {"changing_table": 1}), ({"drinking_water": True}, {"drinking_water": 1}),
