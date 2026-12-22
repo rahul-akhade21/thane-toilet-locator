@@ -57,6 +57,7 @@ def upsert(repo, rows: list[dict], deactivate_missing: bool) -> list[int]:
     assert isinstance(repo, PostgresRepo)
     ph = ", ".join(["%s"] * len(COLS))
     with repo._c() as conn, conn.transaction():
+        conn.execute("SET LOCAL lock_timeout = '15s'")  # fail loudly rather than wait for ever
         with conn.cursor() as cur:
             cur.executemany(
                 f"INSERT INTO toilets ({', '.join(COLS)}) VALUES ({ph}) ON CONFLICT (source_key) DO UPDATE SET "
